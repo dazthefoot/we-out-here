@@ -567,8 +567,10 @@ render();
 
 const use=n=>window.claude&&window.claude.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
 (async()=>{
-  [DB,U,TTS]=await Promise.all([use('db'),use('user'),use('tts')]);
-  if(TTS){try{TTS.onState(({state})=>{ttsState=state;setBtns(state)});TTS.onLine(({id})=>{if(id)mark(id)});TTS.setRate?.(local.rate||1)}catch(e){TTS=null}}
+  // Cost fail-safe: this page never calls Claude's AI voice or any AI feature. Stories play pre-recorded MP3s;
+  // without a recording it falls back to the device's own built-in voice, which is free and runs on the phone.
+  [DB,U]=await Promise.all([use('db'),use('user')]);TTS=null;
+  if(false&&TTS){try{TTS.onState(({state})=>{ttsState=state;setBtns(state)});TTS.onLine(({id})=>{if(id)mark(id)});TTS.setRate?.(local.rate||1)}catch(e){TTS=null}}
   renderStories();
   if(U){try{me=await U.id()}catch(e){me=null}}
   if(!DB){
