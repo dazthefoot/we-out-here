@@ -225,7 +225,7 @@ td{padding:8px 6px;border-bottom:1px solid var(--line)}
 
   <section class="panel band" id="p-stories" hidden><div class="wrap">
     <h2>Stories</h2>
-    <p class="lede">Each week a new group of acts gets its story told: where they came from, the turning points, what to expect in the field. Tap "Listen" to hear it narrated.</p>
+    <p class="lede">Every Sunday evening a new group of acts gets its story told: where they came from, the turning points, what to expect in the field. Tap "Listen" to hear it narrated.</p>
     <div class="weekhead" id="weekHead"></div>
     <div class="stories" id="stories"></div>
     <div id="pastStories"></div>
@@ -376,7 +376,7 @@ const keyOf=(y,a)=>y+':'+a.id;
 const friendsOn=k=>Object.entries(picks).filter(([id,p])=>id!==me&&Array.isArray(p.stars)&&p.stars.includes(k)).map(([id])=>id);
 const clashSet=y=>{const out=new Set();DAYS.forEach(d=>{const st=actsFor(y).filter(a=>a.day===d&&a.start&&mine.stars.includes(keyOf(y,a)));
   for(let i=0;i<st.length;i++)for(let j=i+1;j<st.length;j++){const a=st[i],b=st[j];const as=mins(a.start),bs=mins(b.start);let ae=mins(a.end),be=mins(b.end);if(ae<=as)ae+=1440;if(be<=bs)be+=1440;if(as<be&&bs<ae){out.add(a.id);out.add(b.id)}}});return out};
-const storyFor=name=>{const nowK=ymd(monday(new Date()));const s=(typeof stories!=='undefined'?stories:[]).find(s=>s.week&&s.week<=nowK&&matches(name,s.name));return s||null};
+const storyFor=name=>{const nowK=liveWeek();const s=(typeof stories!=='undefined'?stories:[]).find(s=>s.week&&s.week<=nowK&&matches(name,s.name));return s||null};
 const storyBtn=name=>{const s=storyFor(name);return s?`<button class="mini" type="button" data-story="${esc(s.id)}">Read story</button>`:''};
 let LINKS={};
 const links=name=>{const keys=[norm(name),...parts(name)],seen=new Set(),out=[];
@@ -480,13 +480,14 @@ const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${Str
 const monday=d=>{const x=new Date(d);x.setHours(12,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return x};
 const FEST=new Date(2027,7,16,12);
 const readKey=id=>'s:'+id;
+const liveWeek=()=>ymd(monday(new Date(Date.now()+6*36e5)));
 const storyCard=s=>{const r=mine.heard.includes(readKey(s.id));const b26=in26(s.name),b27=A27.length&&in27(s.name);
   return`<article class="story${r?' read':''}"><span class="meta">${esc([s.type==='dj'?'DJ':'Live',b27?'Booked 2027':'',b26?'Played 2026':'',(s.readMins||3)+' min read'].filter(Boolean).join(' · '))}</span>
   <span class="nm">${esc(s.name)}</span><span class="hl">${esc(s.headline)}</span><p class="sf">${esc(s.standfirst)}</p>
   <span class="acts2"><button class="btn ghost" type="button" data-story="${esc(s.id)}">Read</button>${s.audio?`<button class="btn play" type="button" data-story="${esc(s.id)}" data-play="1">Listen · ${Math.max(1,Math.round(s.audioSecs/60))} min</button>`:audioOK()?`<button class="btn play" type="button" data-story="${esc(s.id)}" data-play="1">Read to me</button>`:''}</span></article>`};
 const audioOK=()=>!!(TTS||('speechSynthesis' in window));
 const renderStories=()=>{
-  const now=monday(new Date()),nowK=ymd(now);
+  const nowK=liveWeek(),now=new Date(nowK+'T12:00:00');
   const live=stories.filter(s=>s.week&&s.week<=nowK);
   const weeks=[...new Set(live.map(s=>s.week))].sort().reverse();
   const start=storyMeta&&storyMeta.startWeek?new Date(storyMeta.startWeek+'T12:00:00'):now;
@@ -497,8 +498,7 @@ const renderStories=()=>{
   $('weekHead').innerHTML=`${theme?`<span class="theme">${esc(theme)}</span>`:''}<span class="pill">Week ${n} of ${total}</span><span class="pill">${Math.max(0,(total-n)*per)} more stories before the gates open</span>`;
   const byOrder=(a,b)=>(+a.order||9)-(+b.order||9);
   $('stories').innerHTML=live.filter(s=>s.week===wk).sort(byOrder).map(storyCard).join('');
-  $('pastStories').innerHTML=weeks.slice(1).map(w=>{const t=storyMeta&&storyMeta.themes&&storyMeta.themes[w];const d=new Date(w+'T12:00:00');
-    return`<details class="past"><summary>Week of ${d.toLocaleDateString(undefined,{day:'numeric',month:'long'})}${t?': '+esc(t):''}</summary><div class="stories">${live.filter(s=>s.week===w).sort(byOrder).map(storyCard).join('')}</div></details>`}).join('');
+  $('pastStories').innerHTML='<p class="note">New stories arrive every Sunday evening and replace this week\'s set.</p>';
 };
 const linkList=arr=>(Array.isArray(arr)?arr:[]).map(l=>{const u=safeUrl(l&&l.url);return u?`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||u)}</a></li>`:''}).join('');
 const openStory=(id,play)=>{const s=stories.find(x=>x.id===id);if(!s)return;cur=s;
