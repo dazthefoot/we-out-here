@@ -392,6 +392,11 @@
  "links": {
   "gilles peterson": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4fH73bVIwM24QrBqjTrhAA",
+    "checked": "2026-11-30"
+   },
+   {
     "label": "WOH '26 set",
     "url": "https://www.mixcloud.com/weoutherefestival/gilles-peterson-live-from-we-out-here-2026/",
     "checked": "2026-11-30"
@@ -426,6 +431,16 @@
    }
   ],
   "gary bartz": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/gary-bartz/2861499",
+    "checked": "2026-11-30"
+   },
+   {
+    "label": "Spotify (NTU Troop)",
+    "url": "https://open.spotify.com/artist/1vaNGxPiwE1mrIZvU7fOSN",
+    "checked": "2026-11-30"
+   },
    {
     "label": "Worldwide FM show",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-gary-bartz-04-06-26/",
@@ -462,12 +477,27 @@
   ],
   "shy one": [
    {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/shy-one/29056997",
+    "checked": "2026-11-30"
+   },
+   {
     "label": "Mali on Bleep",
     "url": "https://bleep.com/artist/19656-shy-one",
     "checked": "2026-11-30"
    }
   ],
   "momoko gill": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1j3dtntfKtyjvsyr7TpzoF",
+    "checked": "2026-11-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/momoko-gill/1534380963",
+    "checked": "2026-11-30"
+   },
    {
     "label": "Bandcamp",
     "url": "https://momokogill.bandcamp.com",
@@ -476,12 +506,32 @@
   ],
   "yazmin lacey": [
    {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/yazmin-lacey/821986820",
+    "checked": "2026-11-30"
+   },
+   {
+    "label": "Spotify: Sweetest Season",
+    "url": "https://open.spotify.com/track/2UKYhq5GAjhmFwBk7uwRGG",
+    "checked": "2026-11-30"
+   },
+   {
     "label": "Sweetest Season news",
     "url": "https://www.thelineofbestfit.com/news/yazmin-lacey-returns-with-femi-koleoso-produced-single-sweetest-season",
     "checked": "2026-11-30"
    }
   ],
   "cleo reed": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/cleo-reed/1425018651",
+    "checked": "2026-11-30"
+   },
+   {
+    "label": "Spotify: CUNTRY",
+    "url": "https://open.spotify.com/album/1W2KhzQHJrTNqr4AGfp3pB",
+    "checked": "2026-11-30"
+   },
    {
     "label": "Setlists",
     "url": "https://www.setlist.fm/setlists/cleo-reed-73fa52f9.html",

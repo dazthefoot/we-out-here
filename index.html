@@ -119,6 +119,9 @@ dialog#reader::backdrop{background:rgba(10,20,14,.6)}
 .facts b{display:block;font-size:13px;color:var(--soft);font-weight:600}
 .rbody ul.src{padding-left:18px;font-size:14px}
 .play{background:var(--pink)}
+.svc{display:inline-flex;align-items:center;padding:2px 10px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700}
+.svc.sp{background:#14833b}
+.svc.am{background:#d6264a}
 .meter{height:14px;border-radius:999px;background:var(--field);overflow:hidden;flex:1 1 200px}
 .meter i{display:block;height:100%;background:var(--green);border-radius:999px;transition:width .3s}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:8px 28px}
@@ -380,8 +383,9 @@ const storyFor=name=>{const nowK=liveWeek();const s=(typeof stories!=='undefined
 const storyBtn=name=>{const s=storyFor(name);return s?`<button class="mini" type="button" data-story="${esc(s.id)}">Read story</button>`:''};
 let LINKS={};
 const links=name=>{const keys=[norm(name),...parts(name)],seen=new Set(),out=[];
-  keys.forEach(k=>(Array.isArray(LINKS[k])?LINKS[k]:[]).forEach(l=>{const u=safeUrl(l&&l.url);if(u&&!seen.has(u)){seen.add(u);out.push(`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||'Listen')}</a>`)}}));
-  return out.slice(0,4).join('')};
+  keys.forEach(k=>(Array.isArray(LINKS[k])?LINKS[k]:[]).forEach(l=>{const u=safeUrl(l&&l.url);if(u&&!seen.has(u)){seen.add(u);const sv=/open\.spotify\.com/.test(u)?'sp':/music\.apple\.com/.test(u)?'am':'';out.push({sv,h:`<a${sv?` class="svc ${sv}"`:''} href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||'Listen')}</a>`})}}));
+  out.sort((a,b)=>(b.sv?1:0)-(a.sv?1:0));
+  return out.slice(0,5).map(o=>o.h).join('')};
 
 const renderActs=()=>{
   const y=V.year,list0=actsFor(y),cl=clashSet(y),q=norm(V.q);
@@ -507,7 +511,7 @@ const openStory=(id,play)=>{const s=stories.find(x=>x.id===id);if(!s)return;cur=
   ${(s.paras||[]).map((p,i)=>`<p class="para" data-p="p${i}">${esc(p)}</p>`).join('')}
   ${Array.isArray(s.facts)&&s.facts.length?`<div class="facts">${s.facts.map(f=>`<div><b>${esc(f.k)}</b>${esc(f.v)}</div>`).join('')}</div>`:''}
   ${s.atWoh?`<h3>At We Out Here</h3><p class="para" data-p="woh">${esc(s.atWoh)}</p>`:''}
-  ${linkList(s.listen)?`<h3>Start listening</h3><ul class="src">${linkList(s.listen)}</ul>`:''}
+  ${links(s.name)||linkList(s.listen)?`<h3>Start listening</h3>${links(s.name)?`<p class="links" style="font-size:15px;gap:8px 14px">${links(s.name)}</p>`:''}<ul class="src">${linkList(s.listen)}</ul>`:''}
   ${linkList(s.sources)?`<h3>Sources</h3><ul class="src">${linkList(s.sources)}</ul>`:''}
   <p class="note">Written by Claude from the sources above. Every link has been checked.</p>`;
   $('rPlay').hidden=!(s.audio||audioOK());$('rVoice').hidden=!!s.audio;$('rPlay').textContent=s.audio?'Listen':'Read to me';$('reader').showModal();$('rBody').scrollTop=0;$('reader').scrollTop=0;
