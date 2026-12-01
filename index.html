@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday, warm: the crew's festival planner
+/* VOICE everyday, warm: your festival planner
    IDEA the festival programme booklet + wristband: tabbed sections, big hanging set times, a Monday "post" of new finds
    PICTURE Dorset downs at golden hour, striped big top, bunting, tents on the hill; countdown in the sky
    COLOUR white / deep night green; grass green dominant, sunflower yellow support, hot pink accent
@@ -209,14 +209,13 @@ td{padding:8px 6px;border-bottom:1px solid var(--line)}
   <button role="tab" data-tab="finds" id="t-finds">This week<span class="dot" id="newDot" hidden></span></button>
   <button role="tab" data-tab="stories" id="t-stories">Stories</button>
   <button role="tab" data-tab="lineup" id="t-lineup">Lineup</button>
-  <button role="tab" data-tab="crew" id="t-crew">Crew</button>
   <button role="tab" data-tab="pack" id="t-pack">Packing</button>
   <button role="tab" data-tab="travel" id="t-travel">Getting there</button>
 </nav>
 <main>
   <section class="panel band" id="p-finds"><div class="wrap">
     <h2>Fresh for this week</h2>
-    <p class="lede">Every Sunday night Claude goes digging. It looks for new mixes from the acts your crew has starred, new recordings from the festival and Worldwide FM, and any lineup or ticket news. Your phone gets a ping when something good turns up.</p>
+    <p class="lede">Every Sunday night Claude goes digging. It looks for new mixes from acts on the lineup, new recordings from the festival and Worldwide FM, and any lineup or ticket news. Fresh finds are here by Monday morning.</p>
     <div class="scout" id="scout"><b>Scout</b><span id="scoutTxt">First run is this Sunday night.</span></div>
     <h2 style="margin-top:36px">Who's buzzing</h2>
     <p class="lede">Acts with real momentum right now: new records, big tours, standout sets, strong press. Claude re-ranks this every Sunday from what it finds, so it's a judgement call, not a chart.</p>
@@ -236,41 +235,15 @@ td{padding:8px 6px;border-bottom:1px solid var(--line)}
 
   <section class="panel band" id="p-lineup" hidden><div class="wrap">
     <h2>Lineup</h2>
-    <p class="lede">Star what you want to catch and it flags your clashes. The pink faces are friends who've starred the same act. Acts tagged "Back" played both years. Links only appear once Claude has checked them, and more get added each Sunday.</p>
+    <p class="lede">Star what you want to catch and it flags your clashes. Stars are saved on this phone. Acts tagged "Back" played both years. Links only appear once Claude has checked them, and more get added each Sunday.</p>
     <div class="bar">
       <div class="seg" id="yearSeg"><button type="button" data-year="2027">2027</button><button type="button" data-year="2026">2026</button></div>
       <div class="seg" id="daySeg"><button type="button" data-day="all">All days</button><button type="button" data-day="Thu">Thu</button><button type="button" data-day="Fri">Fri</button><button type="button" data-day="Sat">Sat</button><button type="button" data-day="Sun">Sun</button></div>
       <div class="seg" id="typeSeg"><button type="button" data-type="all">All acts</button><button type="button" data-type="dj">DJs</button><button type="button" data-type="live">Live</button></div>
-      <div class="seg" id="modeSeg"><button type="button" data-mode="all">Everyone</button><button type="button" data-mode="mine">My stars</button><button type="button" data-mode="crew">Crew stars</button></div>
+      <div class="seg" id="modeSeg"><button type="button" data-mode="all">Everyone</button><button type="button" data-mode="mine">My stars</button></div>
     </div>
     <div class="bar"><input id="q" type="search" placeholder="Search acts or stages" aria-label="Search acts" style="max-width:24em"><span id="lineSum"></span></div>
     <div id="acts"></div>
-  </div></section>
-
-  <section class="panel band" id="p-crew" hidden><div class="wrap">
-    <h2>The crew</h2>
-    <p class="lede">Anyone you share this page with as a Contributor shows up here once they've starred an act.</p>
-    <div class="two">
-      <div><h3>Who's in</h3><ul class="rank" id="who"></ul></div>
-      <div><h3>Crew favourites</h3><ul class="rank" id="favs"></ul></div>
-    </div>
-    <h2 style="margin-top:44px">Crew money</h2>
-    <p class="lede">Shared costs, split evenly, with the fewest payments needed to settle up. Everyone in the crew sees the same list.</p>
-    <div class="bar"><div class="chips" id="people"></div>
-      <form id="personForm" style="display:flex;gap:8px" autocomplete="off"><input id="pName" placeholder="Add a name" aria-label="Name" style="width:10em"><button class="btn ghost">Add</button></form>
-    </div>
-    <div class="two">
-      <div>
-        <form class="form" id="costForm" autocomplete="off" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) auto">
-          <input id="cWhat" placeholder="What for" required aria-label="What for">
-          <input id="cAmt" type="number" min="0" step="0.01" placeholder="£" required aria-label="Amount in pounds">
-          <select id="cBy" aria-label="Paid by"></select>
-          <button class="btn">Add</button>
-        </form>
-        <div id="costs"></div>
-      </div>
-      <aside><div class="big" id="perHead"></div><p style="margin:6px 0 18px;font-weight:600" id="perHeadL"></p><h3>Settle up</h3><ul class="settle" id="settle"></ul></aside>
-    </div>
   </div></section>
 
   <section class="panel band" id="p-pack" hidden><div class="wrap">
@@ -299,7 +272,7 @@ td{padding:8px 6px;border-bottom:1px solid var(--line)}
         <li><b>Bournemouth Airport</b> is closest by road, but you'll need a taxi because there's no festival shuttle from it.</li></ul></div>
       <div class="card"><h3>Driving</h3><ul>
         <li>Postcode: <b>BH21 5NA</b> (St Giles House, Wimborne St Giles). Follow the signs for the <b>Red Gate</b>.</li>
-        <li>Car-share with your crew and log fuel under Crew money.</li>
+        <li>Car-share with friends to split fuel and parking.</li>
         <li>Bring a trolley. It can be a long walk from the car park to the campsite.</li></ul></div>
       <div class="card"><h3>Going solo</h3><ul>
         <li>Drop a map pin on your tent and send it to someone at home.</li>
@@ -371,8 +344,7 @@ $('undo').onclick=()=>{if(undoFn)undoFn();undoFn=null;$('toast').hidden=true};
 
 let wq=Promise.resolve();
 const queue=fn=>{wq=wq.then(fn).catch(e=>{toast(e&&e.code==='invalid_argument'?'You can view this but not edit it. Ask for Contributor access.':'Couldn\'t save just now')})};
-const savePicks=()=>{local.stars=mine.stars;local.heard=mine.heard;saveLocal();if(DB&&me){const d={stars:mine.stars.slice(),heard:mine.heard.slice(),updated:new Date().toISOString()};queue(()=>DB.doc('picks/'+me).set(d))}};
-const saveCrew=()=>{local.crew=crew;saveLocal();if(DB&&live){const d=JSON.parse(JSON.stringify(crew));queue(()=>DB.doc('crew/main').set(d))}};
+const savePicks=()=>{local.stars=mine.stars;local.heard=mine.heard;saveLocal()};
 
 const actsFor=y=>y==='2027'?A27:A26;
 const keyOf=(y,a)=>y+':'+a.id;
@@ -423,28 +395,7 @@ const renderFinds=()=>{
     <button class="mini${h?' done':''}" type="button" data-act="heard" data-id="${esc(f.id)}" aria-pressed="${h}">${h?'Heard':f.kind==='set'?'Mark heard':'Seen it'}</button></li>`}).join('')}</ul>`}).join('');
 };
 
-const renderCrew=()=>{
-  const y=A27.length?'2027':'2026';
-  const ids=Object.keys(picks).filter(id=>Array.isArray(picks[id].stars)&&picks[id].stars.length);
-  if(me&&!ids.includes(me)&&mine.stars.length)ids.push(me);
-  $('who').innerHTML=ids.length?ids.map((id,i)=>{const s=id===me?mine.stars:picks[id].stars;return`<li><span class="face">${esc(initials(nameOf(id)))}</span><span><b>${esc(nameOf(id))}</b><span class="meta">${s.filter(k=>k.startsWith('2027:')).length} stars for 2027 · ${s.filter(k=>k.startsWith('2026:')).length} from 2026</span></span><span></span></li>`}).join(''):'<li><span></span><span class="meta">Nobody yet. Share the page and ask friends to star a few acts.</span><span></span></li>';
-  const tally={};ids.forEach(id=>(id===me?mine.stars:picks[id].stars).forEach(k=>{if(k.startsWith(y+':'))(tally[k]=tally[k]||[]).push(id)}));
-  const top=Object.entries(tally).sort((a,b)=>b[1].length-a[1].length).slice(0,10);
-  const find=k=>actsFor(y).find(a=>keyOf(y,a)===k);
-  $('favs').innerHTML=top.length?top.map(([k,w],i)=>{const a=find(k);return a?`<li><span class="n">${i+1}</span><span><b>${esc(a.name)}</b><span class="meta">${esc(a.day?DN[y][a.day]:'Day TBC')}${a.start?' · '+esc(a.start):''} · ${esc(a.stage||'')}</span>${storyBtn(a.name)}</span><span class="pill">${w.length} ★</span></li>`:''}).join(''):`<li><span></span><span class="meta">Star acts in the ${y} lineup and the crew's top picks show up here.</span><span></span></li>`;
-  const P=crew.people;
-  $('people').innerHTML=P.length?P.map(p=>`<span class="chip">${esc(p)}<button class="x" type="button" data-act="delPerson" data-name="${esc(p)}" aria-label="Remove ${esc(p)}">×</button></span>`).join(''):'<span class="meta">Add who\'s chipping in.</span>';
-  const sel=$('cBy').value;$('cBy').innerHTML=P.map(p=>`<option>${esc(p)}</option>`).join('');if(P.includes(sel))$('cBy').value=sel;
-  const tot=crew.costs.reduce((s,c)=>s+(+c.amt||0),0),share=P.length?tot/P.length:0;
-  $('costs').innerHTML=crew.costs.length?`<table class="stack"><thead><tr><th>What</th><th>Paid by</th><th class="num">Amount</th><th></th></tr></thead><tbody>${crew.costs.map(c=>`<tr><td data-l="What">${esc(c.what)}</td><td data-l="Paid by">${esc(c.by)}</td><td data-l="Amount" class="num">${gbp(+c.amt||0)}</td><td><button class="x" type="button" data-act="delCost" data-id="${esc(c.id)}" aria-label="Remove ${esc(c.what)}">×</button></td></tr>`).join('')}</tbody><tfoot><tr><td><b>Total</b></td><td></td><td class="num"><b>${gbp(tot)}</b></td><td></td></tr></tfoot></table>`:'<div class="empty">No shared costs yet.</div>';
-  $('perHead').textContent=gbp(share);$('perHeadL').textContent=P.length>1?`each, split ${P.length} ways`:P.length?'just one person so far':'add names to split costs';
-  const bal=P.map(p=>({p,v:crew.costs.filter(c=>c.by===p).reduce((s,c)=>s+(+c.amt||0),0)-share}));
-  const cr=bal.filter(b=>b.v>.005).sort((a,b)=>b.v-a.v),db=bal.filter(b=>b.v<-.005).map(b=>({p:b.p,v:-b.v})).sort((a,b)=>b.v-a.v),tx=[];let i=0,j=0;
-  while(i<db.length&&j<cr.length){const m=Math.min(db[i].v,cr[j].v);tx.push([db[i].p,cr[j].p,m]);db[i].v-=m;cr[j].v-=m;if(db[i].v<.005)i++;if(cr[j].v<.005)j++}
-  $('settle').innerHTML=P.length<2?'<li>Add two or more names and this works out who owes who.</li>':tx.length?tx.map(t=>`<li>${esc(t[0])} pays ${esc(t[1])} <b>${gbp(t[2])}</b></li>`).join(''):'<li>All square.</li>';
-};
-
-const PACK={Camp:['Tent (pitched once at home)','Sleeping bag for cold nights','Roll mat or air bed + pump','Camp chair','Head torch','Tent flag so you can find it at 3am','Spare pegs + mallet','Bin bags (leave no trace)'],Wear:['Waterproof jacket','Wellies or waterproof boots','Comfy dancing shoes','Warm layer for nights','Sun cream + hat','Lots of spare socks','Earplugs'],Carry:['Ticket in app + screenshot','Bank card + a bit of cash','ID','Power bank (fully charged)','Phone cable','Refillable water bottle','Bum bag or crossbody'],Wash:['Toothbrush + paste','Wet wipes','Hand sanitiser','Loo roll','Plasters + any meds','Small towel'],Food:['Breakfast bits + snacks','Drinks allowance (cans or wine, no glass)','Camp stove + gas']};
+const renderCrew=()=>{};const PACK={Camp:['Tent (pitched once at home)','Sleeping bag for cold nights','Roll mat or air bed + pump','Camp chair','Head torch','Tent flag so you can find it at 3am','Spare pegs + mallet','Bin bags (leave no trace)'],Wear:['Waterproof jacket','Wellies or waterproof boots','Comfy dancing shoes','Warm layer for nights','Sun cream + hat','Lots of spare socks','Earplugs'],Carry:['Ticket in app + screenshot','Bank card + a bit of cash','ID','Power bank (fully charged)','Phone cable','Refillable water bottle','Bum bag or crossbody'],Wash:['Toothbrush + paste','Wet wipes','Hand sanitiser','Loo roll','Plasters + any meds','Small towel'],Food:['Breakfast bits + snacks','Drinks allowance (cans or wine, no glass)','Camp stove + gas']};
 if(!Array.isArray(local.pack)){local.pack=Object.entries(PACK).flatMap(([c,a])=>a.map(t=>({id:Math.random().toString(36).slice(2,9),c,t,done:false})));saveLocal()}
 const renderPack=()=>{const P=local.pack,done=P.filter(p=>p.done).length,pc=P.length?Math.round(done/P.length*100):0;
   $('packMeter').firstElementChild.style.width=pc+'%';$('packMeter').setAttribute('aria-label',pc+'% packed');$('packCount').textContent=`${done} of ${P.length} packed`;
@@ -467,16 +418,11 @@ document.addEventListener('click',e=>{
   if(a==='star'){const k=b.dataset.k,i=mine.stars.indexOf(k);i<0?mine.stars.push(k):mine.stars.splice(i,1);savePicks();renderActs();renderCrew()}
   else if(a==='heard'){const id=b.dataset.id,i=mine.heard.indexOf(id);i<0?mine.heard.push(id):mine.heard.splice(i,1);savePicks();renderFinds()}
   else if(a==='delPack'){const before=JSON.stringify(local.pack);local.pack=local.pack.filter(p=>p.id!==b.dataset.id);saveLocal();renderPack();toast('Item removed',()=>{local.pack=JSON.parse(before);saveLocal();renderPack()})}
-  else if(a==='delCost'||a==='delPerson'){const before=JSON.stringify(crew);
-    if(a==='delCost')crew.costs=crew.costs.filter(c=>c.id!==b.dataset.id);else{crew.people=crew.people.filter(p=>p!==b.dataset.name);crew.costs=crew.costs.filter(c=>crew.people.includes(c.by))}
-    saveCrew();renderCrew();toast('Removed',()=>{crew=JSON.parse(before);saveCrew();renderCrew()})}
 });
 document.addEventListener('change',e=>{const c=e.target;if(c.dataset.act==='pack'){const p=local.pack.find(x=>x.id===c.dataset.id);if(p){p.done=c.checked;saveLocal();renderPack()}}});
 let qt=0;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{V.q=e.target.value;renderActs()},150)});
 $('packForm').addEventListener('submit',e=>{e.preventDefault();const t=$('pItem').value.trim();if(!t)return;local.pack.push({id:Math.random().toString(36).slice(2,9),c:$('pCat').value,t,done:false});saveLocal();$('pItem').value='';renderPack()});
 $('packReset').onclick=()=>{const before=JSON.stringify(local.pack);local.pack.forEach(p=>p.done=false);saveLocal();renderPack();toast('All unticked',()=>{local.pack=JSON.parse(before);saveLocal();renderPack()})};
-$('personForm').addEventListener('submit',e=>{e.preventDefault();const n=$('pName').value.trim();if(!n||crew.people.includes(n))return;crew.people.push(n);$('pName').value='';saveCrew();renderCrew()});
-$('costForm').addEventListener('submit',e=>{e.preventDefault();const amt=parseFloat($('cAmt').value),w=$('cWhat').value.trim(),by=$('cBy').value;if(!w||!(amt>=0)||!by)return;crew.costs.push({id:Math.random().toString(36).slice(2,9),what:w,amt,by});$('cWhat').value='';$('cAmt').value='';saveCrew();renderCrew()});
 
 let stories=[],storyMeta=null,TTS=null,ttsOn=false,cur=null,devSpeaking=false;
 const VOICES=[['buttery','Warm voice'],['airy','Light voice'],['glassy','Clear voice'],['rounded','Rich voice']];
@@ -549,7 +495,7 @@ $('reader').addEventListener('close',stopAll);
 $('rVoice').innerHTML=VOICES.map(([v,l])=>`<option value="${v}">${l}</option>`).join('');$('rVoice').value=local.voice||'buttery';$('rRate').value=String(local.rate||1);
 $('rVoice').onchange=()=>{local.voice=$('rVoice').value;saveLocal();if(TTS&&ttsState!=='idle')startReading()};
 $('rRate').onchange=()=>{local.rate=+$('rRate').value;saveLocal();AU.playbackRate=local.rate;if(TTS)TTS.setRate?.(local.rate)};
-const TABS=['finds','stories','lineup','crew','pack','travel'];
+const TABS=['finds','stories','lineup','pack','travel'];
 const show=()=>{const h=location.hash.slice(1),t=TABS.includes(h)?h:'finds';TABS.forEach(x=>{$('p-'+x).hidden=x!==t;$('t-'+x).setAttribute('aria-selected',x===t)})};
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.tab;show()});
 window.addEventListener('hashchange',show);show();
@@ -565,17 +511,11 @@ fetch('lineup-2026.csv').then(r=>r.ok?r.text():'').then(t=>{
 }).catch(()=>{});
 render();
 
-const use=n=>window.claude&&window.claude.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
+// Plain website: no Claude, no shared database, no AI. Everything comes from data/site.json,
+// and your stars and packing list are saved on this phone only.
 (async()=>{
-  // Cost fail-safe: this page never calls Claude's AI voice or any AI feature. Stories play pre-recorded MP3s;
-  // without a recording it falls back to the device's own built-in voice, which is free and runs on the phone.
-  [DB,U]=await Promise.all([use('db'),use('user')]);TTS=null;
-  if(false&&TTS){try{TTS.onState(({state})=>{ttsState=state;setBtns(state)});TTS.onLine(({id})=>{if(id)mark(id)});TTS.setRate?.(local.rate||1)}catch(e){TTS=null}}
   renderStories();
-  if(U){try{me=await U.id()}catch(e){me=null}}
-  if(!DB){
-    const tc=$('t-crew');if(tc)tc.hidden=true;if(location.hash==='#crew'){location.hash='finds'}
-    try{const r=await fetch('data/site.json',{cache:'no-cache'});if(!r.ok)return;const v=await r.json();
+  try{const r=await fetch('data/site.json',{cache:'no-cache'});if(!r.ok)return;const v=await r.json();
       const S=x=>x==null?'':String(x);
       stories=(Array.isArray(v.stories)?v.stories:[]).map(s=>({id:S(s.id),name:S(s.name),type:s.type==='dj'?'dj':'live',week:S(s.week),order:+s.order||9,headline:S(s.headline),standfirst:S(s.standfirst),paras:Array.isArray(s.paras)?s.paras.map(S):[],facts:Array.isArray(s.facts)?s.facts.filter(f=>f&&f.k).map(f=>({k:S(f.k),v:S(f.v)})):[],atWoh:S(s.atWoh),listen:Array.isArray(s.listen)?s.listen:[],sources:Array.isArray(s.sources)?s.sources:[],readMins:+s.readMins||3,audio:/^audio\/[a-z0-9-]+\.mp3$/.test(S(s.audio))?S(s.audio):'',audioSecs:+s.audioSecs||0})).filter(s=>s.name);
       storyMeta=v.storyMeta||null;scout=v.scout||null;buzz=v.buzz||null;
@@ -585,31 +525,6 @@ const use=n=>window.claude&&window.claude.use?window.claude.use(n).catch(()=>nul
       if(A27.length&&!V.touched)V.year='2027';
       render();
     }catch(e){}
-    return;
-  }
-  let waiting=setTimeout(()=>{$('scoutTxt').textContent='Can\'t reach the shared data yet. Your stars are saved on this device for now.'},10000);
-  const ok=()=>{if(waiting){clearTimeout(waiting);waiting=null}};
-  const err=()=>{ok()};
-  const resolveNames=()=>{if(!U||!U.profiles)return;const ids=Object.keys(picks).filter(id=>id!==me&&!(id in NAMES));if(!ids.length)return;
-    U.profiles(ids).then(ps=>{ids.forEach(id=>NAMES[id]=(ps&&ps[id]&&ps[id].name)||'');renderActs();renderCrew()}).catch(()=>{})};
-  const unPicks=DB.collection('picks').onSnapshot(s=>{ok();picks={};s.docs.forEach(d=>{const v=d.data()||{};picks[d.id]={stars:Array.isArray(v.stars)?v.stars.map(String):[],heard:Array.isArray(v.heard)?v.heard.map(String):[]}});
-    if(me&&picks[me]&&!live){const p=picks[me];mine.stars=[...new Set([...p.stars,...mine.stars])];mine.heard=[...new Set([...p.heard,...mine.heard])];if(mine.stars.length!==p.stars.length||mine.heard.length!==p.heard.length)savePicks()}
-    else if(me&&!picks[me]&&!live&&(mine.stars.length||mine.heard.length))savePicks();
-    else if(me&&picks[me]&&live){mine.stars=picks[me].stars.slice();mine.heard=picks[me].heard.slice();local.stars=mine.stars;local.heard=mine.heard;saveLocal()}
-    live=true;resolveNames();renderActs();renderCrew();renderFinds()},err);
-  const unL=DB.doc('lineup/y2027').onSnapshot(s=>{ok();const v=s.exists?s.data():null;A27=v&&Array.isArray(v.acts)?v.acts.filter(a=>a&&a.name).map((a,i)=>({id:String(a.id||'n'+i),name:String(a.name),day:DAYS.includes(a.day)?a.day:'',start:a.start?String(a.start):'',end:a.end?String(a.end):'',stage:a.stage?String(a.stage):'',type:a.type==='dj'?'dj':'live'})):[];
-    if(A27.length&&V.year==='2026'&&!V.touched)V.year='2027';if(!A27.length)V.year='2026';renderActs();renderCrew();renderBuzz()},err);
-  const unF=DB.collection('finds').orderBy('week','desc').limit(300).onSnapshot(s=>{ok();finds=s.docs.map(d=>{const v=d.data()||{};return{id:d.id,kind:String(v.kind||'news'),title:String(v.title||'Untitled'),url:String(v.url||''),who:v.who?String(v.who):'',source:v.source?String(v.source):'',date:v.date?String(v.date):'',note:v.note?String(v.note):'',week:v.week?String(v.week):'',rank:+v.rank||99}});renderFinds()},err);
-  const unK=DB.doc('links/artists').onSnapshot(s=>{ok();const v=s.exists?s.data():null;LINKS=v&&v.items&&typeof v.items==='object'?v.items:{};renderActs();renderBuzz()},err);
-  const unSt=DB.collection('stories').orderBy('week','desc').limit(500).onSnapshot(s=>{ok();stories=s.docs.map(d=>{const v=d.data()||{};return{id:d.id,name:String(v.name||''),type:v.type==='dj'?'dj':'live',week:v.week?String(v.week):'',order:+v.order||9,headline:String(v.headline||''),standfirst:String(v.standfirst||''),paras:Array.isArray(v.paras)?v.paras.map(String):[],facts:Array.isArray(v.facts)?v.facts.filter(f=>f&&f.k).map(f=>({k:String(f.k),v:String(f.v||'')})):[],atWoh:v.atWoh?String(v.atWoh):'',listen:Array.isArray(v.listen)?v.listen:[],sources:Array.isArray(v.sources)?v.sources:[],readMins:+v.readMins||3,audio:/^audio\/[a-z0-9-]+\.mp3$/.test(String(v.audio||''))?String(v.audio):'',audioSecs:+v.audioSecs||0}}).filter(s=>s.name);renderStories();renderActs();renderBuzz();renderCrew()},err);
-  const unSM=DB.doc('meta/stories').onSnapshot(s=>{ok();storyMeta=s.exists?s.data():null;renderStories()},err);
-  const unB=DB.doc('buzz/current').onSnapshot(s=>{ok();buzz=s.exists?s.data():null;renderBuzz()},err);
-  const unS=DB.doc('meta/scout').onSnapshot(s=>{ok();scout=s.exists?s.data():null;renderFinds()},err);
-  let crewSeen=false;
-  const unC=DB.doc('crew/main').onSnapshot(s=>{ok();const v=s.exists?s.data():null;
-    if(v){crew={people:Array.isArray(v.people)?v.people.map(String):[],costs:Array.isArray(v.costs)?v.costs.map(c=>({id:String(c.id),what:String(c.what||''),amt:+c.amt||0,by:String(c.by||'')})):[]};local.crew=crew;saveLocal()}
-    else if(!crewSeen&&(crew.people.length||crew.costs.length)){live=true;saveCrew()}
-    crewSeen=true;renderCrew()},err);
 })();
 document.querySelectorAll('#yearSeg button').forEach(b=>b.addEventListener('click',()=>V.touched=true));
 }

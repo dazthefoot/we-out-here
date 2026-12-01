@@ -332,7 +332,14 @@
   "perWeek": 5,
   "themes": {
    "2026-11-30": "Roots of the village"
-  }
+  },
+  "featured": [
+   "Gilles Peterson",
+   "Gary Bartz",
+   "Yazmin Lacey",
+   "Shy One",
+   "Momoko Gill"
+  ]
  },
  "scout": {
   "lastRun": "2026-11-30T21:40:00Z",
