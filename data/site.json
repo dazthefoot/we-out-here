@@ -3536,6 +3536,227 @@
    "from": "Liverpool",
    "page": "https://weoutherefestival.com/artist/macca/",
    "checked": "2026-12-01"
+  },
+  "stereolab": {
+   "name": "Stereolab",
+   "bio": "British-French band formed in 1990 around Tim Gane and Lætitia Sadier, mixing vintage keyboards and motorik beats with dreamy vocals.",
+   "tags": [
+    "Avant-pop",
+    "Indietronica",
+    "Post-rock"
+   ],
+   "from": "London",
+   "page": "https://en.wikipedia.org/wiki/Stereolab",
+   "checked": "2026-12-01"
+  },
+  "arthur verocai with nu civilisation orchestra": {
+   "name": "Arthur Verocai with Nu Civilisation Orchestra",
+   "bio": "Brazilian composer and arranger whose 1972 self-titled album became a cult favourite; here with the Nu Civilisation Orchestra.",
+   "tags": [
+    "Bossa nova",
+    "Soul jazz",
+    "MPB"
+   ],
+   "from": "Rio de Janeiro",
+   "page": "https://en.wikipedia.org/wiki/Arthur_Verocai",
+   "checked": "2026-12-01"
+  },
+  "ana frango eletrico": {
+   "name": "Ana Frango Elétrico",
+   "bio": "Rio singer-songwriter, multi-instrumentalist and producer whose 2023 album Me Chama de Gato Que Eu Sou Sua earned a Latin Grammy nomination.",
+   "tags": [
+    "MPB",
+    "Funk",
+    "Pop"
+   ],
+   "from": "Rio de Janeiro",
+   "page": "https://en.wikipedia.org/wiki/Ana_Frango_El%C3%A9trico",
+   "checked": "2026-12-01"
+  },
+  "mad professor": {
+   "name": "Mad Professor",
+   "bio": "Guyana-born British dub producer behind the Ariwa label, who has worked with Lee \"Scratch\" Perry and remixed Massive Attack and Sade.",
+   "tags": [
+    "Dub",
+    "Reggae"
+   ],
+   "from": "Georgetown, Guyana",
+   "page": "https://en.wikipedia.org/wiki/Mad_Professor",
+   "checked": "2026-12-01"
+  },
+  "da lata": {
+   "name": "Da Lata",
+   "bio": "London group led by Chris Franck and DJ Patrick Forge, remoulding Brazilian music with a club-culture edge since the 1990s.",
+   "tags": [
+    "Brazilian",
+    "Afro-Brazilian",
+    "Dance"
+   ],
+   "from": "London",
+   "page": "https://dalata-agogo.bandcamp.com/community",
+   "checked": "2026-12-01"
+  },
+  "isaiah collier": {
+   "name": "Isaiah Collier",
+   "bio": "Chicago saxophonist and composer from the South Side, an AACM member whose suite The Story of 400 Years traces Black American history.",
+   "tags": [
+    "Jazz",
+    "Spiritual jazz"
+   ],
+   "from": "Chicago",
+   "page": "https://en.wikipedia.org/wiki/Isaiah_Collier_(musician)",
+   "checked": "2026-12-01"
+  },
+  "steam down": {
+   "name": "Steam Down",
+   "bio": "Collective and weekly night founded by multi-instrumentalist Ahnansé in 2017, mixing jazz, broken beat, grime and future soul.",
+   "tags": [
+    "Jazz",
+    "Broken beat",
+    "Grime"
+   ],
+   "from": "South East London",
+   "page": "https://soundcloud.com/steamdown",
+   "checked": "2026-12-01"
+  },
+  "yukimi": {
+   "name": "Yukimi",
+   "bio": "Little Dragon frontwoman Yukimi Nagano, whose debut solo album For You came out on Ninja Tune in 2025.",
+   "tags": [
+    "Soul",
+    "Folk",
+    "Electronic"
+   ],
+   "from": "Sweden",
+   "page": "https://music.apple.com/artist/1768967173",
+   "checked": "2026-12-01"
+  },
+  "keiyaa": {
+   "name": "Keiyaa",
+   "bio": "South Side Chicago singer, saxophonist and producer whose debut Forever, Ya Girl was followed by Hooke's Law on XL in 2025.",
+   "tags": [
+    "Neo soul",
+    "Avant R&B"
+   ],
+   "from": "Chicago",
+   "page": "https://en.wikipedia.org/wiki/Keiyaa",
+   "checked": "2026-12-01"
+  },
+  "audrey powne": {
+   "name": "Audrey Powne",
+   "bio": "UK-based Melbourne trumpeter, singer and composer whose debut album From the Fire earned an ARIA nomination.",
+   "tags": [
+    "Jazz",
+    "Soul",
+    "R&B"
+   ],
+   "from": "Melbourne, Australia",
+   "page": "https://audreypowne.bandcamp.com/track/taboo",
+   "checked": "2026-12-01"
+  },
+  "prosumer": {
+   "name": "Prosumer",
+   "bio": "Achim Brandenburg, the house-obsessed former Panorama Bar resident and Hard Wax record digger, known for warm, jacking Chicago-rooted sets.",
+   "tags": [
+    "House",
+    "Deep house"
+   ],
+   "from": "Saarbrücken / Berlin",
+   "page": "https://ra.co/podcast/70",
+   "checked": "2026-12-01"
+  },
+  "tornado wallace": {
+   "name": "Tornado Wallace",
+   "bio": "Berlin-based Melbourne producer Lewie Day, with records on Running Back, Optimo Music, Ghostly and !K7.",
+   "tags": [
+    "House",
+    "Leftfield pop",
+    "Ambient"
+   ],
+   "from": "Melbourne / Berlin",
+   "page": "https://ra.co/dj/tornadowallace/biography",
+   "checked": "2026-12-01"
+  },
+  "dj lag": {
+   "name": "DJ Lag",
+   "bio": "Durban DJ and producer regarded as a pioneer of gqom, who worked on Beyoncé's My Power.",
+   "tags": [
+    "Gqom",
+    "Amapiano"
+   ],
+   "from": "Durban, South Africa",
+   "page": "https://en.wikipedia.org/wiki/DJ_Lag",
+   "checked": "2026-12-01"
+  },
+  "zora jones": {
+   "name": "Zora Jones",
+   "bio": "Austrian producer, DJ and visual artist who co-founded the Fractal Fantasy label, with the 2020 album Ten Billion Angels.",
+   "tags": [
+    "Electronic",
+    "Footwork",
+    "Bass"
+   ],
+   "from": "Austria",
+   "page": "https://en.wikipedia.org/wiki/Zora_Jones",
+   "checked": "2026-12-01"
+  },
+  "ruf dug": {
+   "name": "Ruf Dug",
+   "bio": "Manchester producer, NTS host, record shop owner and Ruf Kutz label boss, mixing Balearic, street soul and everything in between.",
+   "tags": [
+    "Balearic",
+    "Street soul",
+    "House"
+   ],
+   "from": "Manchester",
+   "page": "https://ra.co/events/1927364",
+   "checked": "2026-12-01"
+  },
+  "al wooton": {
+   "name": "Al Wooton",
+   "bio": "Producer and DJ (formerly Deadboy) who runs the Trule and Amidah labels, working between techno, dub and UK garage, and is one third of Holy Tongue.",
+   "tags": [
+    "Techno",
+    "Dub",
+    "UK garage"
+   ],
+   "from": "",
+   "page": "https://ra.co/events/2051834",
+   "checked": "2026-12-01"
+  },
+  "bradley zero": {
+   "name": "Bradley Zero",
+   "bio": "Leeds-born, Peckham-based DJ and NTS host who founded the Rhythm Section party and label, and was part of the original Boiler Room team.",
+   "tags": [
+    "House",
+    "Jazz",
+    "Soul"
+   ],
+   "from": "Leeds / London",
+   "page": "https://ra.co/dj/bradleyzero/biography",
+   "checked": "2026-12-01"
+  },
+  "anz b2b commodo": {
+   "name": "Anz B2B Commodo",
+   "bio": "Manchester DJ and producer Anz, a champion of UK club music from 2-step to hardcore, with releases on Hessle Audio and Ninja Tune; here back to back with Commodo.",
+   "tags": [
+    "UK garage",
+    "Electro",
+    "Jungle"
+   ],
+   "from": "Manchester",
+   "page": "https://ra.co/reviews/34374",
+   "checked": "2026-12-01"
+  },
+  "jimpster": {
+   "name": "Jimpster",
+   "bio": "Jamie Odell, deep house producer and co-founder of Freerange Records, known since his 1997 album Messages From The Hub.",
+   "tags": [
+    "Deep house"
+   ],
+   "from": "UK",
+   "page": "https://ra.co/dj/jimpster/biography",
+   "checked": "2026-12-01"
   }
  }
 }
