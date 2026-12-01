@@ -12,13 +12,13 @@
 <meta name="apple-mobile-web-app-title" content="WOH 2027">
 <meta name="description" content="Lineup, clashes, mixes and stories for We Out Here 2027.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://dazthefoot.github.io/we-out-here/">
+<meta property="og:url" content="https://woh.inkroomsolutions.com/">
 <meta property="og:title" content="We Out Here 2027 Companion">
 <meta property="og:description" content="Lineup, clashes, mixes and stories for We Out Here 2027.">
-<meta property="og:image" content="https://dazthefoot.github.io/we-out-here/img/og.jpg">
+<meta property="og:image" content="https://woh.inkroomsolutions.com/img/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://dazthefoot.github.io/we-out-here/img/og.jpg">
+<meta name="twitter:image" content="https://woh.inkroomsolutions.com/img/og.jpg">
 
 <title>We Out Here Companion</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -459,7 +459,7 @@ const FDATES={2026:{Thu:'2026-08-20',Fri:'2026-08-21',Sat:'2026-08-22',Sun:'2026
 const addDays=(ymd,n)=>{const d=new Date(ymd+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
 const actTimes=(y,a)=>{if(!a.day||!a.start||!FDATES[y])return null;const base=FDATES[y][a.day];const sh=+a.start.split(':')[0];const sd=sh<6?addDays(base,1):base;const s=ukDate(sd,a.start);
   let e=null;if(a.end){const eh=+a.end.split(':')[0];let ed=eh<6?addDays(base,1):base;e=ukDate(ed,a.end);if(e<=s)e=ukDate(addDays(ed,1),a.end)}if(!e||e<=s)e=new Date(s.getTime()+60*6e4);return{s,e}};
-const actEvent=(y,a)=>{const tm=actTimes(y,a);if(!tm)return null;return{uid:'woh-'+y+'-'+String(a.id).replace(/[^a-z0-9-]/gi,'')+'@dazthefoot.github.io',title:a.name+' · We Out Here',start:tm.s,end:tm.e,loc:(a.stage||'We Out Here')+', We Out Here, Wimborne St Giles, Dorset',desc:'Starred in your We Out Here companion.',url:'https://dazthefoot.github.io/we-out-here/#lineup',alarm:15}};
+const actEvent=(y,a)=>{const tm=actTimes(y,a);if(!tm)return null;return{uid:'woh-'+y+'-'+String(a.id).replace(/[^a-z0-9-]/gi,'')+'@dazthefoot.github.io',title:a.name+' · We Out Here',start:tm.s,end:tm.e,loc:(a.stage||'We Out Here')+', We Out Here, Wimborne St Giles, Dorset',desc:'Starred in your We Out Here companion.',url:'https://woh.inkroomsolutions.com/#lineup',alarm:15}};
 const starredActs=y=>actsFor(y).filter(a=>mine.stars.includes(keyOf(y,a)));
 // friends
 const loadFriends=()=>{local.friends=local.friends&&typeof local.friends==='object'?local.friends:{};picks={};NAMES={};Object.entries(local.friends).forEach(([n,f])=>{const id='f:'+n;picks[id]={stars:Array.isArray(f.stars)?f.stars:[]};NAMES[id]=n});
@@ -518,7 +518,7 @@ const renderOnNow=()=>{const el=$('onNow');const now=nowOverride||new Date();let
   const li=x=>`<li class="${me(x)?'me':''}"><b>${esc(x.a.name)}</b><span>${esc(x.a.stage||'')} · ${esc(x.a.start)}${x.a.end?'–'+esc(x.a.end):''}</span></li>`;
   el.innerHTML=`<section class="onnow"><h3><i></i>On now at We Out Here</h3><div class="cols2"><div><h4>Playing now</h4><ul>${on.map(li).join('')||'<li>Nothing on right now.</li>'}</ul></div><div><h4>Next 90 minutes</h4><ul>${nx.map(li).join('')||'<li>Nothing starting soon.</li>'}</ul></div></div></section>`};
 setInterval(renderOnNow,60000);
-const festEvent=()=>downloadICS([{uid:'woh-2027-festival@dazthefoot.github.io',title:'We Out Here 2027',allDay:'20270819',endDay:'20270823',loc:'St Giles House, Wimborne St Giles, Dorset BH21 5NA',desc:'Gates open Thursday from midday.',url:'https://dazthefoot.github.io/we-out-here/'}],'we-out-here-2027.ics');
+const festEvent=()=>downloadICS([{uid:'woh-2027-festival@dazthefoot.github.io',title:'We Out Here 2027',allDay:'20270819',endDay:'20270823',loc:'St Giles House, Wimborne St Giles, Dorset BH21 5NA',desc:'Gates open Thursday from midday.',url:'https://woh.inkroomsolutions.com/'}],'we-out-here-2027.ics');
 
 const safeUrl=u=>/^https:\/\//.test(String(u||''))?String(u):'';
 const DAYS=['Thu','Fri','Sat','Sun'];
