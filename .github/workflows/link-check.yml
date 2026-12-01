@@ -1,0 +1,26 @@
+name: Weekly link check
+on:
+  schedule:
+    - cron: '17 9 * * 3'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every link in the data file
+        run: python3 scripts/check_links.py data/site.json
+      - name: Open or update the "Broken links" issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(cat broken.count)
+          existing=$(gh issue list --state open --search "Broken links in:title" --json number --jq '.[0].number')
+          if [ "$n" -gt 0 ]; then
+            if [ -n "$existing" ]; then gh issue comment "$existing" --body-file linkcheck.md; else gh issue create --title "Broken links found by the weekly check" --body-file linkcheck.md; fi
+          elif [ -n "$existing" ]; then
+            gh issue close "$existing" --comment "All links passed this week's check."
+          fi

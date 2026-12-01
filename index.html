@@ -2,7 +2,23 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2b7a3a">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="WOH 2027">
+<meta name="description" content="Lineup, clashes, mixes and stories for We Out Here 2027.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dazthefoot.github.io/we-out-here/">
+<meta property="og:title" content="We Out Here 2027 Companion">
+<meta property="og:description" content="Lineup, clashes, mixes and stories for We Out Here 2027.">
+<meta property="og:image" content="https://dazthefoot.github.io/we-out-here/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dazthefoot.github.io/we-out-here/img/og.jpg">
+
 <title>We Out Here Companion</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
@@ -222,6 +238,47 @@ nav button[aria-selected=true]{box-shadow:3px 3px 0 var(--pink)}
 .know{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,22em),1fr));gap:0 28px;margin-top:8px}
 .know div{padding:12px 0;border-bottom:1px solid var(--line)}.know b{display:block}
 .xnote{font-size:14px;color:var(--soft);margin-top:18px}
+
+.tact{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tbtn{min-height:40px;padding:0 16px;border-radius:999px;border:2px solid #13201a;background:transparent;color:#13201a;font:700 14px Figtree,sans-serif;cursor:pointer}
+.tbtn.dark{background:#13201a;color:#fbf3e2}
+.itip{margin:10px 0 0;font-size:14px;color:#13201a}
+.plan{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 4px}
+.pbtn{min-height:42px;padding:0 16px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font:700 15px Figtree,sans-serif;cursor:pointer}
+#shareBtn{background:none;color:var(--ink)}
+.fchips{display:inline-flex;flex-wrap:wrap;gap:6px}
+.fchip{display:inline-flex;align-items:center;gap:6px;padding:4px 6px 4px 10px;border-radius:999px;background:color-mix(in srgb,var(--pink) 14%,var(--bg));font-size:14px;font-weight:700}
+.fchip button{border:0;background:none;color:var(--ink);font-size:16px;cursor:pointer;width:26px;height:26px}
+.smsg{font-size:14px;color:var(--green);font-weight:700}
+.shareform{display:flex;flex-wrap:wrap;gap:8px;align-items:center;width:100%;margin-top:4px}
+.shareform input{min-height:42px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:16px Figtree,sans-serif;flex:1 1 12em;max-width:18em}
+.fin{margin:14px 0;padding:16px 18px;border-radius:16px;background:#13201a;color:#fbf3e2;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.fin b{color:#f2c14e}.fin .sp{flex:1 1 14em}
+.fin button{min-height:40px;padding:0 14px;border-radius:999px;border:2px solid #f2c14e;background:#f2c14e;color:#13201a;font:700 14px Figtree,sans-serif;cursor:pointer}
+.fin button.o{background:none;color:#f2c14e}
+.wk{margin:12px 0 18px;padding:20px;border-radius:18px;background:var(--paper);color:#13201a;border:2px solid #13201a;box-shadow:6px 6px 0 #13201a}
+.wk h3{margin:14px 0 6px;font-size:18px;color:#13201a}.wk h3:first-of-type{margin-top:4px}
+.wk ol{list-style:none;margin:0;padding:0}
+.wk li{display:grid;grid-template-columns:7.4em minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(19,32,26,.25)}
+.wk li .tm{font:700 15px Figtree,sans-serif;font-variant-numeric:tabular-nums}
+.wk li .st{display:block;font-size:13px;color:#55665b}
+.wk li.cl .tm{color:#d8246a}.wk .clx{font-size:12px;font-weight:800;color:#fff;background:#d8246a;padding:2px 7px;border-radius:5px;margin-left:6px}
+.wk li .cal{border:1.5px solid #13201a;background:none;border-radius:999px;min-height:32px;padding:0 10px;font:700 12px Figtree,sans-serif;cursor:pointer;color:#13201a}
+.wk .wact{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.wk .wact button{min-height:42px;padding:0 16px;border-radius:999px;border:2px solid #13201a;background:#13201a;color:#fbf3e2;font:700 14px Figtree,sans-serif;cursor:pointer}
+.wk .wact button.o{background:none;color:#13201a}
+.wk .wnote{font-size:14px;color:#55665b;margin:10px 0 0}
+.onnow{margin:0 0 22px;padding:18px 20px;border-radius:18px;background:#13201a;color:#fbf3e2;border:2px solid #13201a;box-shadow:6px 6px 0 var(--pink)}
+.onnow h3{margin:0 0 4px;color:#f2c14e;font-size:20px;display:flex;align-items:center;gap:10px}
+.onnow h3 i{width:10px;height:10px;border-radius:50%;background:#ff4d6d;box-shadow:0 0 0 0 rgba(255,77,109,.7);animation:live 1.6s infinite}
+@keyframes live{70%{box-shadow:0 0 0 10px rgba(255,77,109,0)}100%{box-shadow:0 0 0 0 rgba(255,77,109,0)}}
+.onnow .cols2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18em),1fr));gap:6px 24px;margin-top:8px}
+.onnow h4{margin:8px 0 4px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#cbbfa9}
+.onnow ul{list-style:none;margin:0;padding:0}
+.onnow li{padding:6px 0;border-bottom:1px solid rgba(251,243,226,.12);font-size:15px}
+.onnow li b{color:#fff}.onnow li.me b{color:#f2c14e}.onnow li.me b::before{content:"★ "}
+.onnow li span{color:#cbbfa9;font-size:13px;display:block}
+@media(prefers-reduced-motion:reduce){.onnow h3 i{animation:none}}
 </style>
 </head>
 <body>
@@ -232,6 +289,8 @@ nav button[aria-selected=true]{box-shadow:3px 3px 0 var(--pink)}
     <h1>We Out Here 2027</h1>
     <p>19–22 August · Wimborne St Giles, Dorset</p>
     <div class="count"><b id="days">–</b><span id="cdl">days to gates</span></div>
+    <div class="tact"><button class="tbtn" type="button" id="calFest">+ Add to calendar</button><button class="tbtn dark" type="button" id="installBtn" hidden>Install the app</button></div>
+    <p class="itip" id="installTip" hidden>On iPhone or iPad: tap the Share button, then "Add to Home Screen". It then opens like an app and works with no signal.</p>
   </div></div>
 </header>
 <ul class="dates" aria-label="Key dates">
@@ -252,6 +311,7 @@ nav button[aria-selected=true]{box-shadow:3px 3px 0 var(--pink)}
 </nav>
 <main>
   <section class="panel band" id="p-finds"><div class="wrap">
+    <div id="onNow"></div>
     <h2>Fresh for this week</h2>
     <p class="lede">Every Sunday night Claude goes digging. It looks for new mixes from acts on the lineup, new recordings from the festival and Worldwide FM, and any lineup or ticket news. Fresh finds are here by Monday morning.</p>
     <div class="scout" id="scout"><b>Scout</b><span id="scoutTxt">First run is this Sunday night.</span></div>
@@ -286,8 +346,16 @@ nav button[aria-selected=true]{box-shadow:3px 3px 0 var(--pink)}
       <div class="seg" id="yearSeg"><button type="button" data-year="2027">2027</button><button type="button" data-year="2026">2026</button></div>
       <div class="seg" id="daySeg"><button type="button" data-day="all">All days</button><button type="button" data-day="Thu">Thu</button><button type="button" data-day="Fri">Fri</button><button type="button" data-day="Sat">Sat</button><button type="button" data-day="Sun">Sun</button></div>
       <div class="seg" id="typeSeg"><button type="button" data-type="all">All acts</button><button type="button" data-type="dj">DJs</button><button type="button" data-type="live">Live</button></div>
-      <div class="seg" id="modeSeg"><button type="button" data-mode="all">Everyone</button><button type="button" data-mode="mine">My stars</button></div>
+      <div class="seg" id="modeSeg"><button type="button" data-mode="all">Everyone</button><button type="button" data-mode="mine">My stars</button><button type="button" data-mode="friends" id="modeFriends" hidden>With friends</button></div>
     </div>
+    <div id="planIn"></div>
+    <div class="plan">
+      <button class="pbtn" type="button" id="wkBtn" aria-expanded="false">My weekend</button>
+      <button class="pbtn" type="button" id="shareBtn">Share my plan</button>
+      <span id="friendChips" class="fchips"></span>
+      <span id="shareMsg" class="smsg" role="status"></span>
+    </div>
+    <div id="weekend" class="wk" hidden></div>
     <div class="bar"><input id="q" type="search" placeholder="Search acts or stages" aria-label="Search acts" style="max-width:24em"><span id="lineSum"></span></div>
     <div id="acts"></div>
   </div></section>
@@ -351,6 +419,106 @@ nav button[aria-selected=true]{box-shadow:3px 3px 0 var(--pink)}
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// ---- App install, offline and calendar helpers (no AI, no server) ----
+const APP={deferred:null};
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
+const cacheAudio=urls=>{try{if(!('serviceWorker' in navigator)||(navigator.connection&&navigator.connection.saveData))return;navigator.serviceWorker.ready.then(r=>r.active&&r.active.postMessage({type:'cacheAudio',urls:urls.filter(Boolean)}))}catch(e){}};
+
+// ---- Visitor counts (off until a GoatCounter code is set in the data file; no cookies) ----
+const startCounter=a=>{try{const c=a&&a.goatcounter;if(!c||!/^[a-z0-9-]{2,40}$/.test(c)||window.__gc)return;window.__gc=1;window.goatcounter={no_onload:false};
+  const s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.dataset.goatcounter='https://'+c+'.goatcounter.com/count';document.head.appendChild(s);
+  addEventListener('hashchange',()=>{try{window.goatcounter.count&&window.goatcounter.count({path:location.pathname+location.hash,title:document.title+' '+location.hash})}catch(e){}})}catch(e){}};
+const isStandalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();APP.deferred=e;const b=document.getElementById('installBtn');if(b)b.hidden=false});
+const setupInstall=()=>{const b=document.getElementById('installBtn'),tip=document.getElementById('installTip');if(!b||isStandalone())return;
+  if(isIOS()){b.hidden=false}
+  b.onclick=async()=>{if(APP.deferred){APP.deferred.prompt();await APP.deferred.userChoice.catch(()=>{});APP.deferred=null;b.hidden=true}else if(tip){tip.hidden=!tip.hidden}}};
+const icsEsc=s=>String(s||'').replace(/\\/g,'\\\\').replace(/\n/g,'\\n').replace(/([,;])/g,'\\$1');
+const icsDate=d=>d.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+const icsFold=l=>{const out=[];while(l.length>74){out.push(l.slice(0,74));l=' '+l.slice(74)}out.push(l);return out.join('\r\n')};
+// events: [{uid,title,start:Date,end:Date,allDay?:'YYYYMMDD',endDay?:'YYYYMMDD',loc,desc,url,alarm:minutes}]
+const downloadICS=(events,fname)=>{const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//dazthefoot//companion//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH'];const now=icsDate(new Date());
+  events.forEach(e=>{L.push('BEGIN:VEVENT','UID:'+e.uid,'DTSTAMP:'+now);
+    if(e.allDay){L.push('DTSTART;VALUE=DATE:'+e.allDay,'DTEND;VALUE=DATE:'+e.endDay)}else{L.push('DTSTART:'+icsDate(e.start),'DTEND:'+icsDate(e.end))}
+    L.push('SUMMARY:'+icsEsc(e.title));if(e.loc)L.push('LOCATION:'+icsEsc(e.loc));if(e.desc||e.url)L.push('DESCRIPTION:'+icsEsc([e.desc,e.url].filter(Boolean).join('\n')));if(e.url)L.push('URL:'+e.url);
+    if(e.alarm)L.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsEsc(e.title),'TRIGGER:-PT'+e.alarm+'M','END:VALARM');L.push('END:VEVENT')});
+  L.push('END:VCALENDAR');const blob=new Blob([L.map(icsFold).join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'});const u=URL.createObjectURL(blob);
+  const a=document.createElement('a');a.href=u;a.download=fname;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(u);a.remove()},4000)};
+// UK local time (Europe/London) -> Date, handling BST/GMT
+const ukDate=(ymd,hm)=>{const[y,mo,d]=ymd.split('-').map(Number);const[h,mi]=(hm||'00:00').split(':').map(Number);const guess=Date.UTC(y,mo-1,d,h,mi);
+  const off=(()=>{const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',hour12:false,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).formatToParts(new Date(guess));const g=t=>+p.find(x=>x.type===t).value;return Date.UTC(g('year'),g('month')-1,g('day'),g('hour')%24,g('minute'))-guess})();
+  return new Date(guess-off)};
+const share=async(data)=>{try{if(navigator.share){await navigator.share(data);return'shared'}}catch(e){if(e&&e.name==='AbortError')return'cancel'}
+  try{await navigator.clipboard.writeText(data.url);return'copied'}catch(e){return'fail'}};
+
+// ---- We Out Here: calendar, shared plans, My weekend, On now ----
+const FDATES={2026:{Thu:'2026-08-20',Fri:'2026-08-21',Sat:'2026-08-22',Sun:'2026-08-23'},2027:{Thu:'2027-08-19',Fri:'2027-08-20',Sat:'2027-08-21',Sun:'2027-08-22'}};
+const addDays=(ymd,n)=>{const d=new Date(ymd+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+const actTimes=(y,a)=>{if(!a.day||!a.start||!FDATES[y])return null;const base=FDATES[y][a.day];const sh=+a.start.split(':')[0];const sd=sh<6?addDays(base,1):base;const s=ukDate(sd,a.start);
+  let e=null;if(a.end){const eh=+a.end.split(':')[0];let ed=eh<6?addDays(base,1):base;e=ukDate(ed,a.end);if(e<=s)e=ukDate(addDays(ed,1),a.end)}if(!e||e<=s)e=new Date(s.getTime()+60*6e4);return{s,e}};
+const actEvent=(y,a)=>{const tm=actTimes(y,a);if(!tm)return null;return{uid:'woh-'+y+'-'+String(a.id).replace(/[^a-z0-9-]/gi,'')+'@dazthefoot.github.io',title:a.name+' · We Out Here',start:tm.s,end:tm.e,loc:(a.stage||'We Out Here')+', We Out Here, Wimborne St Giles, Dorset',desc:'Starred in your We Out Here companion.',url:'https://dazthefoot.github.io/we-out-here/#lineup',alarm:15}};
+const starredActs=y=>actsFor(y).filter(a=>mine.stars.includes(keyOf(y,a)));
+// friends
+const loadFriends=()=>{local.friends=local.friends&&typeof local.friends==='object'?local.friends:{};picks={};NAMES={};Object.entries(local.friends).forEach(([n,f])=>{const id='f:'+n;picks[id]={stars:Array.isArray(f.stars)?f.stars:[]};NAMES[id]=n});
+  $('modeFriends').hidden=!Object.keys(local.friends).length;if(!Object.keys(local.friends).length&&V.mode==='friends')V.mode='all';
+  $('friendChips').innerHTML=Object.keys(local.friends).map(n=>`<span class="fchip">${esc(n)}'s plan<button type="button" data-unfriend="${esc(n)}" aria-label="Remove ${esc(n)}'s plan">×</button></span>`).join('')};
+const b64e=s=>btoa(unescape(encodeURIComponent(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const b64d=s=>decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/'))));
+let incoming=null;
+try{const q=new URLSearchParams(location.search).get('plan');if(q){const o=JSON.parse(b64d(q));if(o&&Array.isArray(o.s))incoming={n:String(o.n||'A friend').slice(0,30),s:o.s.map(String).filter(k=>/^20\d\d:/.test(k)).slice(0,400)};history.replaceState(null,'',location.pathname+'#lineup')}}catch(e){}
+const renderIncoming=()=>{if(!incoming){$('planIn').innerHTML='';return}
+  $('planIn').innerHTML=`<div class="fin"><span class="sp"><b>${esc(incoming.n)}</b> shared their We Out Here plan with you: ${incoming.s.length} starred act${incoming.s.length===1?'':'s'}. Add it to see their picks next to yours.</span><button type="button" id="finAdd">Add to compare</button><button type="button" class="o" id="finNo">No thanks</button></div>`;
+  $('finAdd').onclick=()=>{local.friends[incoming.n]={stars:incoming.s,at:new Date().toISOString()};saveLocal();incoming=null;loadFriends();V.mode='friends';renderIncoming();renderActs();renderWeekend()};
+  $('finNo').onclick=()=>{incoming=null;renderIncoming()}};
+const doShare=async()=>{const name=(local.myName||'').trim();if(!name){$('shareMsg').innerHTML=`<span class="shareform"><input id="myName" maxlength="30" placeholder="Your first name" aria-label="Your first name"><button class="pbtn" type="button" id="nameGo">Share</button></span>`;$('myName').focus();
+    $('nameGo').onclick=()=>{const v=$('myName').value.trim();if(!v)return;local.myName=v;saveLocal();$('shareMsg').textContent='';doShare()};return}
+  if(!mine.stars.length){$('shareMsg').textContent='Star a few acts first.';return}
+  const url=location.origin+location.pathname+'?plan='+b64e(JSON.stringify({n:name,s:mine.stars}));
+  const r=await share({title:name+"'s We Out Here plan",text:'My We Out Here picks. Open this to compare with yours:',url});
+  $('shareMsg').textContent=r==='copied'?'Link copied. Paste it to your friends.':r==='shared'?'Shared.':r==='fail'?'Could not share from this browser.':''};
+// My weekend
+const renderWeekend=()=>{const el=$('weekend');if(el.hidden)return;const y=V.year,cl=clashSet(y),st=starredActs(y);
+  if(!st.length){el.innerHTML=`<p style="margin:0">Star acts in the ${y} lineup below and your weekend timetable builds itself here, with clashes flagged.</p>`;return}
+  const days=[...DAYS,''].map(d=>[d,st.filter(a=>(a.day||'')===d).sort((p,r)=>mins(p.start)-mins(r.start))]).filter(g=>g[1].length);
+  const timed=st.filter(a=>actTimes(y,a));
+  el.innerHTML=`<strong style="font-family:Unbounded,sans-serif">My weekend · ${y}</strong>`+days.map(([d,as])=>`<h3>${d?DN[y][d]:'Day to be announced'}</h3><ol>${as.map(a=>{const c=cl.has(a.id),fr=friendsOn(keyOf(y,a));return`<li class="${c?'cl':''}"><span class="tm">${a.start?esc(a.start)+(a.end?'–'+esc(a.end):''):'TBC'}</span><span><b>${esc(a.name)}</b>${c?'<span class="clx">CLASH</span>':''}${fr.length?`<span class="faces">${fr.slice(0,4).map(id=>`<span class="face" title="${esc(nameOf(id))}">${esc(initials(nameOf(id)))}</span>`).join('')}</span>`:''}<span class="st">${esc(a.stage||'Stage TBC')}</span></span>${actTimes(y,a)?`<button class="cal" type="button" data-cal="${esc(a.id)}">+ Cal</button>`:'<span></span>'}</li>`}).join('')}</ol>`).join('')+
+  `<div class="wact"><button type="button" id="wkImg">Save as image</button>${timed.length?`<button type="button" class="o" id="wkCal">Add all ${timed.length} to calendar</button>`:''}</div>${timed.length<st.length?`<p class="wnote">${st.length-timed.length} of your picks don't have set times yet. They'll get them when the timetable is out.</p>`:''}`;
+  $('wkImg').onclick=()=>saveWeekendImage(y,days,cl);
+  if($('wkCal'))$('wkCal').onclick=()=>downloadICS(timed.map(a=>actEvent(y,a)),`we-out-here-${y}-my-weekend.ics`)};
+const saveWeekendImage=async(y,days,cl)=>{const W=1080,P=64;const rows=days.reduce((n,[,as])=>n+as.length,0);const H=Math.max(1350,300+days.length*90+rows*78+120);
+  const c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');
+  try{await document.fonts.ready}catch(e){}
+  g.fillStyle='#fbf3e2';g.fillRect(0,0,W,H);
+  const strip=['#d8246a','#f2c14e','#2b7a3a'];for(let i=0;i*40<W;i++){g.fillStyle=strip[i%3];g.fillRect(i*40,0,40,14)}
+  g.fillStyle='#b0184f';g.font='700 26px Figtree, sans-serif';g.fillText('MY WEEKEND',P,96);
+  g.fillStyle='#13201a';g.font='800 64px Unbounded, Figtree, sans-serif';g.fillText('We Out Here '+y,P,170);
+  g.font='600 28px Figtree, sans-serif';g.fillStyle='#2b7a3a';g.fillText(y==='2027'?'19–22 August · Wimborne St Giles':'20–23 August · Wimborne St Giles',P,216);
+  let Y=290;days.forEach(([d,as])=>{g.fillStyle='#13201a';g.font='800 34px Unbounded, Figtree, sans-serif';g.fillText(d?DN[y][d]:'Day TBC',P,Y);Y+=20;g.fillRect(P,Y,W-2*P,3);Y+=50;
+    as.forEach(a=>{const c2=cl.has(a.id);g.fillStyle=c2?'#d8246a':'#13201a';g.font='700 30px Figtree, sans-serif';g.fillText(a.start?a.start+(a.end?'–'+a.end:''):'TBC',P,Y);
+      g.fillStyle='#13201a';g.font='800 32px Figtree, sans-serif';let nm=a.name;while(g.measureText(nm).width>W-P-300-(c2?120:0)&&nm.length>3)nm=nm.slice(0,-2);if(nm!==a.name)nm+='…';g.fillText(nm,P+250,Y);
+      if(c2){const w=g.measureText(nm).width;g.fillStyle='#d8246a';g.fillRect(P+250+w+14,Y-26,100,32);g.fillStyle='#fff';g.font='800 18px Figtree, sans-serif';g.fillText('CLASH',P+250+w+26,Y-4)}
+      g.fillStyle='#55665b';g.font='500 24px Figtree, sans-serif';g.fillText(a.stage||'Stage TBC',P+250,Y+32);Y+=78});Y+=26});
+  g.fillStyle='#55665b';g.font='600 22px Figtree, sans-serif';g.fillText('dazthefoot.github.io/we-out-here',P,H-48);
+  c.toBlob(async b=>{if(!b)return;const f=new File([b],`we-out-here-${y}-my-weekend.png`,{type:'image/png'});
+    try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'My We Out Here weekend'});return}}catch(e){if(e&&e.name==='AbortError')return}
+    const u=URL.createObjectURL(b);const a=document.createElement('a');a.href=u;a.download=f.name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(u);a.remove()},4000)},'image/png')};
+// On now (only during the festival; add ?now=2026-08-22T21:30 to preview)
+const nowOverride=(()=>{try{const q=new URLSearchParams(location.search).get('now');return q?new Date(q):null}catch(e){return null}})();
+const renderOnNow=()=>{const el=$('onNow');const now=nowOverride||new Date();let y=null;
+  for(const yy of ['2027','2026']){const s=ukDate(FDATES[yy].Thu,'11:00'),e=ukDate(addDays(FDATES[yy].Sun,1),'06:00');if(now>=s&&now<e)y=yy}
+  if(!y){el.innerHTML='';return}
+  const acts=actsFor(y).map(a=>({a,t:actTimes(y,a)})).filter(x=>x.t);
+  if(!acts.length){el.innerHTML='';return}
+  const me=x=>mine.stars.includes(keyOf(y,x.a));const ord=(p,q)=>(me(q)-me(p))||(p.t.s-q.t.s);
+  const on=acts.filter(x=>x.t.s<=now&&now<x.t.e).sort(ord).slice(0,10);
+  const nx=acts.filter(x=>x.t.s>now&&x.t.s-now<=90*6e4).sort((p,q)=>(me(q)-me(p))||(p.t.s-q.t.s)).slice(0,10);
+  const li=x=>`<li class="${me(x)?'me':''}"><b>${esc(x.a.name)}</b><span>${esc(x.a.stage||'')} · ${esc(x.a.start)}${x.a.end?'–'+esc(x.a.end):''}</span></li>`;
+  el.innerHTML=`<section class="onnow"><h3><i></i>On now at We Out Here</h3><div class="cols2"><div><h4>Playing now</h4><ul>${on.map(li).join('')||'<li>Nothing on right now.</li>'}</ul></div><div><h4>Next 90 minutes</h4><ul>${nx.map(li).join('')||'<li>Nothing starting soon.</li>'}</ul></div></div></section>`};
+setInterval(renderOnNow,60000);
+const festEvent=()=>downloadICS([{uid:'woh-2027-festival@dazthefoot.github.io',title:'We Out Here 2027',allDay:'20270819',endDay:'20270823',loc:'St Giles House, Wimborne St Giles, Dorset BH21 5NA',desc:'Gates open Thursday from midday.',url:'https://dazthefoot.github.io/we-out-here/'}],'we-out-here-2027.ics');
+
 const safeUrl=u=>/^https:\/\//.test(String(u||''))?String(u):'';
 const DAYS=['Thu','Fri','Sat','Sun'];
 const DN={2026:{Thu:'Thursday 20 Aug',Fri:'Friday 21 Aug',Sat:'Saturday 22 Aug',Sun:'Sunday 23 Aug'},2027:{Thu:'Thursday 19 Aug',Fri:'Friday 20 Aug',Sat:'Saturday 21 Aug',Sun:'Sunday 22 Aug'}};
@@ -479,7 +647,7 @@ const renderPack=()=>{const P=local.pack,done=P.filter(p=>p.done).length,pc=P.le
   $('pCat').innerHTML=cats.map(c=>`<option>${esc(c)}</option>`).join('');if(sel)$('pCat').value=sel;
   $('pack').innerHTML=cats.map(c=>{const it=P.filter(p=>p.c===c);return it.length?`<div><h3>${esc(c)}</h3>${it.map(p=>`<div class="item${p.done?' done':''}"><label><input type="checkbox" data-act="pack" data-id="${p.id}" ${p.done?'checked':''}><span>${esc(p.t)}</span></label><button class="x" type="button" data-act="delPack" data-id="${p.id}" aria-label="Remove ${esc(p.t)}">×</button></div>`).join('')}</div>`:''}).join('')};
 
-const render=()=>{renderMixes();renderExplore();renderStories();renderBuzz();renderFinds();renderActs();renderCrew();renderPack()};
+const render=()=>{renderMixes();renderExplore();renderOnNow();renderWeekend();renderStories();renderBuzz();renderFinds();renderActs();renderCrew();renderPack()};
 
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
@@ -488,12 +656,14 @@ document.addEventListener('click',e=>{
   if(b.dataset.mode){V.mode=b.dataset.mode;renderActs();return}
   if(b.dataset.type){V.type=b.dataset.type;renderActs();return}
   if(b.dataset.bt){V.bt=b.dataset.bt;renderBuzz();return}
+  if(b.dataset.unfriend){delete local.friends[b.dataset.unfriend];saveLocal();loadFriends();renderActs();renderWeekend();return}
+  if(b.dataset.cal){const y=V.year,a=actsFor(y).find(x=>x.id===b.dataset.cal);const ev=a&&actEvent(y,a);if(ev)downloadICS([ev],'we-out-here-'+String(a.name).toLowerCase().replace(/[^a-z0-9]+/g,'-')+'.ics');return}
   if(b.dataset.jump){const el=$(b.dataset.jump);if(el)window.scrollTo({top:el.getBoundingClientRect().top+scrollY-70,behavior:'smooth'});return}
   if(b.dataset.mx){V.mx=b.dataset.mx;renderMixes();return}
   if(b.dataset.story){openStory(b.dataset.story,!!b.dataset.play);return}
   if(b.dataset.find){V.year=b.dataset.y;V.touched=true;V.day='all';V.mode='all';V.type='all';V.q=b.dataset.find;$('q').value=V.q;location.hash='lineup';show();renderActs();window.scrollTo({top:$('p-lineup').offsetTop-60});return}
   const a=b.dataset.act;if(!a)return;
-  if(a==='star'){const k=b.dataset.k,i=mine.stars.indexOf(k);i<0?mine.stars.push(k):mine.stars.splice(i,1);savePicks();renderActs();renderMixes()}
+  if(a==='star'){const k=b.dataset.k,i=mine.stars.indexOf(k);i<0?mine.stars.push(k):mine.stars.splice(i,1);savePicks();renderActs();renderMixes();renderWeekend()}
   else if(a==='heard'){const id=b.dataset.id,i=mine.heard.indexOf(id);i<0?mine.heard.push(id):mine.heard.splice(i,1);savePicks();renderFinds()}
   else if(a==='delPack'){const before=JSON.stringify(local.pack);local.pack=local.pack.filter(p=>p.id!==b.dataset.id);saveLocal();renderPack();toast('Item removed',()=>{local.pack=JSON.parse(before);saveLocal();renderPack()})}
 });
@@ -602,9 +772,14 @@ render();
       A27=(Array.isArray(v.lineup2027)?v.lineup2027:[]).filter(a=>a&&a.name).map((a,i)=>({id:S(a.id||'n'+i),name:S(a.name),day:DAYS.includes(a.day)?a.day:'',start:S(a.start),end:S(a.end),stage:S(a.stage),type:a.type==='dj'?'dj':'live'}));
       if(A27.length&&!V.touched)V.year='2027';
       render();
+      cacheAudio(stories.map(s=>s.audio));startCounter(v.analytics);
     }catch(e){}
 })();
-document.querySelectorAll('#yearSeg button').forEach(b=>b.addEventListener('click',()=>V.touched=true));
+document.querySelectorAll('#yearSeg button').forEach(b=>b.addEventListener('click',()=>{V.touched=true;setTimeout(renderWeekend,0)}));
+loadFriends();renderIncoming();setupInstall();
+$('calFest').onclick=festEvent;$('shareBtn').onclick=doShare;
+$('wkBtn').onclick=()=>{const w=$('weekend');w.hidden=!w.hidden;$('wkBtn').setAttribute('aria-expanded',!w.hidden);renderWeekend()};
+if(incoming){location.hash='lineup';show()}
 }
 </script>
 </body>
