@@ -119,9 +119,22 @@ dialog#reader::backdrop{background:rgba(10,20,14,.6)}
 .facts b{display:block;font-size:13px;color:var(--soft);font-weight:600}
 .rbody ul.src{padding-left:18px;font-size:14px}
 .play{background:var(--pink)}
+.dot[hidden]{display:none}
+.mixes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19em),1fr));gap:14px;margin-top:12px}
+.mxc{display:flex;flex-direction:column;gap:6px;padding:18px;border-radius:16px;background:var(--field);border-left:6px solid var(--line)}
+.mxc.fresh{border-left-color:var(--pink)}
+.mxc b{font-family:Unbounded,sans-serif;font-weight:600;font-size:18px}
+.mxc .meta{font-size:14px;color:var(--soft)}
+.mxl{display:flex;align-items:flex-start;gap:8px;padding:10px 12px;border-radius:12px;background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600;line-height:1.3}
+.mxl .pf{flex:none;font-size:11px;font-weight:800;color:#fff;padding:3px 7px;border-radius:6px;margin-top:1px}
+.mxl .pf.sc{background:#e85a00}.mxl .pf.mc{background:#3a3fbf}
+.mxl small{display:block;font-weight:500;color:var(--soft);margin-top:2px}
+.newb{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.04em;padding:2px 7px;border-radius:5px;background:var(--pink);color:#fff;margin-left:6px;vertical-align:1px}
+.mxc .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .svc{display:inline-flex;align-items:center;padding:2px 10px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700}
 .svc.sp{background:#14833b}
 .svc.am{background:#d6264a}
+.svc.mx{background:#e85a00}
 .meter{height:14px;border-radius:999px;background:var(--field);overflow:hidden;flex:1 1 200px}
 .meter i{display:block;height:100%;background:var(--green);border-radius:999px;transition:width .3s}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:8px 28px}
@@ -207,6 +220,7 @@ td{padding:8px 6px;border-bottom:1px solid var(--line)}
 </ul>
 <nav role="tablist" aria-label="Sections">
   <button role="tab" data-tab="finds" id="t-finds">This week<span class="dot" id="newDot" hidden></span></button>
+  <button role="tab" data-tab="mixes" id="t-mixes">Mixes<span class="dot" id="mixDot" hidden></span></button>
   <button role="tab" data-tab="stories" id="t-stories">Stories</button>
   <button role="tab" data-tab="lineup" id="t-lineup">Lineup</button>
   <button role="tab" data-tab="pack" id="t-pack">Packing</button>
@@ -225,6 +239,12 @@ td{padding:8px 6px;border-bottom:1px solid var(--line)}
     <div id="finds"></div>
   </div></section>
 
+  <section class="panel band" id="p-mixes" hidden><div class="wrap">
+    <h2>Mixes found</h2>
+    <p class="lede">Full sets and radio shows from DJs and artists on the bill, so you can get to know them before August. Only official uploads, from the artists themselves, the festival, radio stations, clubs and magazines. Checked every Sunday night, and fresh ones get a NEW badge.</p>
+    <div class="tools" style="margin:14px 0 6px"><div class="seg" id="mixSeg"><button type="button" data-mx="all">Everyone</button><button type="button" data-mx="dj">DJs</button><button type="button" data-mx="live">Live</button><button type="button" data-mx="mine">My stars</button><button type="button" data-mx="new">New</button></div></div>
+    <div class="mixes" id="mixes"></div>
+  </div></section>
   <section class="panel band" id="p-stories" hidden><div class="wrap">
     <h2>Stories</h2>
     <p class="lede">Every Sunday evening a new group of acts gets its story told: where they came from, the turning points, what to expect in the field. Tap "Listen" to hear it narrated.</p>
@@ -308,12 +328,28 @@ const LS='woh27-v2';
 let local={};try{local=JSON.parse(localStorage.getItem(LS))||{}}catch(e){}
 const saveLocal=()=>{try{localStorage.setItem(LS,JSON.stringify(local))}catch(e){}};
 
-let A26=[],A27=[],finds=[],scout=null,picks={},NAMES={},me=null,DB=null,U=null,live=false;
+let MIXES={},A26=[],A27=[],finds=[],scout=null,picks={},NAMES={},me=null,DB=null,U=null,live=false;
 let mine={stars:local.stars||[],heard:local.heard||[]};
 let crew=local.crew||{people:[],costs:[]};
-const V={year:'2027',day:'all',mode:'all',q:'',type:'all',bt:'all'};
+const V={year:'2027',day:'all',mode:'all',q:'',type:'all',bt:'all',mx:'all'};
 let buzz=null;
 const LV={hot:'Hot right now',rising:'Rising',steady:'Steady',tip:'Tip for 2027'};
+const todayYMD=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const isFresh=m=>!!(m&&m.newUntil&&m.newUntil>=todayYMD());
+const starredNames=()=>mine.stars.map(k=>{const[y,id]=String(k).split(':');const a=actsFor(y).find(x=>x.id===id);return a?a.name:null}).filter(Boolean);
+const renderMixes=()=>{
+  document.querySelectorAll('#mixSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mx===V.mx));
+  const all=Object.values(MIXES||{}).filter(a=>a&&a.name&&Array.isArray(a.items)&&a.items.some(i=>safeUrl(i.url)));
+  const fresh=all.filter(a=>a.items.some(isFresh)).length;$('mixDot').hidden=!fresh;$('mixDot').textContent=fresh;
+  const stars=V.mx==='mine'?starredNames():[];
+  const list=all.filter(a=>V.mx==='all'||(V.mx==='new'?a.items.some(isFresh):V.mx==='mine'?stars.some(n=>matches(n,a.name)):a.type===V.mx));
+  list.sort((a,b)=>(b.items.some(isFresh)-a.items.some(isFresh))||String(b.items[0].posted||'').localeCompare(String(a.items[0].posted||''))||a.name.localeCompare(b.name));
+  if(!list.length){$('mixes').innerHTML=`<div class="empty">${V.mx==='mine'?'None of your starred acts have a mix found yet. Star more acts in the Lineup, or check back after Sunday.':V.mx==='new'?'No new mixes this week. Check back after Sunday night.':'No mixes found yet.'}</div>`;return}
+  $('mixes').innerHTML=list.map(a=>{const n=a.name,b26=in26(n),b27=A27.length&&in27(n),f=a.items.some(isFresh);
+    const where=b27?(b26?'Booked for 2027 · played 2026':'Booked for 2027'):b26?'Played 2026':'';
+    const its=a.items.filter(i=>safeUrl(i.url)).slice(0,3).map(i=>`<a class="mxl" href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener"><span class="pf ${i.platform==='Mixcloud'?'mc':'sc'}">${i.platform==='Mixcloud'?'MC':'SC'}</span><span>▶ ${esc(i.title)}${isFresh(i)?'<span class="newb">NEW</span>':''}<small>${esc(i.by||'')}${i.posted?' · '+esc(String(i.posted).slice(0,4)):''}</small></span></a>`).join('');
+    const prof=(a.profiles||[]).map(p=>{const u=safeUrl(p.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(p.label)} profile</a>`:''}).join(' · ');
+    return`<div class="mxc${f?' fresh':''}"><span class="meta">${a.type==='live'?'Live':'DJ'}${where?' · '+esc(where):''}</span><b>${esc(n)}</b>${its}<span class="row">${prof?`<span class="meta">${prof}</span>`:''}${storyBtn(n)}${b26||b27?`<button class="mini" type="button" data-find="${esc(n)}" data-y="${b27?'2027':'2026'}">Show in lineup</button>`:''}</span></div>`}).join('')};
 const renderBuzz=()=>{
   document.querySelectorAll('#buzzSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.bt===V.bt));
   const items=(buzz&&Array.isArray(buzz.items)?buzz.items:[]).filter(i=>i&&i.name&&(V.bt==='all'||i.type===V.bt));
@@ -355,7 +391,7 @@ const storyFor=name=>{const nowK=liveWeek();const s=(typeof stories!=='undefined
 const storyBtn=name=>{const s=storyFor(name);return s?`<button class="mini" type="button" data-story="${esc(s.id)}">Read story</button>`:''};
 let LINKS={};
 const links=name=>{const keys=[norm(name),...parts(name)],seen=new Set(),out=[];
-  keys.forEach(k=>(Array.isArray(LINKS[k])?LINKS[k]:[]).forEach(l=>{const u=safeUrl(l&&l.url);if(u&&!seen.has(u)){seen.add(u);const sv=/open\.spotify\.com/.test(u)?'sp':/music\.apple\.com/.test(u)?'am':'';out.push({sv,h:`<a${sv?` class="svc ${sv}"`:''} href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||'Listen')}</a>`})}}));
+  keys.forEach(k=>(Array.isArray(LINKS[k])?LINKS[k]:[]).forEach(l=>{const u=safeUrl(l&&l.url);if(u&&!seen.has(u)){seen.add(u);const sv=/open\.spotify\.com/.test(u)?'sp':/music\.apple\.com/.test(u)?'am':/^▶/.test(l.label||'')?'mx':'';out.push({sv,h:`<a${sv?` class="svc ${sv}"`:''} href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||'Listen')}</a>`})}}));
   out.sort((a,b)=>(b.sv?1:0)-(a.sv?1:0));
   return out.slice(0,5).map(o=>o.h).join('')};
 
@@ -403,7 +439,7 @@ const renderPack=()=>{const P=local.pack,done=P.filter(p=>p.done).length,pc=P.le
   $('pCat').innerHTML=cats.map(c=>`<option>${esc(c)}</option>`).join('');if(sel)$('pCat').value=sel;
   $('pack').innerHTML=cats.map(c=>{const it=P.filter(p=>p.c===c);return it.length?`<div><h3>${esc(c)}</h3>${it.map(p=>`<div class="item${p.done?' done':''}"><label><input type="checkbox" data-act="pack" data-id="${p.id}" ${p.done?'checked':''}><span>${esc(p.t)}</span></label><button class="x" type="button" data-act="delPack" data-id="${p.id}" aria-label="Remove ${esc(p.t)}">×</button></div>`).join('')}</div>`:''}).join('')};
 
-const render=()=>{renderStories();renderBuzz();renderFinds();renderActs();renderCrew();renderPack()};
+const render=()=>{renderMixes();renderStories();renderBuzz();renderFinds();renderActs();renderCrew();renderPack()};
 
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
@@ -412,10 +448,11 @@ document.addEventListener('click',e=>{
   if(b.dataset.mode){V.mode=b.dataset.mode;renderActs();return}
   if(b.dataset.type){V.type=b.dataset.type;renderActs();return}
   if(b.dataset.bt){V.bt=b.dataset.bt;renderBuzz();return}
+  if(b.dataset.mx){V.mx=b.dataset.mx;renderMixes();return}
   if(b.dataset.story){openStory(b.dataset.story,!!b.dataset.play);return}
   if(b.dataset.find){V.year=b.dataset.y;V.touched=true;V.day='all';V.mode='all';V.type='all';V.q=b.dataset.find;$('q').value=V.q;location.hash='lineup';show();renderActs();window.scrollTo({top:$('p-lineup').offsetTop-60});return}
   const a=b.dataset.act;if(!a)return;
-  if(a==='star'){const k=b.dataset.k,i=mine.stars.indexOf(k);i<0?mine.stars.push(k):mine.stars.splice(i,1);savePicks();renderActs();renderCrew()}
+  if(a==='star'){const k=b.dataset.k,i=mine.stars.indexOf(k);i<0?mine.stars.push(k):mine.stars.splice(i,1);savePicks();renderActs();renderMixes()}
   else if(a==='heard'){const id=b.dataset.id,i=mine.heard.indexOf(id);i<0?mine.heard.push(id):mine.heard.splice(i,1);savePicks();renderFinds()}
   else if(a==='delPack'){const before=JSON.stringify(local.pack);local.pack=local.pack.filter(p=>p.id!==b.dataset.id);saveLocal();renderPack();toast('Item removed',()=>{local.pack=JSON.parse(before);saveLocal();renderPack()})}
 });
@@ -495,7 +532,7 @@ $('reader').addEventListener('close',stopAll);
 $('rVoice').innerHTML=VOICES.map(([v,l])=>`<option value="${v}">${l}</option>`).join('');$('rVoice').value=local.voice||'buttery';$('rRate').value=String(local.rate||1);
 $('rVoice').onchange=()=>{local.voice=$('rVoice').value;saveLocal();if(TTS&&ttsState!=='idle')startReading()};
 $('rRate').onchange=()=>{local.rate=+$('rRate').value;saveLocal();AU.playbackRate=local.rate;if(TTS)TTS.setRate?.(local.rate)};
-const TABS=['finds','stories','lineup','pack','travel'];
+const TABS=['finds','mixes','stories','lineup','pack','travel'];
 const show=()=>{const h=location.hash.slice(1),t=TABS.includes(h)?h:'finds';TABS.forEach(x=>{$('p-'+x).hidden=x!==t;$('t-'+x).setAttribute('aria-selected',x===t)})};
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.tab;show()});
 window.addEventListener('hashchange',show);show();
@@ -519,7 +556,7 @@ render();
       const S=x=>x==null?'':String(x);
       stories=(Array.isArray(v.stories)?v.stories:[]).map(s=>({id:S(s.id),name:S(s.name),type:s.type==='dj'?'dj':'live',week:S(s.week),order:+s.order||9,headline:S(s.headline),standfirst:S(s.standfirst),paras:Array.isArray(s.paras)?s.paras.map(S):[],facts:Array.isArray(s.facts)?s.facts.filter(f=>f&&f.k).map(f=>({k:S(f.k),v:S(f.v)})):[],atWoh:S(s.atWoh),listen:Array.isArray(s.listen)?s.listen:[],sources:Array.isArray(s.sources)?s.sources:[],readMins:+s.readMins||3,audio:/^audio\/[a-z0-9-]+\.mp3$/.test(S(s.audio))?S(s.audio):'',audioSecs:+s.audioSecs||0})).filter(s=>s.name);
       storyMeta=v.storyMeta||null;scout=v.scout||null;buzz=v.buzz||null;
-      LINKS=v.links&&typeof v.links==='object'?v.links:{};
+      LINKS=v.links&&typeof v.links==='object'?v.links:{};MIXES=v.mixes&&typeof v.mixes==='object'?v.mixes:{};
       finds=(Array.isArray(v.finds)?v.finds:[]).map(f=>({id:S(f.id),kind:S(f.kind||'news'),title:S(f.title||'Untitled'),url:S(f.url),who:S(f.who),source:S(f.source),date:S(f.date),note:S(f.note),week:S(f.week),rank:+f.rank||99}));
       A27=(Array.isArray(v.lineup2027)?v.lineup2027:[]).filter(a=>a&&a.name).map((a,i)=>({id:S(a.id||'n'+i),name:S(a.name),day:DAYS.includes(a.day)?a.day:'',start:S(a.start),end:S(a.end),stage:S(a.stage),type:a.type==='dj'?'dj':'live'}));
       if(A27.length&&!V.touched)V.year='2027';
