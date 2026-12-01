@@ -25,10 +25,16 @@ h3{font-size:17px;font-weight:600;margin:24px 0 8px}
 a{color:var(--green);font-weight:600}
 .band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.hero{position:relative;background:var(--sky1)}
-.fig{position:relative;height:clamp(320px,36vw,460px)}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.htext{position:absolute;top:0;left:0;padding:clamp(24px,3.5vw,48px) max(5vw,16px);max-width:min(560px,60%)}
+.hero{position:relative}
+.fig{position:relative;height:clamp(240px,34vw,520px);overflow:hidden;background:#f2c14e}
+.fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 60%;display:block;animation:drift 30s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.08) translateX(-1%)}}
+.fig::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(to bottom,transparent,rgba(19,32,26,.28))}
+.htext{position:relative;z-index:2;max-width:1240px;margin:-72px auto 0;padding:0 max(5vw,16px)}
+.ticket{position:relative;display:inline-block;max-width:640px;background:var(--paper);color:#13201a;border:2px solid #13201a;border-radius:18px;padding:20px 26px 18px;box-shadow:8px 8px 0 #13201a}
+.ticket::after{content:"";position:absolute;left:26px;right:26px;top:-2px;height:6px;background:repeating-linear-gradient(90deg,#d8246a 0 18px,#f2c14e 18px 36px,#2b7a3a 36px 54px);border-radius:0 0 4px 4px}
+@media(min-width:901px){.hero{display:grid}.fig,.htext{grid-area:1/1}.htext{align-self:end;width:100%;margin:0 auto 34px}}
+.eyebrow{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#b0184f;margin-bottom:8px}
 .htext p{margin:8px 0 0;font-weight:600}
 .count{display:flex;gap:18px;align-items:baseline;margin-top:16px;flex-wrap:wrap}
 .count b{font-family:Unbounded,sans-serif;font-size:clamp(40px,6vw,72px);line-height:1;font-weight:800;color:var(--pink)}
@@ -82,7 +88,7 @@ input,select{font:16px Figtree,sans-serif;min-height:44px;padding:0 12px;border:
 .k{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin-right:8px;white-space:nowrap;vertical-align:2px}
 .k.set{background:var(--sun);color:#13201a}.k.lineup{background:var(--pink);color:#fff}.k.tickets{background:var(--ink);color:var(--bg)}.k.news{background:var(--field);color:var(--ink)}
 .scout{display:flex;gap:14px;align-items:center;padding:16px 18px;background:var(--field);border-radius:14px;margin-top:18px}
-.scout b{font-family:Unbounded,sans-serif;font-weight:600}
+.scout b{font-family:Unbounded,sans-serif;font-weight:600;flex:none}
 .buzz{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17em),1fr));gap:14px}
 .bz{display:flex;flex-direction:column;gap:6px;padding:18px;border-radius:16px;background:var(--field);border-top:6px solid var(--line)}
 .bz.hot{border-top-color:var(--pink)}.bz.rising{border-top-color:var(--sun)}.bz.steady{border-top-color:var(--green)}.bz.tip{border-top-color:var(--ink)}
@@ -94,7 +100,7 @@ input,select{font:16px Figtree,sans-serif;min-height:44px;padding:0 12px;border:
 .weekhead{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:baseline;margin-top:10px}
 .weekhead .theme{font-family:Unbounded,sans-serif;font-weight:600;font-size:20px;color:var(--pink)}
 .stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19em),1fr));gap:16px;margin-top:18px}
-.story{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:18px;background:var(--field);position:relative}
+.story{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:18px;background:var(--field);position:relative;border-top:6px solid var(--pink)!important}
 .story .nm{font-family:Unbounded,sans-serif;font-weight:800;font-size:24px;line-height:1.05}
 .story .hl{font-weight:700;font-size:18px;line-height:1.3}
 .story .sf{margin:0;flex:1;color:var(--ink)}
@@ -169,47 +175,37 @@ td{padding:8px 6px;border-bottom:1px solid var(--line)}
 .toast[hidden]{display:none}
 .toast button{min-height:40px;border:0;border-radius:999px;padding:0 16px;background:var(--sun);color:#13201a;font:700 15px Figtree,sans-serif;cursor:pointer}
 .empty{padding:24px;border:2px dashed var(--line);border-radius:14px;color:var(--soft);text-align:center}
-#flag{transform-origin:870px 128px;animation:wave 2.4s ease-in-out infinite alternate}
+
 @keyframes wave{to{transform:skewY(-8deg) scaleX(.9)}}
 @media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.htext{position:static;max-width:none;background:var(--sky1);padding-bottom:4px}.fig{height:210px}.act{grid-template-columns:44px minmax(0,1fr)}.act .time{font-size:16px}.act .time small{display:inline;margin-left:6px}.act .who{grid-column:2}.find{grid-template-columns:minmax(0,1fr)}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--soft)}}
-@media(prefers-reduced-motion:reduce){.meter i{transition:none}#flag{animation:none}}
+@media(max-width:600px){.fig{height:250px}.fig img{object-position:66% 70%}.htext{margin-top:-48px}.ticket{display:block;padding:18px 20px 16px;box-shadow:6px 6px 0 #13201a}.act{grid-template-columns:44px minmax(0,1fr)}.act .time{font-size:16px}.act .time small{display:inline;margin-left:6px}.act .who{grid-column:2}.find{grid-template-columns:minmax(0,1fr)}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--soft)}}
+@media(prefers-reduced-motion:reduce){.meter i{transition:none}.fig img{animation:none}}
+
+:root{--paper:#fbf3e2}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(img/paper.webp) 0 0/480px;opacity:.32}
+body{background:light-dark(#fffaf0,#0e1a12)}
+@media (prefers-color-scheme:dark){body::before{opacity:.05}}
+:root[data-theme=dark] body::before{opacity:.05}
+.banner{position:relative;margin:0 0 22px;border-radius:20px;overflow:hidden;border:2px solid #13201a;box-shadow:6px 6px 0 #13201a;aspect-ratio:3/1;background:var(--field)}
+.banner img{width:100%;height:100%;object-fit:cover;display:block}
+.banner figcaption{position:absolute;left:14px;bottom:12px;background:var(--paper);color:#13201a;border:2px solid #13201a;border-radius:999px;padding:4px 14px;font:800 13px Unbounded,sans-serif;letter-spacing:.02em}
+nav{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+nav button[aria-selected=true]{box-shadow:3px 3px 0 var(--pink)}
+.mxc,.bz,.story,.scout{border:1.5px solid var(--line);box-shadow:0 1px 0 var(--line),0 10px 24px -18px rgba(19,32,26,.45);transition:transform .15s}
+.mxc:hover,.bz:hover,.story:hover{transform:translateY(-2px)}
+.lede{max-width:62ch}
+@media(max-width:700px){.banner{aspect-ratio:auto;height:170px}}
 </style>
 </head>
 <body>
 <header class="hero">
-  <div class="fig">
-    <svg viewBox="0 0 1200 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky1)"/><stop offset="1" style="stop-color:var(--sky2)"/></linearGradient>
-        <pattern id="stripe" width="28" height="10" patternUnits="userSpaceOnUse"><rect width="28" height="10" fill="#fff"/><rect width="14" height="10" style="fill:var(--pink)"/></pattern>
-        <symbol id="tn" viewBox="0 0 26 18"><path d="M0 18 L13 0 L26 18Z" fill="#fff"/><path d="M13 0 L26 18 L13 18Z" fill="#000" opacity=".18"/></symbol>
-        <symbol id="tr" viewBox="0 0 30 40"><rect x="13" y="24" width="4" height="16" fill="#3b2b1a"/><circle cx="15" cy="16" r="15" style="fill:var(--h1)"/><circle cx="10" cy="12" r="7" fill="#fff" opacity=".12"/></symbol>
-      </defs>
-      <rect width="1200" height="360" fill="url(#sky)"/>
-      <circle cx="1050" cy="190" r="62" style="fill:var(--orb)"/>
-      <circle cx="1050" cy="190" r="86" style="fill:var(--orb)" opacity=".18"/>
-      <path d="M0 292 C220 270 420 240 620 222 C820 204 1000 196 1200 212 L1200 360 L0 360Z" style="fill:var(--h3)"/>
-      <use href="#tr" x="1110" y="168" width="30" height="40"/><use href="#tr" x="1140" y="176" width="24" height="32"/><use href="#tr" x="560" y="198" width="26" height="34"/>
-      <path d="M0 318 C260 300 520 270 760 262 C960 256 1080 262 1200 258 L1200 360 L0 360Z" style="fill:var(--h2)"/>
-      <use href="#tn" x="420" y="276" width="26" height="18"/><use href="#tn" x="452" y="282" width="20" height="14"/><use href="#tn" x="500" y="270" width="24" height="17"/><use href="#tn" x="980" y="244" width="22" height="15"/><use href="#tn" x="1012" y="248" width="26" height="18"/><use href="#tn" x="1050" y="246" width="20" height="14"/><use href="#tn" x="1120" y="244" width="24" height="17"/>
-      <path d="M690 190 Q790 222 870 205 Q950 222 1040 186" fill="none" stroke="#13201a" stroke-width="1.5" opacity=".5"/>
-      <g fill="var(--sun)"><path d="M712 198 l10 0 l-5 12Z"/><path d="M760 212 l10 0 l-5 12Z" style="fill:var(--pink)"/><path d="M808 214 l10 0 l-5 12Z"/><path d="M930 216 l10 0 l-5 12Z" style="fill:var(--pink)"/><path d="M980 208 l10 0 l-5 12Z"/><path d="M1020 194 l10 0 l-5 12Z" style="fill:var(--pink)"/></g>
-      <path d="M790 266 L802 208 L938 208 L950 266Z" fill="url(#stripe)"/>
-      <path d="M870 208 L938 208 L950 266 L870 266Z" fill="#000" opacity=".14"/>
-      <path d="M786 210 Q870 132 954 210Z" fill="url(#stripe)"/>
-      <path d="M870 150 Q920 170 954 210 L870 210Z" fill="#000" opacity=".14"/>
-      <path d="M852 266 L852 236 Q870 218 888 236 L888 266Z" fill="#13201a"/>
-      <line x1="870" y1="150" x2="870" y2="124" stroke="#13201a" stroke-width="3"/>
-      <path id="flag" d="M870 124 L896 131 L870 138Z" style="fill:var(--sun)"/>
-      <path d="M0 340 C300 326 620 344 900 328 C1050 320 1140 326 1200 322 L1200 360 L0 360Z" style="fill:var(--h1)"/>
-    </svg>
-  </div>
-  <div class="htext">
+  <div class="fig"><picture><source media="(max-width:900px)" srcset="img/hero-900.webp"><img src="img/hero.webp" alt="Illustration of a festival big top in the Dorset hills at golden hour, crowd dancing in front" fetchpriority="high" width="1792" height="592"></picture></div>
+  <div class="htext"><div class="ticket">
+    <span class="eyebrow">Gilles Peterson's festival · the companion</span>
     <h1>We Out Here 2027</h1>
     <p>19–22 August · Wimborne St Giles, Dorset</p>
     <div class="count"><b id="days">–</b><span id="cdl">days to gates</span></div>
-  </div>
+  </div></div>
 </header>
 <ul class="dates" aria-label="Key dates">
   <li><b>Sun nights</b> Claude scouts for new sets and news</li>
@@ -240,12 +236,14 @@ td{padding:8px 6px;border-bottom:1px solid var(--line)}
   </div></section>
 
   <section class="panel band" id="p-mixes" hidden><div class="wrap">
+    <figure class="banner"><img src="img/mixes-900.webp" srcset="img/mixes-900.webp 900w, img/mixes.webp 1792w" sizes="(max-width:1240px) 92vw, 1240px" alt="" loading="lazy" width="1792" height="592"><figcaption>Official uploads only</figcaption></figure>
     <h2>Mixes found</h2>
     <p class="lede">Full sets and radio shows from DJs and artists on the bill, so you can get to know them before August. Only official uploads, from the artists themselves, the festival, radio stations, clubs and magazines. Checked every Sunday night, and fresh ones get a NEW badge.</p>
     <div class="tools" style="margin:14px 0 6px"><div class="seg" id="mixSeg"><button type="button" data-mx="all">Everyone</button><button type="button" data-mx="dj">DJs</button><button type="button" data-mx="live">Live</button><button type="button" data-mx="mine">My stars</button><button type="button" data-mx="new">New</button></div></div>
     <div class="mixes" id="mixes"></div>
   </div></section>
   <section class="panel band" id="p-stories" hidden><div class="wrap">
+    <figure class="banner"><img src="img/stories-900.webp" srcset="img/stories-900.webp 900w, img/stories.webp 1792w" sizes="(max-width:1240px) 92vw, 1240px" alt="" loading="lazy" width="1792" height="592"><figcaption>Read or listen · five a week</figcaption></figure>
     <h2>Stories</h2>
     <p class="lede">Every Sunday evening a new group of acts gets its story told: where they came from, the turning points, what to expect in the field. Tap "Listen" to hear it narrated.</p>
     <div class="weekhead" id="weekHead"></div>
