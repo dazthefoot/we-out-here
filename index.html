@@ -74,6 +74,13 @@ input,select{font:16px Figtree,sans-serif;min-height:44px;padding:0 12px;border:
 .seg{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;padding:3px;flex-wrap:wrap}
 .seg button{min-height:38px;padding:0 14px;border:0;border-radius:999px;background:none;color:var(--ink);font:600 15px Figtree,sans-serif;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed=true]{background:var(--green);color:#fff}
+.fpanel{border:1.5px solid var(--line);border-radius:18px;padding:12px 14px;margin:0 0 14px;background:var(--card,#fff);display:grid;gap:10px}
+.frow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.flab{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--soft);min-width:52px}
+#fStage{min-height:40px;border-radius:12px;border:1.5px solid var(--line);padding:0 10px;font:600 15px Figtree,sans-serif;background:var(--field);color:var(--ink);max-width:100%}
+.fopt{display:flex;gap:6px;flex-wrap:wrap}.fopt button{min-height:36px;padding:0 12px;border:1.5px solid var(--line);border-radius:999px;background:none;color:var(--ink);font:600 14px Figtree,sans-serif;cursor:pointer}
+.fopt button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}.fopt small{opacity:.7;font-weight:500;margin-left:4px}
+.fclear{justify-self:start;border:0;background:none;color:var(--green);font:700 14px Figtree,sans-serif;text-decoration:underline;cursor:pointer;padding:4px 0}
+#fBtn[data-n]:not([data-n="0"])::after{content:" · " attr(data-n);}
 .pill{padding:4px 12px;border-radius:999px;background:var(--field);font-weight:600;font-size:14px;white-space:nowrap}
 .pill.warn{background:var(--pink);color:#fff}
 .acts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
@@ -373,7 +380,14 @@ nav button[aria-selected=true]{box-shadow:3px 3px 0 var(--pink)}
       <span id="shareMsg" class="smsg" role="status"></span>
     </div>
     <div id="weekend" class="wk" hidden></div>
-    <div class="bar"><input id="q" type="search" placeholder="Search acts, stages or genres" aria-label="Search acts" style="max-width:24em"><span id="lineSum"></span></div>
+    <div class="bar"><input id="q" type="search" placeholder="Search acts, stages or genres" aria-label="Search acts" style="max-width:24em"><button class="pbtn" type="button" id="fBtn" aria-expanded="false" aria-controls="fPanel">Filters</button><span id="lineSum"></span></div>
+    <div id="fPanel" class="fpanel" hidden>
+      <div class="frow"><span class="flab">Stage</span><select id="fStage" aria-label="Filter by stage"></select></div>
+      <div class="frow"><span class="flab">Sound</span><div class="fopt" id="fGenre"></div></div>
+      <div class="frow"><span class="flab">Time</span><div class="seg" id="fTime"><button type="button" data-ftime="all">Any time</button><button type="button" data-ftime="day">Daytime</button><button type="button" data-ftime="eve">Evening</button><button type="button" data-ftime="late">Late night</button></div></div>
+      <div class="frow"><span class="flab">Show</span><div class="fopt"><button type="button" data-fx="mix" aria-pressed="false">▶ Has a mix</button><button type="button" data-fx="info" aria-pressed="false">Has an info card</button><button type="button" data-fx="free" aria-pressed="false">Fits my plan</button></div></div>
+      <button type="button" class="fclear" id="fClear">Clear filters</button>
+    </div>
     <div id="acts"></div>
   </div></section>
 
@@ -480,7 +494,7 @@ const starredActs=y=>actsFor(y).filter(a=>mine.stars.includes(keyOf(y,a)));
 // friends
 const loadFriends=()=>{local.friends=local.friends&&typeof local.friends==='object'?local.friends:{};picks={};NAMES={};Object.entries(local.friends).forEach(([n,f])=>{const id='f:'+n;picks[id]={stars:Array.isArray(f.stars)?f.stars:[]};NAMES[id]=n});
   $('modeFriends').hidden=!Object.keys(local.friends).length;if(!Object.keys(local.friends).length&&V.mode==='friends')V.mode='all';
-  $('friendChips').innerHTML=Object.keys(local.friends).map(n=>`<span class="fchip">${esc(n)}'s plan<button type="button" data-unfriend="${esc(n)}" aria-label="Remove ${esc(n)}'s plan">×</button></span>`).join('')};
+  $('friendChips').innerHTML=Object.keys(local.friends).map(n=>`<span class="fopt">${esc(n)}'s plan<button type="button" data-unfriend="${esc(n)}" aria-label="Remove ${esc(n)}'s plan">×</button></span>`).join('')};
 const b64e=s=>btoa(unescape(encodeURIComponent(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 const b64d=s=>decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/'))));
 let incoming=null;
@@ -548,7 +562,7 @@ const saveLocal=()=>{try{localStorage.setItem(LS,JSON.stringify(local))}catch(e)
 let MIXES={},A26=[],A27=[],finds=[],scout=null,picks={},NAMES={},me=null,DB=null,U=null,live=false;
 let mine={stars:local.stars||[],heard:local.heard||[]};
 let crew=local.crew||{people:[],costs:[]};
-const V={year:'2027',day:'all',mode:'all',q:'',type:'all',bt:'all',mx:'all'};
+const V={year:'2027',day:'all',mode:'all',q:'',type:'all',bt:'all',mx:'all',stage:'all',genre:[],time:'all',fx:[]};
 let buzz=null;
 const LV={hot:'Hot right now',rising:'Rising',steady:'Steady',tip:'Tip for 2027'};
 const todayYMD=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
@@ -620,19 +634,36 @@ const links=name=>{const keys=[norm(name),...parts(name)],seen=new Set(),out=[];
   out.sort((a,b)=>(b.sv?1:0)-(a.sv?1:0));
   return out.slice(0,5).map(o=>o.h).join('')};
 
+const GENRES=[['Jazz',/jazz|bebop|hard bop|big band|improvis|fusion/],['Soul & R&B',/soul|r&b|rnb|funk|gospel|boogie/],['Hip hop',/hip hop|hip-hop|rap|grime|spoken/],['House & disco',/house|disco|balearic|italo/],['Techno & electronic',/techno|electro|electronic|electronica|ambient|experimental|acid|trip hop|downtempo/],['Bass, D&B & garage',/drum and bass|jungle|dubstep|bass|garage|2-step|breakbeat|broken beat|bruk|footwork|halftime|gqom|uk funky/],['Dub & reggae',/dub|reggae|dancehall|ska|calypso|mento|roots/],['Global',/afro|brazil|mpb|samba|latin|highlife|zamrock|tanzan|ethio|global|tropical|cumbia|baile|reggaeton|soukous|kwaito|asian|arab|polyrhythm|east african|south african|desert/]];
+const genresOf=n=>{const a=actOf(n);if(!a)return[];const s=(a.tags||[]).join(' ').toLowerCase();return GENRES.filter(([,r])=>r.test(s)).map(([g])=>g)};
+const slotOf=x=>{if(!x.start)return'';const m=mins(x.start);return m<360||m>=1320?'late':m>=1020?'eve':'day'};
+const hasMix=n=>[norm(n),...parts(n)].some(k=>MIXES[k]&&Array.isArray(MIXES[k].items)&&MIXES[k].items.length);
+const fitsPlan=(y,x)=>{if(!x.start||!x.day)return false;const as=mins(x.start);let ae=mins(x.end||x.start);if(ae<=as)ae+=1440;return!actsFor(y).some(o=>o!==x&&o.day===x.day&&o.start&&mine.stars.includes(keyOf(y,o))&&(()=>{const bs=mins(o.start);let be=mins(o.end||o.start);if(be<=bs)be+=1440;return as<be&&bs<ae})())};
+const fCount=()=>(V.stage!=='all')+V.genre.length+(V.time!=='all')+V.fx.length;
+const passF=(y,x)=>(V.stage==='all'||x.stage===V.stage)&&(!V.genre.length||genresOf(x.name).some(g=>V.genre.includes(g)))&&(V.time==='all'||slotOf(x)===V.time)&&(!V.fx.includes('mix')||hasMix(x.name))&&(!V.fx.includes('info')||!!actOf(x.name))&&(!V.fx.includes('free')||fitsPlan(y,x));
+const renderFilters=list0=>{
+  const st=[...new Set(list0.map(a=>a.stage).filter(Boolean))].sort();if(V.stage!=='all'&&!st.includes(V.stage))V.stage='all';
+  $('fStage').innerHTML=`<option value="all">All stages</option>`+st.map(s=>`<option${s===V.stage?' selected':''}>${esc(s)}</option>`).join('');
+  const cnt={};list0.forEach(a=>genresOf(a.name).forEach(g=>cnt[g]=(cnt[g]||0)+1));
+  $('fGenre').innerHTML=GENRES.filter(([g])=>cnt[g]).map(([g])=>`<button type="button" data-fgenre="${esc(g)}" aria-pressed="${V.genre.includes(g)}">${esc(g)}<small>${cnt[g]}</small></button>`).join('')||'<span class="note">Sound tags appear as act profiles are added.</span>';
+  document.querySelectorAll('#fTime button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ftime===V.time));
+  document.querySelectorAll('[data-fx]').forEach(b=>b.setAttribute('aria-pressed',V.fx.includes(b.dataset.fx)));
+  $('fBtn').dataset.n=fCount();
+};
 const renderActs=()=>{
   const y=V.year,list0=actsFor(y),cl=clashSet(y),q=norm(V.q);
   document.querySelectorAll('#yearSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.year===y));
   document.querySelectorAll('#daySeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.day===V.day));
   document.querySelectorAll('#modeSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===V.mode));
   document.querySelectorAll('#typeSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.type===V.type));
-  const list=list0.filter(a=>(V.type==='all'||a.type===V.type)&&(V.day==='all'||a.day===V.day||(!a.day&&V.day==='all'))&&(!q||norm(a.name+' '+a.stage+' '+((actOf(a.name)||{}).tags||[]).join(' ')+' '+((actOf(a.name)||{}).from||'')).includes(q))&&(V.mode==='all'||(V.mode==='mine'?mine.stars.includes(keyOf(y,a)):friendsOn(keyOf(y,a)).length||mine.stars.includes(keyOf(y,a)))));
+  renderFilters(list0);
+  const list=list0.filter(a=>passF(y,a)&&(V.type==='all'||a.type===V.type)&&(V.day==='all'||a.day===V.day||(!a.day&&V.day==='all'))&&(!q||norm(a.name+' '+a.stage+' '+((actOf(a.name)||{}).tags||[]).join(' ')+' '+((actOf(a.name)||{}).from||'')).includes(q))&&(V.mode==='all'||(V.mode==='mine'?mine.stars.includes(keyOf(y,a)):friendsOn(keyOf(y,a)).length||mine.stars.includes(keyOf(y,a)))));
   const myN=list0.filter(a=>mine.stars.includes(keyOf(y,a))).length;
-  $('lineSum').innerHTML=`<span class="pill">${list0.length} acts</span> <span class="pill">${myN} starred</span> <span class="pill${cl.size?' warn':''}">${cl.size?cl.size+' clashing':'No clashes'}</span>`;
+  $('lineSum').innerHTML=`<span class="pill">${list.length<list0.length?list.length+' of ':''}${list0.length} acts</span> <span class="pill">${myN} starred</span> <span class="pill${cl.size?' warn':''}">${cl.size?cl.size+' clashing':'No clashes'}</span>`;
   if(!list0.length){$('acts').innerHTML=`<div class="empty">${y==='2027'?'No 2027 acts announced yet. The Sunday scout adds them here as each wave lands, and tags anyone who played in 2026. Browse 2026 in the meantime.':'Loading the 2026 timetable.'}</div>`;return}
-  if(!list.length){$('acts').innerHTML='<div class="empty">Nothing matches. Try another day or clear the search.</div>';return}
+  if(!list.length){$('acts').innerHTML='<div class="empty">Nothing matches. Try another day, clear the search or <button type="button" class="fclear" data-fclear="1">clear filters</button>.</div>';return}
   const groups=[...DAYS,''].map(d=>[d,list.filter(a=>(a.day||'')===d).sort((p,r)=>mins(p.start)-mins(r.start))]).filter(g=>g[1].length);
-  const cap=V.q||V.mode!=='all'||V.day!=='all'?1e4:400;let shown=0;
+  const cap=V.q||V.mode!=='all'||V.day!=='all'||fCount()?1e4:400;let shown=0;
   $('acts').innerHTML=groups.map(([d,a])=>`<h3>${d?DN[y][d]:'Day to be announced'}</h3><ul class="acts">${a.map(x=>{if(shown++>cap)return'';
     const k=keyOf(y,x),on=mine.stars.includes(k),c=cl.has(x.id),fr=friendsOn(k);
     const other=y==='2027'?(in26(x.name)?'<span class="tag back">Back from 2026</span>':'<span class="tag new">New</span>'):(A27.length&&in27(x.name)?'<span class="tag back">Back in 2027</span>':'');
@@ -676,6 +707,11 @@ document.addEventListener('click',e=>{
   if(b.dataset.day){V.day=b.dataset.day;renderActs();return}
   if(b.dataset.mode){V.mode=b.dataset.mode;renderActs();return}
   if(b.dataset.type){V.type=b.dataset.type;renderActs();return}
+  if(b.id==='fBtn'){const p=$('fPanel');p.hidden=!p.hidden;b.setAttribute('aria-expanded',!p.hidden);return}
+  if(b.dataset.ftime){V.time=b.dataset.ftime;renderActs();return}
+  if(b.dataset.fgenre){const g=b.dataset.fgenre;V.genre=V.genre.includes(g)?V.genre.filter(x=>x!==g):[...V.genre,g];renderActs();return}
+  if(b.dataset.fx){const f=b.dataset.fx;V.fx=V.fx.includes(f)?V.fx.filter(x=>x!==f):[...V.fx,f];renderActs();return}
+  if(b.id==='fClear'||b.dataset.fclear){V.stage='all';V.genre=[];V.time='all';V.fx=[];renderActs();return}
   if(b.dataset.bt){V.bt=b.dataset.bt;renderBuzz();return}
   if(b.dataset.unfriend){delete local.friends[b.dataset.unfriend];saveLocal();loadFriends();renderActs();renderWeekend();return}
   if(b.dataset.cal){const y=V.year,a=actsFor(y).find(x=>x.id===b.dataset.cal);const ev=a&&actEvent(y,a);if(ev)downloadICS([ev],'we-out-here-'+String(a.name).toLowerCase().replace(/[^a-z0-9]+/g,'-')+'.ics');return}
@@ -689,6 +725,7 @@ document.addEventListener('click',e=>{
   else if(a==='delPack'){const before=JSON.stringify(local.pack);local.pack=local.pack.filter(p=>p.id!==b.dataset.id);saveLocal();renderPack();toast('Item removed',()=>{local.pack=JSON.parse(before);saveLocal();renderPack()})}
 });
 document.addEventListener('change',e=>{const c=e.target;if(c.dataset.act==='pack'){const p=local.pack.find(x=>x.id===c.dataset.id);if(p){p.done=c.checked;saveLocal();renderPack()}}});
+$('fStage').addEventListener('change',e=>{V.stage=e.target.value;renderActs()});
 let qt=0;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{V.q=e.target.value;renderActs()},150)});
 $('packForm').addEventListener('submit',e=>{e.preventDefault();const t=$('pItem').value.trim();if(!t)return;local.pack.push({id:Math.random().toString(36).slice(2,9),c:$('pCat').value,t,done:false});saveLocal();$('pItem').value='';renderPack()});
 $('packReset').onclick=()=>{const before=JSON.stringify(local.pack);local.pack.forEach(p=>p.done=false);saveLocal();renderPack();toast('All unticked',()=>{local.pack=JSON.parse(before);saveLocal();renderPack()})};
