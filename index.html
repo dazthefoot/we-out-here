@@ -284,6 +284,18 @@ nav button[aria-selected=true]{box-shadow:3px 3px 0 var(--pink)}
 .find{background:light-dark(#fffdf7,#15231a);border:1.5px solid var(--line);border-radius:16px;padding:16px 18px!important;margin:0 0 12px;box-shadow:0 10px 24px -18px rgba(19,32,26,.45);border-bottom:1.5px solid var(--line)!important}
 .find.heard{opacity:.72}
 .lede,.panel .wrap>p{background:light-dark(rgba(255,253,247,.86),rgba(14,26,18,.8));border-radius:12px;padding:10px 14px;display:inline-block}
+
+.ainfo{margin:4px 0 2px;font-size:14px;line-height:1.45}
+.ainfo summary{list-style:none;cursor:pointer;display:block}
+.ainfo summary::-webkit-details-marker{display:none}
+.atags{display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 4px;align-items:center}
+.gtag{font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border-radius:5px;background:color-mix(in srgb,var(--green) 16%,var(--bg));color:var(--green)}
+.afrom{font-size:12px;color:var(--soft);font-weight:600}
+.ashort{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--soft)}
+.ashort::after{content:""}
+.ainfo[open] .ashort{display:none}
+.amore{color:var(--ink)}
+.amore a{font-weight:700;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -361,7 +373,7 @@ nav button[aria-selected=true]{box-shadow:3px 3px 0 var(--pink)}
       <span id="shareMsg" class="smsg" role="status"></span>
     </div>
     <div id="weekend" class="wk" hidden></div>
-    <div class="bar"><input id="q" type="search" placeholder="Search acts or stages" aria-label="Search acts" style="max-width:24em"><span id="lineSum"></span></div>
+    <div class="bar"><input id="q" type="search" placeholder="Search acts, stages or genres" aria-label="Search acts" style="max-width:24em"><span id="lineSum"></span></div>
     <div id="acts"></div>
   </div></section>
 
@@ -614,7 +626,7 @@ const renderActs=()=>{
   document.querySelectorAll('#daySeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.day===V.day));
   document.querySelectorAll('#modeSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===V.mode));
   document.querySelectorAll('#typeSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.type===V.type));
-  const list=list0.filter(a=>(V.type==='all'||a.type===V.type)&&(V.day==='all'||a.day===V.day||(!a.day&&V.day==='all'))&&(!q||norm(a.name+' '+a.stage).includes(q))&&(V.mode==='all'||(V.mode==='mine'?mine.stars.includes(keyOf(y,a)):friendsOn(keyOf(y,a)).length||mine.stars.includes(keyOf(y,a)))));
+  const list=list0.filter(a=>(V.type==='all'||a.type===V.type)&&(V.day==='all'||a.day===V.day||(!a.day&&V.day==='all'))&&(!q||norm(a.name+' '+a.stage+' '+((actOf(a.name)||{}).tags||[]).join(' ')+' '+((actOf(a.name)||{}).from||'')).includes(q))&&(V.mode==='all'||(V.mode==='mine'?mine.stars.includes(keyOf(y,a)):friendsOn(keyOf(y,a)).length||mine.stars.includes(keyOf(y,a)))));
   const myN=list0.filter(a=>mine.stars.includes(keyOf(y,a))).length;
   $('lineSum').innerHTML=`<span class="pill">${list0.length} acts</span> <span class="pill">${myN} starred</span> <span class="pill${cl.size?' warn':''}">${cl.size?cl.size+' clashing':'No clashes'}</span>`;
   if(!list0.length){$('acts').innerHTML=`<div class="empty">${y==='2027'?'No 2027 acts announced yet. The Sunday scout adds them here as each wave lands, and tags anyone who played in 2026. Browse 2026 in the meantime.':'Loading the 2026 timetable.'}</div>`;return}
@@ -627,9 +639,13 @@ const renderActs=()=>{
     return`<li class="act${on?' on':''}${c?' clash':''}"><button class="star" type="button" data-act="star" data-k="${esc(k)}" aria-pressed="${on}" aria-label="Star ${esc(x.name)}">★</button>
     <span class="time">${x.start?esc(x.start):'TBC'}<small>${x.end?'to '+esc(x.end):''}</small></span>
     <div class="who"><b>${esc(x.name)}</b>${x.type==='dj'?'<span class="tag dj">DJ</span>':''}${other}${fr.length?`<span class="faces">${fr.slice(0,4).map(id=>`<span class="face" title="${esc(nameOf(id))}">${esc(initials(nameOf(id)))}</span>`).join('')}</span>`:''}
-    <span class="meta">${esc(x.stage||'Stage TBC')}${c?' · clashes with another of your stars':''}</span><span class="links">${storyBtn(x.name)}${links(x.name)}</span></div></li>`}).join('')}</ul>`).join('')+(shown>cap?'<p class="note">Showing the first 400. Pick a day or search to see the rest.</p>':'');
+    <span class="meta">${esc(x.stage||'Stage TBC')}${c?' · clashes with another of your stars':''}</span>${actInfo(x.name)}<span class="links">${storyBtn(x.name)}${links(x.name)}</span></div></li>`}).join('')}</ul>`).join('')+(shown>cap?'<p class="note">Showing the first 400. Pick a day or search to see the rest.</p>':'');
 };
 
+let ACTS={};
+const actOf=n=>ACTS[norm(n)]||null;
+const actInfo=n=>{const a=actOf(n);if(!a||!a.bio)return'';const p=safeUrl(a.page||'');
+  return`<details class="ainfo"><summary><span class="atags">${(a.tags||[]).slice(0,3).map(g=>`<span class="gtag">${esc(g)}</span>`).join('')}${a.from?`<span class="afrom">${esc(a.from)}</span>`:''}</span><span class="ashort">${esc(a.bio)}</span></summary><div class="amore">${esc(a.bio)}${p?` <a href="${esc(p)}" target="_blank" rel="noopener">Festival page ↗</a>`:''}</div></details>`};
 const renderFinds=()=>{
   const H=new Set(mine.heard);
   if(scout&&scout.lastRun){const d=new Date(scout.lastRun);$('scoutTxt').textContent=`Last dig ${isNaN(d)?scout.lastRun:d.toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'})}. ${scout.summary||''}`}
@@ -772,7 +788,7 @@ render();
       const S=x=>x==null?'':String(x);
       stories=(Array.isArray(v.stories)?v.stories:[]).map(s=>({id:S(s.id),name:S(s.name),type:s.type==='dj'?'dj':'live',week:S(s.week),order:+s.order||9,headline:S(s.headline),standfirst:S(s.standfirst),paras:Array.isArray(s.paras)?s.paras.map(S):[],facts:Array.isArray(s.facts)?s.facts.filter(f=>f&&f.k).map(f=>({k:S(f.k),v:S(f.v)})):[],atWoh:S(s.atWoh),listen:Array.isArray(s.listen)?s.listen:[],sources:Array.isArray(s.sources)?s.sources:[],readMins:+s.readMins||3,audio:/^audio\/[a-z0-9-]+\.mp3$/.test(S(s.audio))?S(s.audio):'',audioSecs:+s.audioSecs||0})).filter(s=>s.name);
       storyMeta=v.storyMeta||null;scout=v.scout||null;buzz=v.buzz||null;
-      LINKS=v.links&&typeof v.links==='object'?v.links:{};MIXES=v.mixes&&typeof v.mixes==='object'?v.mixes:{};EXPLORE=v.explore||null;
+      LINKS=v.links&&typeof v.links==='object'?v.links:{};MIXES=v.mixes&&typeof v.mixes==='object'?v.mixes:{};EXPLORE=v.explore||null;ACTS=v.acts&&typeof v.acts==='object'?v.acts:{};
       finds=(Array.isArray(v.finds)?v.finds:[]).map(f=>({id:S(f.id),kind:S(f.kind||'news'),title:S(f.title||'Untitled'),url:S(f.url),who:S(f.who),source:S(f.source),date:S(f.date),note:S(f.note),week:S(f.week),rank:+f.rank||99}));
       A27=(Array.isArray(v.lineup2027)?v.lineup2027:[]).filter(a=>a&&a.name).map((a,i)=>({id:S(a.id||'n'+i),name:S(a.name),day:DAYS.includes(a.day)?a.day:'',start:S(a.start),end:S(a.end),stage:S(a.stage),type:a.type==='dj'?'dj':'live'}));
       if(A27.length&&!V.touched)V.year='2027';

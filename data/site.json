@@ -1597,5 +1597,281 @@
     "v": "A covered prayer space behind the Campsite Office, which is staffed 24 hours."
    }
   ]
+ },
+ "acts": {
+  "thundercat": {
+   "name": "Thundercat",
+   "bio": "Stephen Bruner, known as Thundercat, is a bassist and singer whose genre-crossing albums and collaborations have made him a standout voice in contemporary music.",
+   "tags": [
+    "Jazz",
+    "Hip hop",
+    "Soul"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/thundercat/",
+   "checked": "2026-12-01"
+  },
+  "digable planets": {
+   "name": "Digable Planets",
+   "bio": "Trio of Ishmael Butler, Craig Irving and Mary Ann Vieira who blended jazz textures into 1990s hip hop, shaping a genre-bending legacy since their 1993 debut.",
+   "tags": [
+    "Hip hop",
+    "Jazz rap"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/digable-planets/",
+   "checked": "2026-12-01"
+  },
+  "joy crookes": {
+   "name": "Joy Crookes",
+   "bio": "A London-raised vocalist and songwriter mixing soul, jazz and pop with thoughtful takes on identity and romance; her debut album Skin brought her wider attention.",
+   "tags": [
+    "Soul",
+    "Jazz",
+    "R&B"
+   ],
+   "from": "South London",
+   "page": "https://weoutherefestival.com/artist/joy-crookes/",
+   "checked": "2026-12-01"
+  },
+  "kotoa": {
+   "name": "Kotoa",
+   "bio": "Five-piece from south London blending socially conscious lyrics, weighty basslines and soul-tinged melodies, drawing on dub, trip hop and African-influenced jazz.",
+   "tags": [
+    "Jazz",
+    "Dub",
+    "Trip hop"
+   ],
+   "from": "South East London",
+   "page": "https://weoutherefestival.com/artist/kotoa/",
+   "checked": "2026-12-01"
+  },
+  "tom skinner": {
+   "name": "Tom Skinner",
+   "bio": "Drummer and composer with two decades in London's jazz scene, co-founder of Sons of Kemet, who also plays in The Smile and leads his own projects.",
+   "tags": [
+    "Jazz",
+    "Experimental"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/tom-skinner/",
+   "checked": "2026-12-01"
+  },
+  "butcher brown": {
+   "name": "Butcher Brown",
+   "bio": "Richmond group mixing jazz, hip hop, funk, rap, rock and soul, while questioning conventional musical limits.",
+   "tags": [
+    "Jazz",
+    "Hip hop",
+    "Funk"
+   ],
+   "from": "Richmond, VA",
+   "page": "https://weoutherefestival.com/artist/butcher-brown/",
+   "checked": "2026-12-01"
+  },
+  "bel cobain": {
+   "name": "Bel Cobain",
+   "bio": "London singer whose introspective, poetic songs, starting with \"Introverted Stoner\" in 2019, have drawn comparisons to Pink Floyd and Kate Bush.",
+   "tags": [
+    "Alternative",
+    "Soul",
+    "Art pop"
+   ],
+   "from": "East London",
+   "page": "https://weoutherefestival.com/artist/bel-cobain/",
+   "checked": "2026-12-01"
+  },
+  "cleo reed": {
+   "name": "Cleo Reed",
+   "bio": "Multidisciplinary artist blending participatory art, composition and instrument-making; their folk-electronic second album explores frustration tied to physical and workplace labour.",
+   "tags": [
+    "Folk",
+    "Electronic"
+   ],
+   "from": "New York & DC",
+   "page": "https://weoutherefestival.com/artist/cleo-reed/",
+   "checked": "2026-12-01"
+  },
+  "corto alto": {
+   "name": "Corto.Alto",
+   "bio": "Scottish composer Liam Shortall, performing as corto.alto, is a multi-instrumentalist blending jazz with club electronics, hip hop and funk.",
+   "tags": [
+    "Jazz",
+    "Electronic",
+    "Hip hop"
+   ],
+   "from": "Scotland",
+   "page": "https://weoutherefestival.com/artist/corto-alto/",
+   "checked": "2026-12-01"
+  },
+  "anaiis": {
+   "name": "Anaiis",
+   "bio": "French-Senegalese singer whose introspective, voice-led work blends improvisation with diasporic collaboration and personal reflection.",
+   "tags": [
+    "Soul",
+    "Jazz"
+   ],
+   "from": "Toulouse, France",
+   "page": "https://weoutherefestival.com/artist/anaiis/",
+   "checked": "2026-12-01"
+  },
+  "amaro freitas": {
+   "name": "Amaro Freitas",
+   "bio": "Pianist from Recife who blends percussive jazz with Pernambuco rhythms like maracatu and frevo, alongside influences from Coltrane, Parker and Monk.",
+   "tags": [
+    "Jazz",
+    "Brazilian"
+   ],
+   "from": "Recife, Brazil",
+   "page": "https://weoutherefestival.com/artist/amaro-freitas/",
+   "checked": "2026-12-01"
+  },
+  "momoko gill": {
+   "name": "Momoko Gill",
+   "bio": "Drummer, producer and vocalist whose jazz-rooted, experimental work includes a solo debut on Strut Records.",
+   "tags": [
+    "Jazz",
+    "Experimental"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/momoko-gill/",
+   "checked": "2026-12-01"
+  },
+  "jamie woon": {
+   "name": "Jamie Woon",
+   "bio": "Cult-favourite British soul innovator praised by Erykah Badu and Pharrell, known for his own songs and for work with Burial and Disclosure.",
+   "tags": [
+    "Soul",
+    "Electronica"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/jamie-woon/",
+   "checked": "2026-12-01"
+  },
+  "peven everett": {
+   "name": "Peven Everett",
+   "bio": "Multi-instrumentalist and singer who was once Betty Carter's music director and has released a huge catalogue of soul, R&B and two-step house.",
+   "tags": [
+    "Soul",
+    "R&B",
+    "House"
+   ],
+   "from": "Harvey, Illinois",
+   "page": "https://weoutherefestival.com/artist/peven-everett/",
+   "checked": "2026-12-01"
+  },
+  "joshua idehen": {
+   "name": "Joshua Idehen",
+   "bio": "Poet and musician with roots in Britain and Nigeria, now based in Sweden, merging spoken word with spiritual jazz and electronic projects.",
+   "tags": [
+    "Spoken word",
+    "Spiritual jazz",
+    "Electronica"
+   ],
+   "from": "Sweden",
+   "page": "https://weoutherefestival.com/artist/joshua-idehen/",
+   "checked": "2026-12-01"
+  },
+  "gary bartz": {
+   "name": "Gary Bartz",
+   "bio": "Celebrated alto saxophonist and NEA Jazz Master who has shaped contemporary jazz for more than sixty years, drawing on Black American traditions.",
+   "tags": [
+    "Jazz"
+   ],
+   "from": "Baltimore",
+   "page": "https://weoutherefestival.com/artist/gary-bartz/",
+   "checked": "2026-12-01"
+  },
+  "shabaka": {
+   "name": "Shabaka",
+   "bio": "UK bandleader and multi-instrumentalist whose work blends jazz, electronic and spiritual influences, with looping rhythms and alto flute at the heart of his recent solo music.",
+   "tags": [
+    "Jazz",
+    "Electronic",
+    "Spiritual"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/shabaka/",
+   "checked": "2026-12-01"
+  },
+  "yazmin lacey": {
+   "name": "Yazmin Lacey",
+   "bio": "Singer-songwriter whose debut album Voice Notes grew out of loose studio jam sessions and draws on a wide mix of styles.",
+   "tags": [
+    "Soul"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/yazmin-lacey/",
+   "checked": "2026-12-01"
+  },
+  "sampa the great": {
+   "name": "Sampa The Great",
+   "bio": "Zambian-born rapper and singer blending global hip hop with the sounds of her heritage, drawing on Zamrock.",
+   "tags": [
+    "Hip hop",
+    "Zamrock"
+   ],
+   "from": "Zambia",
+   "page": "https://weoutherefestival.com/artist/sampa-the-great/",
+   "checked": "2026-12-01"
+  },
+  "the heliocentrics": {
+   "name": "The Heliocentrics",
+   "bio": "Long-running band blending funk, jazz and psychedelia with Latin and African influences, led by drummer Malcolm Catto and bassist Jake Ferguson.",
+   "tags": [
+    "Psych funk",
+    "Jazz"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/the-heliocentrics/",
+   "checked": "2026-12-01"
+  },
+  "natural information society": {
+   "name": "Natural Information Society",
+   "bio": "Collective led by composer Joshua Abrams that blends minimalist, jazz and experimental approaches into hypnotic, largely non-idiomatic music.",
+   "tags": [
+    "Jazz",
+    "Minimalism",
+    "Experimental"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/natural-information-society/",
+   "checked": "2026-12-01"
+  },
+  "kofi stone": {
+   "name": "Kofi Stone",
+   "bio": "Birmingham-based rapper whose reflective, story-driven tracks blend jazz, soul and hip hop.",
+   "tags": [
+    "Hip hop",
+    "Jazz",
+    "Soul"
+   ],
+   "from": "Birmingham",
+   "page": "https://weoutherefestival.com/artist/kofi-stone/",
+   "checked": "2026-12-01"
+  },
+  "john glacier": {
+   "name": "John Glacier",
+   "bio": "London rapper, poet and producer who fuses styles in unexpected ways, delivering personal, emotionally raw stories.",
+   "tags": [
+    "Hip hop",
+    "Spoken word"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/john-glacier/",
+   "checked": "2026-12-01"
+  },
+  "kenny dope": {
+   "name": "Kenny Dope",
+   "bio": "New York house legend with a career of more than three decades and a record collection over 50,000 strong, mixing hip hop, jazz, Latin and soul.",
+   "tags": [
+    "House",
+    "Hip hop",
+    "Funk"
+   ],
+   "from": "Brooklyn, New York",
+   "page": "https://weoutherefestival.com/artist/kenny-dope/",
+   "checked": "2026-12-01"
+  }
  }
 }
