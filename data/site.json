@@ -3757,6 +3757,430 @@
    "from": "UK",
    "page": "https://ra.co/dj/jimpster/biography",
    "checked": "2026-12-01"
+  },
+  "nadia ksaiba": {
+   "name": "Nadia Ksaiba",
+   "bio": "London selector and producer, a long-time NTS resident who co-hosts the Rhythm Connection show with Dan Beaumont.",
+   "tags": [
+    "Leftfield house",
+    "Disco",
+    "Boogie"
+   ],
+   "from": "London",
+   "page": "https://ra.co/dj/nadiaksaiba/biography",
+   "checked": "2026-12-01"
+  },
+  "introspekt": {
+   "name": "Introspekt",
+   "bio": "Producer and DJ focused on garage and bass music anywhere between 128 and 175 BPM.",
+   "tags": [
+    "Garage",
+    "Bass"
+   ],
+   "from": "",
+   "page": "https://ra.co/dj/introspekt/biography",
+   "checked": "2026-12-01"
+  },
+  "auntie flo": {
+   "name": "Auntie Flo (Plants Can Dance, Live)",
+   "bio": "Glasgow-born, London-based producer who tours with a live band and DJ sets, and released Radio Highlife on Brownswood in 2018.",
+   "tags": [
+    "Club",
+    "Afro-futurist",
+    "Highlife"
+   ],
+   "from": "Glasgow / London",
+   "page": "https://ra.co/dj/auntieflo/biography",
+   "checked": "2026-12-01"
+  },
+  "lou hayter": {
+   "name": "Lou Hayter",
+   "bio": "London DJ and musical director who rose to fame in the mid-2000s with electro-pop band New Young Pony Club.",
+   "tags": [
+    "Electro pop",
+    "Pop"
+   ],
+   "from": "London",
+   "page": "https://ra.co/dj/louhayter/biography",
+   "checked": "2026-12-01"
+  },
+  "kate hutchinson": {
+   "name": "Kate Hutchinson",
+   "bio": "East London broadcaster, podcast maker and DJ.",
+   "tags": [
+    "Eclectic"
+   ],
+   "from": "East London",
+   "page": "https://ra.co/dj/katehutchinson/biography",
+   "checked": "2026-12-01"
+  },
+  "tama sumo lakuti": {
+   "name": "Tama Sumo & Lakuti",
+   "bio": "Tama Sumo, DJing since 1993 with residencies at Panorama Bar, Freerotation and Dance Tunnel, here alongside her partner in the decks Lakuti.",
+   "tags": [
+    "House",
+    "Techno",
+    "Disco"
+   ],
+   "from": "",
+   "page": "https://ra.co/dj/tamasumo/biography",
+   "checked": "2026-12-01"
+  },
+  "low life with bill brewster frank broughton": {
+   "name": "Low Life with Bill Brewster & Frank Broughton",
+   "bio": "Bill Brewster moves between big-room house and intimate disco, funk and trip hop sets, and co-wrote classic DJ history books with Frank Broughton.",
+   "tags": [
+    "House",
+    "Disco",
+    "Funk"
+   ],
+   "from": "London",
+   "page": "https://ra.co/dj/billbrewster/biography",
+   "checked": "2026-12-01"
+  },
+  "dj plead": {
+   "name": "DJ Plead",
+   "bio": "Melbourne producer blending Lebanese pop and wedding rhythms and scales with R&B and club music.",
+   "tags": [
+    "Club",
+    "R&B"
+   ],
+   "from": "Melbourne",
+   "page": "https://ra.co/dj/djplead/biography",
+   "checked": "2026-12-01"
+  },
+  "sarahtonin": {
+   "name": "Sarahtonin",
+   "bio": "London DJ and resident at the Low Life party since 2023, with a weekly show on Do!! You!!! Radio.",
+   "tags": [
+    "House",
+    "Acid",
+    "Techno"
+   ],
+   "from": "London",
+   "page": "https://ra.co/dj/sarahtonin/biography",
+   "checked": "2026-12-01"
+  },
+  "paula tape": {
+   "name": "Paula Tape",
+   "bio": "DJ and producer from Santiago, Chile, now based in Europe.",
+   "tags": [
+    "Electronic"
+   ],
+   "from": "Santiago, Chile",
+   "page": "https://ra.co/dj/paulatape/biography",
+   "checked": "2026-12-01"
+  },
+  "yu su": {
+   "name": "YU SU",
+   "bio": "London-based musician, DJ and sound artist with records on Technicolour, Music From Memory and Bié, and Mixmag's first Chinese cover star.",
+   "tags": [
+    "Electronic",
+    "Ambient"
+   ],
+   "from": "Kaifeng / London",
+   "page": "https://ra.co/dj/yusu/biography",
+   "checked": "2026-12-01"
+  },
+  "polymaas": {
+   "name": "Polymaas",
+   "bio": "Kieran Callanan, who co-founded Liverpool's Strike A Pose party and art collective to raise funds for striking workers.",
+   "tags": [
+    "Electronic",
+    "Experimental",
+    "Club"
+   ],
+   "from": "Liverpool",
+   "page": "https://ra.co/dj/polymaas/biography",
+   "checked": "2026-12-01"
+  },
+  "sosi maxwell owin": {
+   "name": "Sosi & Maxwell Owin",
+   "bio": "Iranian-American DJ sosi, formerly of Edinburgh and now in New York, co-founder of the GRDN collective; here with Maxwell Owin.",
+   "tags": [
+    "Footwork",
+    "Jungle",
+    "Bass"
+   ],
+   "from": "New York",
+   "page": "https://ra.co/dj/sosi/biography",
+   "checked": "2026-12-01"
+  },
+  "marvin jupiter": {
+   "name": "Marvin Jupiter",
+   "bio": "London DJ and producer raised on soul, house and hip hop, son of producer Phil Asher (Phlash).",
+   "tags": [
+    "House",
+    "Soul"
+   ],
+   "from": "North West London",
+   "page": "https://ra.co/dj/marvinjupiter/biography",
+   "checked": "2026-12-01"
+  },
+  "brother james": {
+   "name": "Brother James",
+   "bio": "Soulful house DJ and producer whose biggest release, on Raising Records, reached Traxsource's soulful house top three.",
+   "tags": [
+    "House",
+    "Soulful house"
+   ],
+   "from": "",
+   "page": "https://ra.co/dj/brotherjames/biography",
+   "checked": "2026-12-01"
+  },
+  "toribio": {
+   "name": "Toribio",
+   "bio": "Dominican-American DJ, producer, singer and player mixing jazz, soul and house, who leads the Afro-Latin band Conclave.",
+   "tags": [
+    "House",
+    "Jazz",
+    "Funk"
+   ],
+   "from": "Brooklyn",
+   "page": "https://ra.co/dj/toribio/biography",
+   "checked": "2026-12-01"
+  },
+  "irfan rainy": {
+   "name": "Irfan Rainy",
+   "bio": "Manchester DJ and producer with three decades behind the decks, who runs several residencies and an annual Fela Kuti tribute.",
+   "tags": [
+    "House",
+    "Techno",
+    "Afrobeat"
+   ],
+   "from": "Manchester",
+   "page": "https://ra.co/dj/irfanrainy/biography",
+   "checked": "2026-12-01"
+  },
+  "tekin": {
+   "name": "Tekin",
+   "bio": "Fixture of Manchester's underground since the late 90s, who helped launch the Rude Movements night at the Roadhouse in the early 2000s.",
+   "tags": [
+    "House",
+    "Disco",
+    "Broken beat"
+   ],
+   "from": "Manchester",
+   "page": "https://ra.co/dj/tekin/biography",
+   "checked": "2026-12-01"
+  },
+  "femi koleoso": {
+   "name": "Femi Koleoso",
+   "bio": "Drummer and bandleader of Ezra Collective, who met through Tomorrow's Warriors, and a BBC 6 Music presenter since 2026.",
+   "tags": [
+    "Jazz",
+    "Afrobeat",
+    "Hip hop"
+   ],
+   "from": "London",
+   "page": "https://en.wikipedia.org/wiki/Ezra_Collective",
+   "checked": "2026-12-01"
+  },
+  "zawose queens": {
+   "name": "Zawose Queens",
+   "bio": "Pendo and Leah Zawose of Tanzania's famous Zawose musical family, blending Wagogo vocals, thumb piano and fiddle with electronics on Real World Records.",
+   "tags": [
+    "Tanzanian",
+    "Electronic"
+   ],
+   "from": "Bagamoyo, Tanzania",
+   "page": "https://realworldrecords.com/artists/the-zawose-queens/",
+   "checked": "2026-12-01"
+  },
+  "wheel up": {
+   "name": "Wheel Up",
+   "bio": "Danny Wheeler, who began in drum and bass and released his debut broken beat album Good Love on Tru Thoughts in 2021.",
+   "tags": [
+    "Broken beat",
+    "Bruk",
+    "Drum and bass"
+   ],
+   "from": "West London",
+   "page": "https://ra.co/dj/wheelup/biography",
+   "checked": "2026-12-01"
+  },
+  "sadeedo": {
+   "name": "Sadeedo",
+   "bio": "Ibiza-based DJ and producer who hosts the monthly Open Sesame show on OpenLab Radio and releases via DSPPR and MaAula.",
+   "tags": [
+    "Soul",
+    "Funk",
+    "Tropical"
+   ],
+   "from": "Ibiza",
+   "page": "https://ra.co/dj/sadeedo/biography",
+   "checked": "2026-12-01"
+  },
+  "ceephax acid crew": {
+   "name": "Ceephax Acid Crew (Live)",
+   "bio": "Andy Jenkinson's live acid project, named after Ceefax teletext, famous for playing live on BBC radio using a Commodore 64 sound chip.",
+   "tags": [
+    "Acid house",
+    "Drum and bass",
+    "Chiptune"
+   ],
+   "from": "",
+   "page": "https://ra.co/dj/ceephaxacidcrew/biography",
+   "checked": "2026-12-01"
+  },
+  "daniele mizar": {
+   "name": "Daniele Mizar (CAM Soundsystem)",
+   "bio": "Sicilian DJ and broadcaster who hosts Isola Paradiso on Soho Radio and co-founded Far Corners with Kamar.",
+   "tags": [
+    "Global"
+   ],
+   "from": "London",
+   "page": "https://ra.co/dj/danielemizar/biography",
+   "checked": "2026-12-01"
+  },
+  "dare balogun": {
+   "name": "Dare Balogun",
+   "bio": "British-Nigerian selector and archivist in London who mixes African styles and digitally archives the records he plays.",
+   "tags": [
+    "Highlife",
+    "Soukous",
+    "Desert blues"
+   ],
+   "from": "London",
+   "page": "https://ra.co/dj/darebalogun/biography",
+   "checked": "2026-12-01"
+  },
+  "borge": {
+   "name": "Borge",
+   "bio": "DJ connected with Lemon Lounge, Worldwide FM and Suma Sound.",
+   "tags": [
+    "Eclectic"
+   ],
+   "from": "",
+   "page": "https://ra.co/dj/borge/biography",
+   "checked": "2026-12-01"
+  },
+  "romaal kultan": {
+   "name": "Romaal Kultan",
+   "bio": "DJ and producer known for wide-ranging, shape-shifting selections, with support from artists including K15 and Shy One.",
+   "tags": [
+    "Eclectic"
+   ],
+   "from": "",
+   "page": "https://ra.co/dj/romaalkultan/biography",
+   "checked": "2026-12-01"
+  },
+  "linett kamala": {
+   "name": "Linett Kamala (DJ)",
+   "bio": "UK sound system pioneer who started playing Notting Hill Carnival at 15 and runs the creative company LIN KAM ART.",
+   "tags": [
+    "Dub",
+    "Downtempo bass",
+    "Future beats"
+   ],
+   "from": "UK",
+   "page": "https://ra.co/dj/linettkamala/biography",
+   "checked": "2026-12-01"
+  },
+  "helena star": {
+   "name": "Heléna Star",
+   "bio": "House and techno DJ and presenter playing across London and abroad, with a weekly residency on Foundation FM.",
+   "tags": [
+    "House",
+    "Techno"
+   ],
+   "from": "London",
+   "page": "https://ra.co/dj/helenastar/biography",
+   "checked": "2026-12-01"
+  },
+  "thempress": {
+   "name": "Thempress",
+   "bio": "East London DJ, presenter and educator who co-founded the queer POC bass rave collective BUMPAH.",
+   "tags": [
+    "Jungle",
+    "Techno",
+    "Footwork"
+   ],
+   "from": "East London",
+   "page": "https://ra.co/dj/thempress/biography",
+   "checked": "2026-12-01"
+  },
+  "norsicaa": {
+   "name": "Norsicaa",
+   "bio": "Former record shop worker who spent eight years as general manager of Soundway Records, overseeing more than 110 releases.",
+   "tags": [
+    "Asian disco",
+    "Kwaito",
+    "Baile funk"
+   ],
+   "from": "",
+   "page": "https://ra.co/dj/norsicaa/biography",
+   "checked": "2026-12-01"
+  },
+  "bushbby": {
+   "name": "Bushbby",
+   "bio": "UK-Colombian DJ who has played Glastonbury and toured Europe, Latin America and the Middle East.",
+   "tags": [
+    "Reggaeton",
+    "Dancehall",
+    "Dembow"
+   ],
+   "from": "London",
+   "page": "https://ra.co/dj/bushbby/biography",
+   "checked": "2026-12-01"
+  },
+  "pegasvs": {
+   "name": "Pegasvs",
+   "bio": "London producer who runs Burnin' Music Records, launched in 2017.",
+   "tags": [
+    "Deep house",
+    "Jazz funk",
+    "Disco"
+   ],
+   "from": "London",
+   "page": "https://ra.co/dj/pegasvs/biography",
+   "checked": "2026-12-01"
+  },
+  "chris astrojazz": {
+   "name": "Chris Astrojazz",
+   "bio": "Edinburgh record collector and DJ since 1997 who has played Burning Man, Glastonbury and Nyege Nyege.",
+   "tags": [
+    "Jazz",
+    "Funk",
+    "Afrobeat"
+   ],
+   "from": "Edinburgh",
+   "page": "https://ra.co/dj/chrisastrojazz/biography",
+   "checked": "2026-12-01"
+  },
+  "sophie callis": {
+   "name": "Sophie Callis",
+   "bio": "Vinyl collector since 1992 who has played clubs and festivals worldwide alongside working in music promotion for labels.",
+   "tags": [
+    "Eclectic"
+   ],
+   "from": "",
+   "page": "https://ra.co/dj/sophiecallis/biography",
+   "checked": "2026-12-01"
+  },
+  "rosie from the block": {
+   "name": "Rosie From The Block",
+   "bio": "DJ project of Roselien, a regular on London's jazz, soul and R&B circuit with a monthly radio show.",
+   "tags": [
+    "Broken beat",
+    "Soul",
+    "R&B"
+   ],
+   "from": "London",
+   "page": "https://ra.co/dj/rosiefromtheblock/biography",
+   "checked": "2026-12-01"
+  },
+  "lily london": {
+   "name": "Lily London",
+   "bio": "DJ who programmes Ninety One on Brick Lane, hosts a series spotlighting women and gender-nonconforming producers, and sat on London's first Nightlife Taskforce.",
+   "tags": [
+    "Techno",
+    "Broken beat",
+    "Future jazz"
+   ],
+   "from": "London",
+   "page": "https://ra.co/dj/lilylondon/biography",
+   "checked": "2026-12-01"
   }
  }
 }
