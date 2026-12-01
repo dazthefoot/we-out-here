@@ -4181,6 +4181,151 @@
    "from": "London",
    "page": "https://ra.co/dj/lilylondon/biography",
    "checked": "2026-12-01"
+  },
+  "la rumba": {
+   "name": "La Rumba",
+   "bio": "Party started in Sheffield in 2017 by Venezuelan-born, UK-raised Román to explore global dancefloor culture, now running in cities across Europe and Brazil.",
+   "tags": [
+    "Global",
+    "Afrobeat",
+    "Latin"
+   ],
+   "from": "Sheffield",
+   "page": "https://ra.co/dj/larumba/biography",
+   "checked": "2026-12-01"
+  },
+  "dj himitsu": {
+   "name": "DJ Himitsu",
+   "bio": "Tokyo-born DJ and producer in London who runs Caravan Records in Hackney and owns Squeeze Trip Records.",
+   "tags": [
+    "Eclectic"
+   ],
+   "from": "Tokyo / London",
+   "page": "https://ra.co/dj/djhimitsu/biography",
+   "checked": "2026-12-01"
+  },
+  "steffi bricks": {
+   "name": "Steffi Bricks",
+   "bio": "Midlands DJ who made her festival debut at We Out Here in 2025.",
+   "tags": [
+    "Broken beat",
+    "Jazz fusion",
+    "UK garage"
+   ],
+   "from": "Midlands",
+   "page": "https://ra.co/dj/steffibricks/biography",
+   "checked": "2026-12-01"
+  },
+  "chris p cuts": {
+   "name": "Chris P Cuts",
+   "bio": "DJ with a monthly show on NTS who has played live with Roots Manuva and Spoek Mathambo.",
+   "tags": [
+    "Eclectic"
+   ],
+   "from": "",
+   "page": "https://ra.co/dj/chrispcuts/biography",
+   "checked": "2026-12-01"
+  },
+  "sonido tupinamba": {
+   "name": "Sonido Tupinamba",
+   "bio": "DJ from Mendoza, Argentina, now in Barcelona, a resident at Glove Party and founder of Poly-Rythmo Club.",
+   "tags": [
+    "Afro-tropical",
+    "Disco",
+    "Funk"
+   ],
+   "from": "Mendoza, Argentina",
+   "page": "https://ra.co/dj/sonidotupinamba/biography",
+   "checked": "2026-12-01"
+  },
+  "simon scott ft chunky": {
+   "name": "Simon Scott ft Chunky",
+   "bio": "Leeds DJ, collector and promoter behind Tribe Records, playing since 1989; here with Chunky.",
+   "tags": [
+    "Eclectic"
+   ],
+   "from": "Leeds",
+   "page": "https://ra.co/dj/simonscott/biography",
+   "checked": "2026-12-01"
+  },
+  "giles smith": {
+   "name": "Giles Smith",
+   "bio": "London DJ who spent two decades as half of Secretsundaze before going solo, playing soulful, Detroit-inspired grooves.",
+   "tags": [
+    "Deep house",
+    "Broken beat",
+    "Soul"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/giles-smith/",
+   "checked": "2026-12-01"
+  },
+  "160 unity khadija al hanafi": {
+   "name": "160 Unity: Khadija Al Hanafi",
+   "bio": "Tunisian producer and NTS resident who reshapes Chicago footwork with global sounds and digital collage.",
+   "tags": [
+    "Footwork",
+    "Electronic",
+    "Club"
+   ],
+   "from": "Tunisia",
+   "page": "https://ra.co/dj/khadijaalhanafi/biography",
+   "checked": "2026-12-01"
+  },
+  "mr redley": {
+   "name": "Mr Redley",
+   "bio": "North London selector and producer mixing UK electronic sounds with soulful Black American house and industrial techno, who runs the Black Wine Club.",
+   "tags": [
+    "House",
+    "Industrial techno",
+    "Electronic"
+   ],
+   "from": "North London",
+   "page": "https://ra.co/dj/mrredley/biography",
+   "checked": "2026-12-01"
+  },
+  "almass badat": {
+   "name": "Almass Badat",
+   "bio": "Genre-hopping DJ moving from Afrobeats to dancehall, who has played Glastonbury and Elrow and appeared on NTS, Rinse FM and 1Xtra.",
+   "tags": [
+    "Global",
+    "Hip hop",
+    "House"
+   ],
+   "from": "",
+   "page": "https://ra.co/dj/almassbadat/biography",
+   "checked": "2026-12-01"
+  },
+  "dj spanish fly": {
+   "name": "DJ Spanish Fly (Live)",
+   "bio": "DJ, rapper and producer often called a godfather of Memphis rap.",
+   "tags": [
+    "Memphis rap",
+    "Hip hop"
+   ],
+   "from": "Memphis, Tennessee",
+   "page": "https://ra.co/dj/djspanishfly/biography",
+   "checked": "2026-12-01"
+  },
+  "make a dance": {
+   "name": "Make A Dance",
+   "bio": "Party and crew run by Ben Lewis and Josh Ludlow, who also run the M.A.D Records label.",
+   "tags": [
+    "Dance"
+   ],
+   "from": "",
+   "page": "https://ra.co/dj/makeadance/biography",
+   "checked": "2026-12-01"
+  },
+  "esa": {
+   "name": "ESA",
+   "bio": "Cape Town-born, London-based producer, DJ and curator with a monthly show on Worldwide FM.",
+   "tags": [
+    "Electronic"
+   ],
+   "from": "Cape Town / London",
+   "page": "https://ra.co/dj/esa/biography",
+   "checked": "2026-12-01"
   }
  }
 }
