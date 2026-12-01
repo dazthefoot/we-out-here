@@ -195,6 +195,33 @@ nav button[aria-selected=true]{box-shadow:3px 3px 0 var(--pink)}
 .mxc:hover,.bz:hover,.story:hover{transform:translateY(-2px)}
 .lede{max-width:62ch}
 @media(max-width:700px){.banner{aspect-ratio:auto;height:170px}}
+
+.xjump{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.xjump button{background:none;cursor:pointer;font-family:inherit;padding:6px 14px;border-radius:999px;border:1.5px solid var(--ink);text-decoration:none;color:var(--ink);font-weight:700;font-size:14px}
+.solo{margin:22px 0 8px;padding:22px clamp(18px,3vw,30px);border-radius:20px;background:#13201a;color:#fbf3e2;border:2px solid #13201a;box-shadow:6px 6px 0 var(--pink)}
+.solo h3{color:#f2c14e;font-size:22px;margin:0 0 6px}
+.solo>p{margin:0 0 14px;max-width:64ch;color:#e7dccb}
+.solo ol{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19em),1fr));gap:12px}
+.solo li{counter-increment:s;position:relative;padding:14px 14px 14px 52px;border-radius:14px;background:rgba(251,243,226,.07)}
+.solo li::before{content:counter(s);position:absolute;left:14px;top:13px;width:26px;height:26px;border-radius:50%;background:#f2c14e;color:#13201a;font:800 13px/26px Unbounded,sans-serif;text-align:center}
+.solo li b{display:block;color:#fff;margin-bottom:2px}
+.solo li span{color:#d9cfbf;font-size:15px;line-height:1.45}
+.solo .src{margin-top:14px;font-size:14px;color:#cbbfa9}.solo .src a{color:#f2c14e}
+.xareas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21em),1fr));gap:14px;margin-top:10px}
+.xa{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:18px;background:var(--field);border:1.5px solid var(--line);border-top:6px solid var(--green);box-shadow:0 10px 24px -18px rgba(19,32,26,.45)}
+.xa:nth-child(3n+2){border-top-color:var(--pink)}.xa:nth-child(3n){border-top-color:#f2c14e}
+.xa .kk{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.xa h3{margin:0;font-size:19px}
+.xa p{margin:0}
+.xa ul{margin:0;padding-left:0;list-style:none;display:grid;gap:4px;font-size:15px}
+.xa li{padding-left:58px;position:relative}
+.xa li i{position:absolute;left:0;top:2px;font-style:normal;font-size:11px;font-weight:800;padding:1px 7px;border-radius:5px;background:var(--green);color:#fff}
+.xa li i.pd{background:var(--ink);color:var(--bg)}
+.xa .tp{font-size:14px;padding:8px 12px;border-radius:10px;background:var(--bg);border-left:3px solid var(--pink)}
+.xa .ln{margin-top:auto;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}
+.know{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,22em),1fr));gap:0 28px;margin-top:8px}
+.know div{padding:12px 0;border-bottom:1px solid var(--line)}.know b{display:block}
+.xnote{font-size:14px;color:var(--soft);margin-top:18px}
 </style>
 </head>
 <body>
@@ -219,6 +246,7 @@ nav button[aria-selected=true]{box-shadow:3px 3px 0 var(--pink)}
   <button role="tab" data-tab="mixes" id="t-mixes">Mixes<span class="dot" id="mixDot" hidden></span></button>
   <button role="tab" data-tab="stories" id="t-stories">Stories</button>
   <button role="tab" data-tab="lineup" id="t-lineup">Lineup</button>
+  <button role="tab" data-tab="extra" id="t-extra">Beyond the music</button>
   <button role="tab" data-tab="pack" id="t-pack">Packing</button>
   <button role="tab" data-tab="travel" id="t-travel">Getting there</button>
 </nav>
@@ -264,6 +292,12 @@ nav button[aria-selected=true]{box-shadow:3px 3px 0 var(--pink)}
     <div id="acts"></div>
   </div></section>
 
+  <section class="panel band" id="p-extra" hidden><div class="wrap">
+    <h2>Beyond the music</h2>
+    <p class="lede">We Out Here is more than its stages: there's a swimming lake, saunas, talks, a huge record fair, crafts, DJ workshops and some very good food. Here's what's on, and how to do the weekend on your own.</p>
+    <div class="xjump"><button type="button" data-jump="xsolo">Going solo</button><button type="button" data-jump="xareas">Things to do</button><button type="button" data-jump="xknow">Know before you go</button></div>
+    <div id="explore"></div>
+  </div></section>
   <section class="panel band" id="p-pack" hidden><div class="wrap">
     <h2>Packing list</h2>
     <p class="lede">This list is just yours, saved on this device. In 2026 the drinks allowance was 12 cans of beer, lager or cider, or 2 bottles of wine, per person. No spirits and no glass. Check the 2027 FAQ before you shop.</p>
@@ -348,6 +382,14 @@ const renderMixes=()=>{
     const its=a.items.filter(i=>safeUrl(i.url)).slice(0,3).map(i=>`<a class="mxl" href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener"><span class="pf ${i.platform==='Mixcloud'?'mc':'sc'}">${i.platform==='Mixcloud'?'MC':'SC'}</span><span>▶ ${esc(i.title)}${isFresh(i)?'<span class="newb">NEW</span>':''}<small>${esc(i.by||'')}${i.posted?' · '+esc(String(i.posted).slice(0,4)):''}</small></span></a>`).join('');
     const prof=(a.profiles||[]).map(p=>{const u=safeUrl(p.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(p.label)} profile</a>`:''}).join(' · ');
     return`<div class="mxc${f?' fresh':''}"><span class="meta">${a.type==='live'?'Live':'DJ'}${where?' · '+esc(where):''}</span><b>${esc(n)}</b>${its}<span class="row">${prof?`<span class="meta">${prof}</span>`:''}${storyBtn(n)}${b26||b27?`<button class="mini" type="button" data-find="${esc(n)}" data-y="${b27?'2027':'2026'}">Show in lineup</button>`:''}</span></div>`}).join('')};
+let EXPLORE=null;
+const renderExplore=()=>{const X=EXPLORE;if(!X||!Array.isArray(X.areas)){$('explore').innerHTML='<div class="empty">Coming soon.</div>';return}
+  const L=l=>{const u=l&&safeUrl(l.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`:''};
+  const S=X.solo||{};
+  const solo=`<section class="solo" id="xsolo"><h3>Going solo</h3><p>${esc(S.intro||'')}</p><ol>${(S.tips||[]).map(x=>`<li><b>${esc(x.h)}</b><span>${esc(x.t)}</span></li>`).join('')}</ol>${(S.links||[]).length?`<p class="src">From the festival: ${(S.links||[]).map(L).join(' · ')}</p>`:''}</section>`;
+  const areas=`<h3 id="xareas" style="font-size:22px;margin-top:30px">Things to do</h3><div class="xareas">${X.areas.map(a=>`<article class="xa"><span class="kk">${esc(a.kicker||'')}</span><h3>${esc(a.title)}</h3><p>${esc(a.body||'')}</p>${(a.free||[]).length||(a.paid||[]).length?`<ul>${(a.free||[]).map(f=>`<li><i>FREE</i>${esc(f)}</li>`).join('')}${(a.paid||[]).map(f=>`<li><i class="pd">PAID</i>${esc(f)}</li>`).join('')}</ul>`:''}${a.tip?`<p class="tp">${esc(a.tip)}</p>`:''}<span class="ln">${L(a.link)}${L(a.link2)}</span></article>`).join('')}</div>`;
+  const know=`<h3 id="xknow" style="font-size:22px;margin-top:30px">Know before you go</h3><div class="know">${(X.know||[]).map(k=>`<div><b>${esc(k.k)}</b>${esc(k.v)}</div>`).join('')}</div>`;
+  $('explore').innerHTML=solo+areas+know+(X.note?`<p class="xnote">${esc(X.note)}${X.checked?' Links checked '+esc(X.checked)+'.':''}</p>`:'')};
 const renderBuzz=()=>{
   document.querySelectorAll('#buzzSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.bt===V.bt));
   const items=(buzz&&Array.isArray(buzz.items)?buzz.items:[]).filter(i=>i&&i.name&&(V.bt==='all'||i.type===V.bt));
@@ -437,7 +479,7 @@ const renderPack=()=>{const P=local.pack,done=P.filter(p=>p.done).length,pc=P.le
   $('pCat').innerHTML=cats.map(c=>`<option>${esc(c)}</option>`).join('');if(sel)$('pCat').value=sel;
   $('pack').innerHTML=cats.map(c=>{const it=P.filter(p=>p.c===c);return it.length?`<div><h3>${esc(c)}</h3>${it.map(p=>`<div class="item${p.done?' done':''}"><label><input type="checkbox" data-act="pack" data-id="${p.id}" ${p.done?'checked':''}><span>${esc(p.t)}</span></label><button class="x" type="button" data-act="delPack" data-id="${p.id}" aria-label="Remove ${esc(p.t)}">×</button></div>`).join('')}</div>`:''}).join('')};
 
-const render=()=>{renderMixes();renderStories();renderBuzz();renderFinds();renderActs();renderCrew();renderPack()};
+const render=()=>{renderMixes();renderExplore();renderStories();renderBuzz();renderFinds();renderActs();renderCrew();renderPack()};
 
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
@@ -446,6 +488,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.mode){V.mode=b.dataset.mode;renderActs();return}
   if(b.dataset.type){V.type=b.dataset.type;renderActs();return}
   if(b.dataset.bt){V.bt=b.dataset.bt;renderBuzz();return}
+  if(b.dataset.jump){const el=$(b.dataset.jump);if(el)window.scrollTo({top:el.getBoundingClientRect().top+scrollY-70,behavior:'smooth'});return}
   if(b.dataset.mx){V.mx=b.dataset.mx;renderMixes();return}
   if(b.dataset.story){openStory(b.dataset.story,!!b.dataset.play);return}
   if(b.dataset.find){V.year=b.dataset.y;V.touched=true;V.day='all';V.mode='all';V.type='all';V.q=b.dataset.find;$('q').value=V.q;location.hash='lineup';show();renderActs();window.scrollTo({top:$('p-lineup').offsetTop-60});return}
@@ -530,7 +573,7 @@ $('reader').addEventListener('close',stopAll);
 $('rVoice').innerHTML=VOICES.map(([v,l])=>`<option value="${v}">${l}</option>`).join('');$('rVoice').value=local.voice||'buttery';$('rRate').value=String(local.rate||1);
 $('rVoice').onchange=()=>{local.voice=$('rVoice').value;saveLocal();if(TTS&&ttsState!=='idle')startReading()};
 $('rRate').onchange=()=>{local.rate=+$('rRate').value;saveLocal();AU.playbackRate=local.rate;if(TTS)TTS.setRate?.(local.rate)};
-const TABS=['finds','mixes','stories','lineup','pack','travel'];
+const TABS=['finds','mixes','stories','lineup','extra','pack','travel'];
 const show=()=>{const h=location.hash.slice(1),t=TABS.includes(h)?h:'finds';TABS.forEach(x=>{$('p-'+x).hidden=x!==t;$('t-'+x).setAttribute('aria-selected',x===t)})};
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.tab;show()});
 window.addEventListener('hashchange',show);show();
@@ -554,7 +597,7 @@ render();
       const S=x=>x==null?'':String(x);
       stories=(Array.isArray(v.stories)?v.stories:[]).map(s=>({id:S(s.id),name:S(s.name),type:s.type==='dj'?'dj':'live',week:S(s.week),order:+s.order||9,headline:S(s.headline),standfirst:S(s.standfirst),paras:Array.isArray(s.paras)?s.paras.map(S):[],facts:Array.isArray(s.facts)?s.facts.filter(f=>f&&f.k).map(f=>({k:S(f.k),v:S(f.v)})):[],atWoh:S(s.atWoh),listen:Array.isArray(s.listen)?s.listen:[],sources:Array.isArray(s.sources)?s.sources:[],readMins:+s.readMins||3,audio:/^audio\/[a-z0-9-]+\.mp3$/.test(S(s.audio))?S(s.audio):'',audioSecs:+s.audioSecs||0})).filter(s=>s.name);
       storyMeta=v.storyMeta||null;scout=v.scout||null;buzz=v.buzz||null;
-      LINKS=v.links&&typeof v.links==='object'?v.links:{};MIXES=v.mixes&&typeof v.mixes==='object'?v.mixes:{};
+      LINKS=v.links&&typeof v.links==='object'?v.links:{};MIXES=v.mixes&&typeof v.mixes==='object'?v.mixes:{};EXPLORE=v.explore||null;
       finds=(Array.isArray(v.finds)?v.finds:[]).map(f=>({id:S(f.id),kind:S(f.kind||'news'),title:S(f.title||'Untitled'),url:S(f.url),who:S(f.who),source:S(f.source),date:S(f.date),note:S(f.note),week:S(f.week),rank:+f.rank||99}));
       A27=(Array.isArray(v.lineup2027)?v.lineup2027:[]).filter(a=>a&&a.name).map((a,i)=>({id:S(a.id||'n'+i),name:S(a.name),day:DAYS.includes(a.day)?a.day:'',start:S(a.start),end:S(a.end),stage:S(a.stage),type:a.type==='dj'?'dj':'live'}));
       if(A27.length&&!V.touched)V.year='2027';

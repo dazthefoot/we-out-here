@@ -1371,5 +1371,231 @@
    ],
    "profiles": []
   }
+ },
+ "explore": {
+  "checked": "2026-12-01",
+  "note": "Based on the festival's own pages for the 2026 edition. The 2027 programme will be added here as it's announced.",
+  "areas": [
+   {
+    "id": "sanctuary",
+    "kicker": "Wellness",
+    "title": "The Sanctuary",
+    "body": "A leafy corner of the site with a wellbeing tent, a swimming lake and a quieter pace. It's the easiest place to reset after a late one.",
+    "free": [
+     "Drop-in yoga, hula hooping, sound baths and singing circles",
+     "Lake swims",
+     "Indigo dyeing, nature drawing and plant talks",
+     "Free mental health support from blink, with a chill-out space"
+    ],
+    "paid": [
+     "Wood-fired hot tub by the lake (1 hour)",
+     "Wood-fired sauna and cold plunge (45 minutes)",
+     "Massage, booked ahead or on the day",
+     "Paddleboarding on the lake (40 minutes, ages 8+ who can swim)"
+    ],
+    "tip": "Free sessions are drop-in and mats go to whoever turns up first, so get there a few minutes early.",
+    "link": {
+     "label": "Wellness on the official site",
+     "url": "https://weoutherefestival.com/wellness/"
+    }
+   },
+   {
+    "id": "talks",
+    "kicker": "Talks",
+    "title": "The Talks Tent",
+    "body": "Artist interviews, panels, poetry and spoken word, covering art, the environment, politics and mental health. It's a good way to meet the people behind the records you've been dancing to.",
+    "free": [],
+    "paid": [],
+    "tip": "",
+    "link": {
+     "label": "Talks programme",
+     "url": "https://weoutherefestival.com/talks/"
+    }
+   },
+   {
+    "id": "records",
+    "kicker": "Digging",
+    "title": "Near Mint Record Store",
+    "body": "A record fair by day and a disco by night, with over 30,000 records from more than 20 labels, shops and collectors. Festival artists drop in to sign records.",
+    "free": [],
+    "paid": [],
+    "tip": "Take a tote bag. Vinyl and a tent are an awkward mix, so a locker helps.",
+    "link": {
+     "label": "Near Mint Record Store",
+     "url": "https://weoutherefestival.com/record-fair/"
+    }
+   },
+   {
+    "id": "craftwerk",
+    "kicker": "Make something",
+    "title": "Craftwerk",
+    "body": "A crafts space where you make things by hand, with all materials supplied.",
+    "free": [
+     "Drop-in life drawing, lino printing, collage, pottery, weaving and paper flowers"
+    ],
+    "paid": [
+     "One longer, bookable workshop each day, such as pottery or heat-press printing. Places are limited, so book early"
+    ],
+    "tip": "",
+    "link": {
+     "label": "Craftwerk",
+     "url": "https://weoutherefestival.com/craftwerk"
+    }
+   },
+   {
+    "id": "knowledge",
+    "kicker": "Learn",
+    "title": "The Knowledge workshops",
+    "body": "Hands-on music workshops for every level: DJing and production basics with Point Blank Music School (beatmatching, chopping the Amen break, jungle basslines) and group music-making with Digit Music.",
+    "free": [],
+    "paid": [],
+    "tip": "",
+    "link": {
+     "label": "Workshops",
+     "url": "https://weoutherefestival.com/the-knowledge/"
+    }
+   },
+   {
+    "id": "food",
+    "kicker": "Eat & drink",
+    "title": "Food, drink and Brawnswood",
+    "body": "Brawnswood is the long-running team-up between East London restaurant Brawn and Brownswood Recordings, with walk-ins welcome. There is also a Local Brewers Market of regional and Dorset breweries, traders from the refugee food network TERN, guest-chef menus called On Rotation, and plenty of vegetarian and vegan food.",
+    "free": [],
+    "paid": [],
+    "tip": "Food stalls and bars are card or contactless only.",
+    "link": {
+     "label": "Food & drink",
+     "url": "https://weoutherefestival.com/food-and-drink/"
+    }
+   },
+   {
+    "id": "markets",
+    "kicker": "Shop",
+    "title": "Crafty Fox Market",
+    "body": "Independent UK makers selling earrings, one-off clothes and prints.",
+    "free": [],
+    "paid": [],
+    "tip": "Unlike the bars, these stalls take cash as well as cards.",
+    "link": {
+     "label": "Markets",
+     "url": "https://weoutherefestival.com/markets/"
+    }
+   },
+   {
+    "id": "family",
+    "kicker": "Family",
+    "title": "Family Area",
+    "body": "Hours of free activities right next to the main stage, from Kinetika Bloco and the Disco Shed to Scorcha Skate School and soft play for under-5s. The Family Campsite is the furthest from the late-night stages.",
+    "free": [
+     "All Family Area activities"
+    ],
+    "paid": [
+     "Child tickets (ages 4–13) were £25 in 2026; under-3s go free but still need booking"
+    ],
+    "tip": "Children get a white wristband on arrival. Write your phone number on it.",
+    "link": {
+     "label": "Family info",
+     "url": "https://weoutherefestival.com/family"
+    }
+   },
+   {
+    "id": "give",
+    "kicker": "Give back",
+    "title": "Charities and volunteering",
+    "body": "The festival works with Kinetika Bloco (their carnival parade invites everyone to join in), Tomorrow's Warriors and NYJO, all of which open up music to young people. You can also volunteer through My Cause UK: you work shifts, pay a refundable deposit, and the festival donates to a charity you choose.",
+    "free": [],
+    "paid": [],
+    "tip": "",
+    "link": {
+     "label": "Charities",
+     "url": "https://weoutherefestival.com/charities/"
+    },
+    "link2": {
+     "label": "Volunteering",
+     "url": "https://weoutherefestival.com/volunteers"
+    }
+   }
+  ],
+  "solo": {
+   "intro": "Plenty of people do We Out Here on their own, and it suits it: the crowd is friendly and mixed in age, the site is small, and you never have to argue about a clash.",
+   "tips": [
+    {
+     "h": "Pitch in the Solo camping area",
+     "t": "The General Campsite has Quieter and Solo areas for your own tent. It's first come, first served, so arrive soon after the gates open on Thursday at midday."
+    },
+    {
+     "h": "Start the day with a drop-in",
+     "t": "Morning yoga, a lake swim at the Sanctuary, a Craftwerk session or a talk are the easiest places to get chatting, because everyone's doing the same thing and nobody needs a group."
+    },
+    {
+     "h": "Dig for records",
+     "t": "Near Mint is full of people flicking through crates, and \"what's that?\" starts a conversation. Artist signings give you a reason to queue next to strangers."
+    },
+    {
+     "h": "Build your own festival",
+     "t": "Star the acts you want in the Lineup tab and the app flags your clashes. Going solo means you get every set you want, with no compromises."
+    },
+    {
+     "h": "Join the parade",
+     "t": "Kinetika Bloco's carnival parade invites the crowd to join in, and it's an easy way to feel part of things."
+    },
+    {
+     "h": "Choose a home base",
+     "t": "Pick a meeting point you'd send a new friend to. The festival recommends the Info Point, next to Welfare and Medical in the main arena."
+    },
+    {
+     "h": "Know your safety net",
+     "t": "Welfare is open 24 hours with tea, suncream and somewhere to sit. Ask for Angela works at every bar. In an emergency, tell staff or security rather than calling 999, because they reach you faster on site."
+    },
+    {
+     "h": "Look after your stuff",
+     "t": "Use the on-site lockers for valuables, never leave a drink unattended, and don't take drinks from strangers."
+    },
+    {
+     "h": "Check in with someone",
+     "t": "Tell a friend at home where you're camped and when you'll text. Keep your normal phone and bring a power bank."
+    },
+    {
+     "h": "Take time out",
+     "t": "blink's chill-out space at the Sanctuary offers free mental health support and a calm place to sit if the weekend gets a lot."
+    }
+   ],
+   "links": [
+    {
+     "label": "Safety, Welfare & Facilities",
+     "url": "https://weoutherefestival.com/Safety-Welfare-and-Facilities"
+    },
+    {
+     "label": "Festival FAQs",
+     "url": "https://weoutherefestival.com/frequently-asked-questions/"
+    }
+   ]
+  },
+  "know": [
+   {
+    "k": "Gate hours",
+    "v": "Entry and re-entry: Thursday midday to 21:30, Friday and Saturday 10:00 to 21:30. The FAQ gives two different Sunday times, so check before you travel. You can leave whenever you like, but you can only get back in during gate hours."
+   },
+   {
+    "k": "Booze allowance",
+    "v": "Weekend tickets can bring up to 12 cans, or 2 bottles of wine, sealed, on first entry only. No spirits. Day tickets can't bring alcohol."
+   },
+   {
+    "k": "Paying",
+    "v": "Card or contactless only at the bars and food stalls. The Crafty Fox Market stalls also take cash."
+   },
+   {
+    "k": "Camping",
+    "v": "No gazebos, BBQs or sound systems. Gas stoves only, with canisters under 220g, used outside your tent. Each campsite has showers."
+   },
+   {
+    "k": "Info Point",
+    "v": "Thursday 13:00–21:00, Friday to Sunday 10:00–21:00, for lost property, the programme and meeting up."
+   },
+   {
+    "k": "Prayer space",
+    "v": "A covered prayer space behind the Campsite Office, which is staffed 24 hours."
+   }
+  ]
  }
 }
