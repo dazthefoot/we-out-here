@@ -1653,7 +1653,7 @@
     "Jazz",
     "Experimental"
    ],
-   "from": "",
+   "from": "London",
    "page": "https://weoutherefestival.com/artist/tom-skinner/",
    "checked": "2026-12-01"
   },
@@ -1790,7 +1790,7 @@
     "Electronic",
     "Spiritual"
    ],
-   "from": "",
+   "from": "London",
    "page": "https://weoutherefestival.com/artist/shabaka/",
    "checked": "2026-12-01"
   },
@@ -1800,7 +1800,7 @@
    "tags": [
     "Soul"
    ],
-   "from": "",
+   "from": "Nottingham",
    "page": "https://weoutherefestival.com/artist/yazmin-lacey/",
    "checked": "2026-12-01"
   },
@@ -1822,7 +1822,7 @@
     "Psych funk",
     "Jazz"
    ],
-   "from": "",
+   "from": "London",
    "page": "https://weoutherefestival.com/artist/the-heliocentrics/",
    "checked": "2026-12-01"
   },
@@ -1871,6 +1871,1215 @@
    ],
    "from": "Brooklyn, New York",
    "page": "https://weoutherefestival.com/artist/kenny-dope/",
+   "checked": "2026-12-01"
+  },
+  "jazzanova": {
+   "name": "Jazzanova",
+   "bio": "Berlin collective blending jazz improvisation with electronic textures and global rhythms, best known for their 2002 album In Between.",
+   "tags": [
+    "Nu jazz",
+    "Broken beat",
+    "Electronic"
+   ],
+   "from": "Berlin",
+   "page": "https://weoutherefestival.com/artist/jazzanova/",
+   "checked": "2026-12-01"
+  },
+  "musclecars": {
+   "name": "Musclecars",
+   "bio": "New York DJ and production duo Brandon Weems and Craig Handfield, mixing soulful dance grooves with jazz and moody, cinematic touches.",
+   "tags": [
+    "Deep house",
+    "Soul",
+    "Jazz"
+   ],
+   "from": "New York",
+   "page": "https://weoutherefestival.com/artist/musclecars/",
+   "checked": "2026-12-01"
+  },
+  "hvywght the outlook orchestra": {
+   "name": "Hvywght & The Outlook Orchestra",
+   "bio": "A live orchestral show tracing dubstep's journey from south London's underground to its worldwide influence on electronic music.",
+   "tags": [
+    "Dubstep",
+    "Electronic"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/hvywght/",
+   "checked": "2026-12-01"
+  },
+  "actress": {
+   "name": "Actress",
+   "bio": "London producer Darren Cunningham, with more than ten albums of shadowy, otherworldly electronic music.",
+   "tags": [
+    "Electronic",
+    "Experimental"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/actress/",
+   "checked": "2026-12-01"
+  },
+  "aja monet": {
+   "name": "Aja Monet",
+   "bio": "Poet, organiser and teacher whose debut album sets spoken word to jazz-tinged music about Black resistance, love and joy.",
+   "tags": [
+    "Spoken word",
+    "Jazz",
+    "Blues"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/aja-monet/",
+   "checked": "2026-12-01"
+  },
+  "adam f": {
+   "name": "Adam F",
+   "bio": "Adam F and Kirsty Hawkshaw bring a live show marking 30 years of his 1997 debut album Colours, with reworked classics and new music.",
+   "tags": [
+    "Drum and bass",
+    "Jungle"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/adam-f/",
+   "checked": "2026-12-01"
+  },
+  "barney keen": {
+   "name": "Barney Keen",
+   "bio": "Songwriter whose self-produced debut Harbinger came out on Touching Bass in 2025, mixing Brazilian MPB, folk and experimental electronics.",
+   "tags": [
+    "Brazilian",
+    "Electronic",
+    "Folk"
+   ],
+   "from": "South West England",
+   "page": "https://weoutherefestival.com/artist/barney-keen/",
+   "checked": "2026-12-01"
+  },
+  "gena": {
+   "name": "GENA",
+   "bio": "Duo of drummer Karriem Riggins and singer Liv.e, whose debut album The Pleasure Is Yours blends jazz, soul and hip hop improvisation.",
+   "tags": [
+    "Jazz",
+    "Soul",
+    "Hip hop"
+   ],
+   "from": "Dallas and Detroit",
+   "page": "https://weoutherefestival.com/artist/gena/",
+   "checked": "2026-12-01"
+  },
+  "mike": {
+   "name": "MIKE",
+   "bio": "New York rapper and producer who runs the 10K label and collective and hosts the free Young World festival in Bed-Stuy.",
+   "tags": [
+    "Hip hop"
+   ],
+   "from": "New York",
+   "page": "https://weoutherefestival.com/artist/mike/",
+   "checked": "2026-12-01"
+  },
+  "papaya noon": {
+   "name": "papaya noon",
+   "bio": "Cardiff duo Annie Mirza and Greg Marriott, blending jazz, R&B and soul with hip hop and electronica.",
+   "tags": [
+    "R&B",
+    "Soul",
+    "Jazz"
+   ],
+   "from": "Cardiff",
+   "page": "https://weoutherefestival.com/artist/papaya-noon/",
+   "checked": "2026-12-01"
+  },
+  "james k": {
+   "name": "James K",
+   "bio": "Artist and NTS host of the Trip Lick show since 2019, whose track Blinkmoth (July Mix) ranked high on RA's best tracks of 2024.",
+   "tags": [
+    "Trip hop",
+    "Electronic"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/james-k/",
+   "checked": "2026-12-01"
+  },
+  "setwun": {
+   "name": "SETWUN",
+   "bio": "Sydney artist Josh Panakera-Molony, blending jazz, beats and electronica into soulful music; he has supported Kokoroko and DJ Shadow.",
+   "tags": [
+    "Neo soul",
+    "Electronica",
+    "Jazz"
+   ],
+   "from": "Sydney, Australia",
+   "page": "https://weoutherefestival.com/artist/setwun/",
+   "checked": "2026-12-01"
+  },
+  "herbert momoko": {
+   "name": "Herbert & Momoko",
+   "bio": "Matthew Herbert and Momoko Gill, whose full-length collaboration Clay came out on Strut in 2025.",
+   "tags": [
+    "Electronic",
+    "Soul",
+    "Experimental"
+   ],
+   "from": "UK",
+   "page": "https://weoutherefestival.com/artist/herbert-momoko/",
+   "checked": "2026-12-01"
+  },
+  "kahil el zabar presents a love supreme": {
+   "name": "Kahil El'Zabar presents A Love Supreme",
+   "bio": "Percussionist and bandleader who has pushed jazz forward since the 1970s, weaving African and spiritual traditions into modern sounds.",
+   "tags": [
+    "Jazz",
+    "Spiritual jazz"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/kahil-elzabar/",
+   "checked": "2026-12-01"
+  },
+  "kahil el zabar s ethnic heritage ensemble": {
+   "name": "Kahil El'Zabar's Ethnic Heritage Ensemble",
+   "bio": "Percussionist Kahil El'Zabar's long-running group, weaving African and spiritual traditions into modern jazz since the 1970s.",
+   "tags": [
+    "Jazz",
+    "Spiritual jazz"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/kahil-elzabar/",
+   "checked": "2026-12-01"
+  },
+  "manfredo lament": {
+   "name": "Manfredo Lament",
+   "bio": "Sydney group formed in 2021 by two university friends, playing fully improvised sets with a rotating cast of Australian musicians.",
+   "tags": [
+    "Improvised",
+    "Instrumental"
+   ],
+   "from": "Sydney, Australia",
+   "page": "https://weoutherefestival.com/artist/manfredo-lament/",
+   "checked": "2026-12-01"
+  },
+  "noah ojumu": {
+   "name": "Noah Ojumu",
+   "bio": "Drummer and composer leading a quartet that fuses the groove music he grew up on with jazz and avant-garde ideas.",
+   "tags": [
+    "Jazz",
+    "Avant-garde",
+    "Groove"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/noah-ojumu/",
+   "checked": "2026-12-01"
+  },
+  "naima adams": {
+   "name": "Naima Adams",
+   "bio": "DJ taught by Touching Bass founders Errol and Alex Rita in 2021, now a regular at their south London parties.",
+   "tags": [
+    "Soul"
+   ],
+   "from": "Rome / Washington D.C.",
+   "page": "https://weoutherefestival.com/artist/naima-adams/",
+   "checked": "2026-12-01"
+  },
+  "genevieve namazzi": {
+   "name": "Genevieve Namazzi",
+   "bio": "Bassist leading the quartet GENTET, fusing modern jazz and classical ideas with East African diaspora sounds.",
+   "tags": [
+    "Jazz",
+    "Modern classical",
+    "East African"
+   ],
+   "from": "South London",
+   "page": "https://weoutherefestival.com/artist/genevieve-namazzi/",
+   "checked": "2026-12-01"
+  },
+  "wookie": {
+   "name": "Wookie",
+   "bio": "British producer Jason Chue, whose early records helped define UK garage and influenced a later wave of bass music.",
+   "tags": [
+    "UK garage"
+   ],
+   "from": "UK",
+   "page": "https://weoutherefestival.com/artist/wookie/",
+   "checked": "2026-12-01"
+  },
+  "the clore": {
+   "name": "The Clore",
+   "bio": "London quartet built around bassoon and synth, mixing jazz improvisation and funk with rhythm-led originals and arrangements of favourite pieces.",
+   "tags": [
+    "Jazz",
+    "Soul",
+    "Funk"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/the-clore/",
+   "checked": "2026-12-01"
+  },
+  "finka": {
+   "name": "Finka",
+   "bio": "Trumpeter Finn Hori-Ohrstrom, a Trinity Laban student trained through Tomorrow's Warriors, giving songbook standards and modern classics a warm, uplifting spin.",
+   "tags": [
+    "Jazz"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/finka/",
+   "checked": "2026-12-01"
+  },
+  "holly reinhardt": {
+   "name": "Holly Reinhardt",
+   "bio": "Bassist at the Royal Academy of Music who came through Tomorrow's Warriors' Frontline ensemble and now leads her own sextet.",
+   "tags": [
+    "Jazz"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/holly-reinhardt/",
+   "checked": "2026-12-01"
+  },
+  "lowxnd": {
+   "name": "LOWXND",
+   "bio": "London bassist Nathan Dawkins, who has played Ronnie Scott's, the Jazz Cafe and festivals including St Lucia Jazz.",
+   "tags": [
+    "Jazz",
+    "R&B",
+    "Hip hop"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/lowxnd/",
+   "checked": "2026-12-01"
+  },
+  "c se": {
+   "name": "C-sé",
+   "bio": "East London artist whose live show blends instruments, vocals, rap and production into a snapshot of where his music is right now.",
+   "tags": [
+    "Jazz",
+    "Hip hop",
+    "Electronic"
+   ],
+   "from": "East London",
+   "page": "https://weoutherefestival.com/artist/c-se/",
+   "checked": "2026-12-01"
+  },
+  "jobsearch": {
+   "name": "Jobsearch",
+   "bio": "London act led by Eliza Dunhill, pairing singer-songwriter pop with funky instrumentals and a big horn section.",
+   "tags": [
+    "Pop",
+    "Jazz fusion",
+    "Funk"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/jobsearch/",
+   "checked": "2026-12-01"
+  },
+  "nu establishment": {
+   "name": "Nu Establishment",
+   "bio": "Co-operative of young London jazz musicians, mentored by Gary Crosby, playing upbeat Caribbean dance music with an improvising edge.",
+   "tags": [
+    "Ska",
+    "Calypso",
+    "Mento"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/nu-establishment/",
+   "checked": "2026-12-01"
+  },
+  "plumm": {
+   "name": "Plumm",
+   "bio": "South London singer with Welsh roots whose moody, dreamlike songs mix improvisation with electronic sounds.",
+   "tags": [
+    "Trip hop",
+    "Electronica",
+    "Jazz"
+   ],
+   "from": "South London",
+   "page": "https://weoutherefestival.com/artist/plumm/",
+   "checked": "2026-12-01"
+  },
+  "roge": {
+   "name": "Rogê",
+   "bio": "Latin Grammy-nominated Brazilian songwriter with seven solo albums, including the samba record CURYMAN produced by Thomas Brenneck.",
+   "tags": [
+    "Samba",
+    "MPB"
+   ],
+   "from": "Brazil",
+   "page": "https://weoutherefestival.com/artist/roge/",
+   "checked": "2026-12-01"
+  },
+  "dj perception": {
+   "name": "DJ Perception",
+   "bio": "Garage DJ known for exclusive dubplates and rare cuts, with sets for RA, Dimensions and Rinse FM and productions on DPR Records.",
+   "tags": [
+    "UK garage",
+    "2-step"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/dj-perception/",
+   "checked": "2026-12-01"
+  },
+  "klara devlin": {
+   "name": "Klara Devlin",
+   "bio": "Trumpeter and BBC Young Jazz Musician 2024 finalist who draws on bebop and hard bop with touches of funk.",
+   "tags": [
+    "Jazz",
+    "Bebop",
+    "Hard bop"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/klara-devlin/",
+   "checked": "2026-12-01"
+  },
+  "gilles peterson": {
+   "name": "Gilles Peterson",
+   "bio": "DJ, broadcaster and record collector who founded We Out Here and has championed underground music in the UK for decades.",
+   "tags": [
+    "Jazz",
+    "Hip hop",
+    "Electronic"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/gilles-peterson/",
+   "checked": "2026-12-01"
+  },
+  "nightmares on wax": {
+   "name": "Nightmares On Wax",
+   "bio": "George Evelyn's long-running Warp Records project, known for laid-back downtempo electronica steeped in soul, dub and hip hop.",
+   "tags": [
+    "Electronic",
+    "Downtempo",
+    "Hip hop"
+   ],
+   "from": "Leeds",
+   "page": "https://weoutherefestival.com/artist/nightmares-on-wax/",
+   "checked": "2026-12-01"
+  },
+  "emma jean thackray": {
+   "name": "Emma-Jean Thackray",
+   "bio": "Classically trained multi-instrumentalist from West Yorkshire known for blending styles freely across jazz, funk and dance music.",
+   "tags": [
+    "Jazz",
+    "Funk",
+    "Electronic"
+   ],
+   "from": "West Yorkshire",
+   "page": "https://weoutherefestival.com/artist/emma-jean-thackray/",
+   "checked": "2026-12-01"
+  },
+  "shy one": {
+   "name": "Shy One",
+   "bio": "DJ and producer Mali Larrington-Nelson, mixing London club heritage with hip hop, jazz and more across her sets and records.",
+   "tags": [
+    "Grime",
+    "House",
+    "Broken beat"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/shy-one/",
+   "checked": "2026-12-01"
+  },
+  "josey rebelle": {
+   "name": "Josey Rebelle",
+   "bio": "London-born genre-crossing DJ who held a Plastic People residency and a long-running weekly show on Rinse FM.",
+   "tags": [
+    "House",
+    "Techno",
+    "Jungle"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/josey-rebelle/",
+   "checked": "2026-12-01"
+  },
+  "channel one": {
+   "name": "Channel One",
+   "bio": "Sound system run by Mikey Dread since 1979, a fixture of Notting Hill Carnival since 1983.",
+   "tags": [
+    "Reggae",
+    "Roots",
+    "Dub"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/channel-one/",
+   "checked": "2026-12-01"
+  },
+  "iration steppas": {
+   "name": "Iration Steppas",
+   "bio": "Leeds dub sound system formed in 1990, holding one of the widest dubplate collections around.",
+   "tags": [
+    "Dub",
+    "Reggae"
+   ],
+   "from": "Leeds",
+   "page": "https://weoutherefestival.com/artist/iration-steppas/",
+   "checked": "2026-12-01"
+  },
+  "pariah": {
+   "name": "Pariah",
+   "bio": "London DJ and producer working across techno, house, breakbeat and bass music with a spare, precise style.",
+   "tags": [
+    "Techno",
+    "House",
+    "Breakbeat"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/pariah/",
+   "checked": "2026-12-01"
+  },
+  "scientist": {
+   "name": "Scientist",
+   "bio": "Hopeton Brown, the dub mixing pioneer who made his name at King Tubby's Kingston studio in the late 1970s.",
+   "tags": [
+    "Dub",
+    "Reggae"
+   ],
+   "from": "Kingston, Jamaica",
+   "page": "https://weoutherefestival.com/artist/scientist/",
+   "checked": "2026-12-01"
+  },
+  "lone": {
+   "name": "Lone",
+   "bio": "Producer who debuted in 2008 with the hip hop-leaning Lemurian before moving into bright, futuristic electronic sounds.",
+   "tags": [
+    "House",
+    "Ambient",
+    "Electronica"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/lone/",
+   "checked": "2026-12-01"
+  },
+  "barker": {
+   "name": "Barker",
+   "bio": "Berlin-based Berghain resident whose modular-synth records for Ostgut Ton and Smalltown Supersound mix club rhythm with experimental sound design.",
+   "tags": [
+    "Techno",
+    "Electronic",
+    "Ambient"
+   ],
+   "from": "Berlin",
+   "page": "https://weoutherefestival.com/artist/barker/",
+   "checked": "2026-12-01"
+  },
+  "blawan": {
+   "name": "Blawan",
+   "bio": "Jamie Roberts' long-running project, whose 2021 XL Recordings debut album Woke Up Right Handed was widely acclaimed.",
+   "tags": [
+    "Techno",
+    "Experimental club"
+   ],
+   "from": "Barnsley",
+   "page": "https://weoutherefestival.com/artist/blawan/",
+   "checked": "2026-12-01"
+  },
+  "shackleton": {
+   "name": "Shackleton",
+   "bio": "Producer of deep, percussive and hypnotic electronic music, with a new ten-track album, Euphoria Bound, on AD 93.",
+   "tags": [
+    "Experimental",
+    "Electronic"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/shackleton/",
+   "checked": "2026-12-01"
+  },
+  "dbridge": {
+   "name": "dBridge",
+   "bio": "Darren White, who has shaped drum and bass and experimental bass music for three decades as both DJ and live act.",
+   "tags": [
+    "Drum and bass",
+    "Experimental bass"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/dbridge/",
+   "checked": "2026-12-01"
+  },
+  "mantra": {
+   "name": "Mantra",
+   "bio": "DJ and producer known for dark yet uplifting drum and bass sets, who runs the Rupture label and night and founded EQ50 to support women.",
+   "tags": [
+    "Drum and bass",
+    "Jungle"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/mantra/",
+   "checked": "2026-12-01"
+  },
+  "glenn underground": {
+   "name": "Glenn Underground",
+   "bio": "Chicago house producer and DJ whose sets blend deep house, jazz funk and disco into patient, dancer-focused journeys.",
+   "tags": [
+    "House",
+    "Deep house",
+    "Jazz funk"
+   ],
+   "from": "Chicago",
+   "page": "https://weoutherefestival.com/artist/glenn-underground/",
+   "checked": "2026-12-01"
+  },
+  "king britt": {
+   "name": "King Britt",
+   "bio": "Philadelphia-born producer and composer who teaches computer music at UC San Diego and has worked with De La Soul and Madlib.",
+   "tags": [
+    "Electronic",
+    "Hip hop"
+   ],
+   "from": "Philadelphia",
+   "page": "https://weoutherefestival.com/artist/king-britt/",
+   "checked": "2026-12-01"
+  },
+  "charlie dark": {
+   "name": "Charlie Dark",
+   "bio": "London DJ and producer who has shaped UK underground music since the early 1990s, starting as a founder member of Attica Blues.",
+   "tags": [
+    "House",
+    "Disco",
+    "Funk"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/charlie-dark/",
+   "checked": "2026-12-01"
+  },
+  "ge ology": {
+   "name": "Ge-ology",
+   "bio": "DJ, producer and visual artist who began making underground hip hop for Black Star and Mos Def and later worked with Jill Scott.",
+   "tags": [
+    "Hip hop",
+    "House",
+    "Soul"
+   ],
+   "from": "Baltimore / New York",
+   "page": "https://weoutherefestival.com/artist/ge-ology/",
+   "checked": "2026-12-01"
+  },
+  "selassie": {
+   "name": "Selassie",
+   "bio": "Talent scout and NTS host of an eclectic, soul-leaning show, who co-runs the London label Pattern Sounds.",
+   "tags": [
+    "Soul",
+    "African",
+    "Dance"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/selassie/",
+   "checked": "2026-12-01"
+  },
+  "tasha": {
+   "name": "Tasha",
+   "bio": "DJ with drum and bass roots who has built a techno career too, part of Rinse FM's core lineup since 2018.",
+   "tags": [
+    "Drum and bass",
+    "Techno",
+    "Broken beat"
+   ],
+   "from": "UK",
+   "page": "https://weoutherefestival.com/artist/tasha/",
+   "checked": "2026-12-01"
+  },
+  "palms trax": {
+   "name": "Palms Trax",
+   "bio": "DJ and producer who found Chicago house and Detroit techno while working in a London record shop, later landing a surprise Berlin dancefloor hit.",
+   "tags": [
+    "House",
+    "Techno",
+    "Disco"
+   ],
+   "from": "English Riviera",
+   "page": "https://weoutherefestival.com/artist/palms-trax/",
+   "checked": "2026-12-01"
+  },
+  "calibre": {
+   "name": "Calibre",
+   "bio": "Belfast's Dominick Martin, making soulful drum and bass since 1995.",
+   "tags": [
+    "Drum and bass"
+   ],
+   "from": "Belfast",
+   "page": "https://weoutherefestival.com/artist/calibre/",
+   "checked": "2026-12-01"
+  },
+  "ivy lab": {
+   "name": "Ivy Lab",
+   "bio": "North London act at the heart of the halftime and future beats scene, who host the 20/20 LDN club night.",
+   "tags": [
+    "Halftime",
+    "Future beats",
+    "Hip hop"
+   ],
+   "from": "North London",
+   "page": "https://weoutherefestival.com/artist/ivy-lab/",
+   "checked": "2026-12-01"
+  },
+  "jamz supernova": {
+   "name": "Jamz Supernova",
+   "bio": "DJ who founded the Future Bounce label and events brand in 2018 and hosts the CLUB JAMZ mix series and the DIY Handbook podcast.",
+   "tags": [
+    "Broken beat",
+    "UK funky",
+    "Global"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/jamz-supernova/",
+   "checked": "2026-12-01"
+  },
+  "lefto early bird": {
+   "name": "Lefto Early Bird",
+   "bio": "Brussels selector with regular sessions on Kiosk Radio, who has worked with labels including Blue Note and Brownswood.",
+   "tags": [
+    "Jazz",
+    "House",
+    "New beat"
+   ],
+   "from": "Brussels",
+   "page": "https://weoutherefestival.com/artist/lefto-early-bird/",
+   "checked": "2026-12-01"
+  },
+  "luke una": {
+   "name": "Luke Una",
+   "bio": "DJ who started in Sheffield's house scene in the mid-1980s, then co-founded Manchester's Electric Chair night with Justin Crawford.",
+   "tags": [
+    "House",
+    "Techno",
+    "Disco"
+   ],
+   "from": "Manchester",
+   "page": "https://weoutherefestival.com/artist/luke-una/",
+   "checked": "2026-12-01"
+  },
+  "marcia carr": {
+   "name": "Marcia Carr",
+   "bio": "Club DJ, vinyl lover and radio presenter with around four decades behind the decks, playing soulful, jazzy house, Afro, gospel and disco.",
+   "tags": [
+    "House",
+    "Soul",
+    "Disco"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/marcia-carr/",
+   "checked": "2026-12-01"
+  },
+  "nightmares on wax b2b trojan sound system b2b daddy g": {
+   "name": "Nightmares on Wax B2B Trojan Sound System B2B Daddy G",
+   "bio": "George Evelyn's long-running Warp Records project, known for laid-back downtempo electronica steeped in soul, dub and hip hop.",
+   "tags": [
+    "Electronic",
+    "Downtempo",
+    "Hip hop"
+   ],
+   "from": "Leeds",
+   "page": "https://weoutherefestival.com/artist/nightmares-on-wax/",
+   "checked": "2026-12-01",
+   "alias": "nightmares on wax"
+  },
+  "calibre ft sp mc": {
+   "name": "Calibre ft SP:MC",
+   "bio": "Belfast's Dominick Martin, making soulful drum and bass since 1995.",
+   "tags": [
+    "Drum and bass"
+   ],
+   "from": "Belfast",
+   "page": "https://weoutherefestival.com/artist/calibre/",
+   "checked": "2026-12-01",
+   "alias": "calibre"
+  },
+  "dave okumu presents dvtn a prayer for d angelo": {
+   "name": "Dave Okumu presents DVTN: A Prayer For D'Angelo",
+   "bio": "Singer-songwriter and producer Dave Okumu, here leading DVTN in a tribute to D'Angelo.",
+   "tags": [
+    "Soul",
+    "Alternative"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/dave-okumu/",
+   "checked": "2026-12-01"
+  },
+  "dave okumu tom skinner": {
+   "name": "Dave Okumu & Tom Skinner",
+   "bio": "Singer-songwriter and producer Dave Okumu in a special pairing with drummer Tom Skinner.",
+   "tags": [
+    "Soul",
+    "Jazz",
+    "Alternative"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/dave-okumu/",
+   "checked": "2026-12-01"
+  },
+  "speakers corner quartet celebrates arthur russell": {
+   "name": "Speakers Corner Quartet celebrates Arthur Russell",
+   "bio": "Four-piece that began in 2006 as the house band at a Brixton open-mic night, with a 2023 debut album, Further Out Than The Edge.",
+   "tags": [
+    "Jazz",
+    "Improvised"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/speakers-corner-quartet/",
+   "checked": "2026-12-01"
+  },
+  "mr scruff dj spinna vanessa freeman": {
+   "name": "Mr Scruff, DJ Spinna & Vanessa Freeman",
+   "bio": "Mr Scruff has DJed since 1984, mixing soul and jazz with ska, bhangra and more, and long ran the Keep It Unreal residency in Manchester.",
+   "tags": [
+    "Soul",
+    "Funk",
+    "House"
+   ],
+   "from": "Manchester",
+   "page": "https://weoutherefestival.com/artist/mr-scruff/",
+   "checked": "2026-12-01"
+  },
+  "alexander nut": {
+   "name": "Alexander Nut",
+   "bio": "London DJ and broadcaster, a founding NTS resident known for atmospheric, genre-crossing selections.",
+   "tags": [
+    "Jazz",
+    "Soul",
+    "Dub"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/alexander-nut/",
+   "checked": "2026-12-01"
+  },
+  "love injection": {
+   "name": "Love Injection",
+   "bio": "Free dance music print zine launched in 2015 by Paul Raffaele and Barbie Bertisch, who DJ together too.",
+   "tags": [
+    "Dance"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/love-injection/",
+   "checked": "2026-12-01"
+  },
+  "colleen cosmo murphy": {
+   "name": "Colleen 'Cosmo' Murphy",
+   "bio": "Selector who learned her craft under David Mancuso at The Loft and founded the Classic Album Sundays listening series.",
+   "tags": [
+    "Dance"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/colleen-cosmo-murphy/",
+   "checked": "2026-12-01"
+  },
+  "errol alex rita": {
+   "name": "Errol & Alex Rita",
+   "bio": "DJs behind Touching Bass, the South London club night, concert series and label, who host a fortnightly NTS show.",
+   "tags": [
+    "Soul",
+    "Jazz"
+   ],
+   "from": "South London",
+   "page": "https://weoutherefestival.com/artist/errol-alex-rita/",
+   "checked": "2026-12-01"
+  },
+  "elliott skinner": {
+   "name": "Elliott Skinner",
+   "bio": "Brooklyn-based multi-instrumentalist blending folk, soul, rock and blues, who has been music director and bassist for Leon Bridges' touring band.",
+   "tags": [
+    "Folk",
+    "Soul",
+    "Blues"
+   ],
+   "from": "Texas / Brooklyn",
+   "page": "https://weoutherefestival.com/artist/elliott-skinner/",
+   "checked": "2026-12-01"
+  },
+  "salimata": {
+   "name": "Salimata",
+   "bio": "Brooklyn-raised rapper whose debut OUCH came out on 10k in 2022, followed by the album The Happening.",
+   "tags": [
+    "Hip hop",
+    "Soul",
+    "Jazz"
+   ],
+   "from": "Brooklyn, New York",
+   "page": "https://weoutherefestival.com/artist/salimata/",
+   "checked": "2026-12-01"
+  },
+  "mali sheard": {
+   "name": "Mali Sheard",
+   "bio": "Saxophonist and composer fusing folk and contemporary jazz, leading the quintet Homestead, with a debut album, Hay Fever.",
+   "tags": [
+    "Jazz",
+    "Folk"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/mali-sheard/",
+   "checked": "2026-12-01"
+  },
+  "madeleine": {
+   "name": "Madeleine",
+   "bio": "Singer, writer and producer who has played keys on tour with Olivia Dean, Jorja Smith and Rachel Chinouriri; her latest EP is Earth Cry.",
+   "tags": [
+    "Nu jazz",
+    "UK soul",
+    "Electronica"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/madeleine/",
+   "checked": "2026-12-01"
+  },
+  "liim": {
+   "name": "LIIM",
+   "bio": "Young New Yorker mixing hip hop, soul and alternative sounds over jazz-loop beats, with the debut project Liim Lasalle Loves You.",
+   "tags": [
+    "Hip hop",
+    "Soul",
+    "Alternative"
+   ],
+   "from": "Harlem, New York",
+   "page": "https://weoutherefestival.com/artist/liim/",
+   "checked": "2026-12-01"
+  },
+  "double o": {
+   "name": "Double O",
+   "bio": "DJ once billed as 007, who co-founded the Rupture club night and label with Mantra in 2006.",
+   "tags": [
+    "Jungle",
+    "Drum and bass",
+    "Detroit techno"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/double-o/",
+   "checked": "2026-12-01"
+  },
+  "bryan gee": {
+   "name": "Bryan Gee (Old Skool Set)",
+   "bio": "Drum and bass tastemaker who went from reggae sound system selector to helping shape the Bristol jungle sound through V Recordings.",
+   "tags": [
+    "Drum and bass",
+    "Jungle"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/bryan-gee/",
+   "checked": "2026-12-01"
+  },
+  "k lone facta": {
+   "name": "K-Lone & Facta",
+   "bio": "London producer and DJ who launched the Wisdom Teeth label with Facta in 2014, and released the album Swells in 2023.",
+   "tags": [
+    "House",
+    "Techno",
+    "UK garage"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/k-lone/",
+   "checked": "2026-12-01"
+  },
+  "georgie sweet": {
+   "name": "Georgie Sweet",
+   "bio": "Brighton singer-songwriter who also works as an illustrator and animator, whose second album drew praise from Gilles Peterson and Jimmy Jam.",
+   "tags": [
+    "Alternative R&B",
+    "Soul",
+    "Boom bap"
+   ],
+   "from": "Brighton",
+   "page": "https://weoutherefestival.com/artist/georgie-sweet/",
+   "checked": "2026-12-01"
+  },
+  "nono gigsta": {
+   "name": "Nono Gigsta",
+   "bio": "DJ, producer, promoter, researcher and zine maker who hosts the Fictions show on Cashmere Radio.",
+   "tags": [
+    "Electronic"
+   ],
+   "from": "Berlin",
+   "page": "https://weoutherefestival.com/artist/nono-gigsta/",
+   "checked": "2026-12-01"
+  },
+  "beatrice m alia": {
+   "name": "Beatrice M. & Alia",
+   "bio": "Beatrice M. blends British club rhythms, mainly dubstep, with trance-tinged techno, and runs the Bait label.",
+   "tags": [
+    "Dubstep",
+    "Techno",
+    "Bass"
+   ],
+   "from": "France",
+   "page": "https://weoutherefestival.com/artist/beatrice-m/",
+   "checked": "2026-12-01"
+  },
+  "salute": {
+   "name": "Salute",
+   "bio": "Producer pairing emotional songwriting with UK club sounds, whose Ninja Tune album TRUE MAGIC features Disclosure and Rina Sawayama.",
+   "tags": [
+    "Garage",
+    "Grime",
+    "House"
+   ],
+   "from": "Vienna",
+   "page": "https://weoutherefestival.com/artist/salute/",
+   "checked": "2026-12-01"
+  },
+  "benny salvador": {
+   "name": "Benny Salvador",
+   "bio": "Wellington multi-instrumentalist and DJ who has played New Zealand festivals including Splore and Beacon.",
+   "tags": [
+    "House",
+    "Techno",
+    "Disco funk"
+   ],
+   "from": "Wellington, New Zealand",
+   "page": "https://weoutherefestival.com/artist/benny-salvador/",
+   "checked": "2026-12-01"
+  },
+  "danniella dee": {
+   "name": "Danniella Dee",
+   "bio": "Coventry selector and producer who went from church choirs to DJing with her dad, and champions Jamaican music on her Balamii show The Baddis Sound.",
+   "tags": [
+    "Reggae",
+    "Soul",
+    "Hip hop"
+   ],
+   "from": "Coventry",
+   "page": "https://weoutherefestival.com/artist/danniella-dee/",
+   "checked": "2026-12-01"
+  },
+  "dj nori": {
+   "name": "DJ Nori",
+   "bio": "DJ who moved to the US in 1986, played alongside Larry Levan in New York, then co-founded Tokyo's Gallery party in 1998.",
+   "tags": [
+    "House",
+    "Dance"
+   ],
+   "from": "Tokyo",
+   "page": "https://weoutherefestival.com/artist/dj-nori/",
+   "checked": "2026-12-01"
+  },
+  "rohan rakhit": {
+   "name": "Rohan Rakhit",
+   "bio": "London DJ, broadcaster and actor from the Daytimers crew, mixing club sounds with jazz, soul and South Asian diaspora music.",
+   "tags": [
+    "House",
+    "Broken beat",
+    "Jungle"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/rohan-rakhit/",
+   "checked": "2026-12-01"
+  },
+  "koshari": {
+   "name": "KOSHARI",
+   "bio": "London DJ crew named after Egypt's national dish, fusing South Asian and North African sounds with British club traditions.",
+   "tags": [
+    "UK club",
+    "South Asian",
+    "North African"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/koshari/",
+   "checked": "2026-12-01"
+  },
+  "james alexander bright": {
+   "name": "James Alexander Bright (Live)",
+   "bio": "Multi-hyphenate songwriter mixing soul, folk and jazz into dreamy, genre-crossing songs across several EPs and albums.",
+   "tags": [
+    "Neo soul",
+    "Machine funk",
+    "Jazz"
+   ],
+   "from": "UK",
+   "page": "https://weoutherefestival.com/artist/james-alexander-bright/",
+   "checked": "2026-12-01"
+  },
+  "matthew herbert": {
+   "name": "Matthew Herbert",
+   "bio": "Composer famous for turning everyday sounds into electronic music, who has also scored an Oscar-winning film and written for the National Theatre.",
+   "tags": [
+    "Electronic",
+    "Experimental"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/matthew-herbert/",
+   "checked": "2026-12-01"
+  },
+  "oscar jerome": {
+   "name": "Oscar Jerome",
+   "bio": "Guitarist and songwriter, formerly of the Kokoroko collective, whose third solo album is The Fork.",
+   "tags": [
+    "Folk",
+    "Funk",
+    "Blues"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/oscar-jerome/",
+   "checked": "2026-12-01"
+  },
+  "atjazz": {
+   "name": "Atjazz",
+   "bio": "Martin Iveson, releasing music since 1996, who also spent 13 years making music and sound design for Tomb Raider studio Core Design.",
+   "tags": [
+    "House",
+    "Deep house",
+    "Soul"
+   ],
+   "from": "North East England",
+   "page": "https://weoutherefestival.com/artist/atjazz/",
+   "checked": "2026-12-01"
+  },
+  "jkriv": {
+   "name": "JKriv",
+   "bio": "Former jazz player turned prolific producer and remixer who co-founded the Razor-N-Tape label.",
+   "tags": [
+    "Disco",
+    "House",
+    "Global club"
+   ],
+   "from": "Brooklyn",
+   "page": "https://weoutherefestival.com/artist/jkriv/",
+   "checked": "2026-12-01"
+  },
+  "santa leticia": {
+   "name": "Santa Leticia",
+   "bio": "Vinyl-only DJ building percussive sets from Latin American, Caribbean and African records, and host of Worldwide FM's New Voices.",
+   "tags": [
+    "Latin",
+    "Caribbean",
+    "African"
+   ],
+   "from": "Newcastle",
+   "page": "https://weoutherefestival.com/artist/santa-leticia/",
+   "checked": "2026-12-01"
+  },
+  "kamar": {
+   "name": "Kamar",
+   "bio": "DJ and record collector of Palestinian, Lebanese and British heritage, exploring diaspora dance music from Latin America, the Middle East and South Asia.",
+   "tags": [
+    "Global dance",
+    "South African jazz"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/kamar/",
+   "checked": "2026-12-01"
+  },
+  "papaoul": {
+   "name": "Papaoul",
+   "bio": "London DJ and broadcaster spotlighting global underground sounds, who runs the EPOKA club night for Latinx creatives.",
+   "tags": [
+    "Broken beat",
+    "Baile funk",
+    "Footwork"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/papaoul/",
+   "checked": "2026-12-01"
+  },
+  "soph": {
+   "name": "SOPH",
+   "bio": "Founder of South London vinyl collective Social Records Society and co-lead of the community-owned venue project Sister Midnight.",
+   "tags": [
+    "Dance"
+   ],
+   "from": "South London",
+   "page": "https://weoutherefestival.com/artist/soph/",
+   "checked": "2026-12-01"
+  },
+  "donut": {
+   "name": "Donut",
+   "bio": "South London DJ and curator who started Shortlist Sound System.",
+   "tags": [
+    "Dance"
+   ],
+   "from": "South London",
+   "page": "https://weoutherefestival.com/artist/donut/",
+   "checked": "2026-12-01"
+  },
+  "valentine comar": {
+   "name": "Valentine Comar",
+   "bio": "Former Worldwide FM breakfast host, now label manager at Brownswood Recordings and manager of ZENA.",
+   "tags": [
+    "Global underground"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/valentine-comar/",
+   "checked": "2026-12-01"
+  },
+  "in flames": {
+   "name": "In Flames",
+   "bio": "DJ duo Ruby and Josephine, who hosted an NTS show and ran a club night at Vogue Fabrics.",
+   "tags": [
+    "Post-punk",
+    "Disco"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/in-flames/",
+   "checked": "2026-12-01"
+  },
+  "roberta cutolo": {
+   "name": "Roberta Cutolo",
+   "bio": "DJ shaped by three decades in London's underground, known for slow-building sets, who helped bring about Flora Purim's return on Strut.",
+   "tags": [
+    "Jazz",
+    "Soul",
+    "Brazilian"
+   ],
+   "from": "Bari, Italy",
+   "page": "https://weoutherefestival.com/artist/roberta-cutolo/",
+   "checked": "2026-12-01"
+  },
+  "tambourine hands": {
+   "name": "Tambourine Hands",
+   "bio": "DJ pairing of friends Poly-Ritmo and Austin, digging for soulful, percussive records from salsa to disco.",
+   "tags": [
+    "Salsa",
+    "Brazilian boogie",
+    "Broken beat"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/tambourine-hands/",
+   "checked": "2026-12-01"
+  },
+  "paul camo": {
+   "name": "Paul Camo",
+   "bio": "Artist, graphic designer and DJ whose sessions roam across jazz fusion, spiritual and experimental jazz.",
+   "tags": [
+    "Jazz fusion",
+    "Spiritual jazz"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/paul-camo/",
+   "checked": "2026-12-01"
+  },
+  "fairhurst": {
+   "name": "Fairhurst",
+   "bio": "Welsh crate digger playing vinyl-only sets in clubs, listening bars and festivals.",
+   "tags": [
+    "House",
+    "Italo",
+    "Broken beat"
+   ],
+   "from": "Wales",
+   "page": "https://weoutherefestival.com/artist/fairhurst/",
+   "checked": "2026-12-01"
+  },
+  "giles smith alexander nut": {
+   "name": "Giles Smith & Alexander Nut",
+   "bio": "Giles Smith spent two decades as half of Secretsundaze before going solo, playing soulful, Detroit-inspired grooves; here alongside Alexander Nut.",
+   "tags": [
+    "Deep house",
+    "Broken beat",
+    "Soul"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/giles-smith/",
+   "checked": "2026-12-01"
+  },
+  "greg wilson": {
+   "name": "Greg Wilson",
+   "bio": "Merseyside DJ who helped shape the early-80s UK club scene at Wigan Pier, Legend and the Haçienda, returning in 2003 with disco re-edits.",
+   "tags": [
+    "Electro funk",
+    "Disco edits"
+   ],
+   "from": "New Brighton",
+   "page": "https://weoutherefestival.com/artist/greg-wilson/",
+   "checked": "2026-12-01"
+  },
+  "coco maria": {
+   "name": "Coco María",
+   "bio": "Mexico-born selector and radio host championing Brazilian, Caribbean and Latin American records, mixed with energy and flair.",
+   "tags": [
+    "Tropical",
+    "Future Latin",
+    "Electronic"
+   ],
+   "from": "Mexico",
+   "page": "https://weoutherefestival.com/artist/coco-maria/",
    "checked": "2026-12-01"
   }
  }
