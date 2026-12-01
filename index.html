@@ -150,7 +150,7 @@ dialog#reader::backdrop{background:rgba(10,20,14,.6)}
 .mxc .meta{font-size:14px;color:var(--soft)}
 .mxl{display:flex;align-items:flex-start;gap:8px;padding:10px 12px;border-radius:12px;background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600;line-height:1.3}
 .mxl .pf{flex:none;font-size:11px;font-weight:800;color:#fff;padding:3px 7px;border-radius:6px;margin-top:1px}
-.mxl .pf.sc{background:#e85a00}.mxl .pf.mc{background:#3a3fbf}
+.mxl .pf.sc{background:#e85a00}.mxl .pf.mc{background:#3a3fbf}.rd{background:#1d1d1b}
 .mxl small{display:block;font-weight:500;color:var(--soft);margin-top:2px}
 .newb{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.04em;padding:2px 7px;border-radius:5px;background:var(--pink);color:#fff;margin-left:6px;vertical-align:1px}
 .mxc .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -564,7 +564,7 @@ const renderMixes=()=>{
   if(!list.length){$('mixes').innerHTML=`<div class="empty">${V.mx==='mine'?'None of your starred acts have a mix found yet. Star more acts in the Lineup, or check back after Sunday.':V.mx==='new'?'No new mixes this week. Check back after Sunday night.':'No mixes found yet.'}</div>`;return}
   $('mixes').innerHTML=list.map(a=>{const n=a.name,b26=in26(n),b27=A27.length&&in27(n),f=a.items.some(isFresh);
     const where=b27?(b26?'Booked for 2027 · played 2026':'Booked for 2027'):b26?'Played 2026':'';
-    const its=a.items.filter(i=>safeUrl(i.url)).slice(0,3).map(i=>`<a class="mxl" href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener"><span class="pf ${i.platform==='Mixcloud'?'mc':'sc'}">${i.platform==='Mixcloud'?'MC':'SC'}</span><span>▶ ${esc(i.title)}${isFresh(i)?'<span class="newb">NEW</span>':''}<small>${esc(i.by||'')}${i.posted?' · '+esc(String(i.posted).slice(0,4)):''}</small></span></a>`).join('');
+    const its=a.items.filter(i=>safeUrl(i.url)).slice(0,3).map(i=>`<a class="mxl" href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener"><span class="pf ${i.platform==='Mixcloud'?'mc':i.platform==='SoundCloud'?'sc':'rd'}">${i.platform==='Mixcloud'?'MC':i.platform==='SoundCloud'?'SC':i.platform==='NTS'?'NTS':i.platform==='Rinse FM'?'RINSE':esc((i.platform||'').slice(0,5).toUpperCase())}</span><span>▶ ${esc(i.title)}${isFresh(i)?'<span class="newb">NEW</span>':''}<small>${esc(i.by||'')}${i.posted?' · '+esc(String(i.posted).slice(0,4)):''}</small></span></a>`).join('');
     const prof=(a.profiles||[]).map(p=>{const u=safeUrl(p.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(p.label)} profile</a>`:''}).join(' · ');
     return`<div class="mxc${f?' fresh':''}"><span class="meta">${a.type==='live'?'Live':'DJ'}${where?' · '+esc(where):''}</span><b>${esc(n)}</b>${its}<span class="row">${prof?`<span class="meta">${prof}</span>`:''}${storyBtn(n)}${b26||b27?`<button class="mini" type="button" data-find="${esc(n)}" data-y="${b27?'2027':'2026'}">Show in lineup</button>`:''}</span></div>`}).join('')};
 let EXPLORE=null;

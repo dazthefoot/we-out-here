@@ -404,62 +404,62 @@
     "checked": "2026-11-30"
    },
    {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/worldwidefm/gilles-peterson-w-munir-hossn-26-11-26/",
+    "checked": "2026-12-01"
+   },
+   {
     "label": "WOH '26 set",
     "url": "https://www.mixcloud.com/weoutherefestival/gilles-peterson-live-from-we-out-here-2026/",
     "checked": "2026-11-30"
-   },
-   {
-    "label": "▶ Mix",
-    "url": "https://www.mixcloud.com/weoutherefestival/gilles-peterson-live-from-we-out-here-2026/",
-    "checked": "2026-12-01"
    }
   ],
   "jamz supernova": [
    {
-    "label": "WOH '26 set",
-    "url": "https://www.mixcloud.com/weoutherefestival/jamz-supernova-live-from-woh-26/",
-    "checked": "2026-11-30"
-   },
-   {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/jamz-supernova-live-from-woh-26/",
     "checked": "2026-12-01"
+   },
+   {
+    "label": "WOH '26 set",
+    "url": "https://www.mixcloud.com/weoutherefestival/jamz-supernova-live-from-woh-26/",
+    "checked": "2026-11-30"
    }
   ],
   "colleen cosmo murphy": [
    {
-    "label": "WOH '26 set",
-    "url": "https://www.mixcloud.com/weoutherefestival/colleen-cosmo-murphy-live-at-woh26/",
-    "checked": "2026-11-30"
-   },
-   {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/colleen-cosmo-murphy-live-at-woh26/",
     "checked": "2026-12-01"
+   },
+   {
+    "label": "WOH '26 set",
+    "url": "https://www.mixcloud.com/weoutherefestival/colleen-cosmo-murphy-live-at-woh26/",
+    "checked": "2026-11-30"
    }
   ],
   "the mighty zaf": [
    {
-    "label": "WOH '26 set",
-    "url": "https://www.mixcloud.com/weoutherefestival/the-mighty-zaf-live-from-woh26/",
-    "checked": "2026-11-30"
-   },
-   {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/the-mighty-zaf-live-from-woh26/",
     "checked": "2026-12-01"
+   },
+   {
+    "label": "WOH '26 set",
+    "url": "https://www.mixcloud.com/weoutherefestival/the-mighty-zaf-live-from-woh26/",
+    "checked": "2026-11-30"
    }
   ],
   "poly ritmo": [
    {
-    "label": "WOH '26 set",
-    "url": "https://www.mixcloud.com/weoutherefestival/poly-ritmo-live-at-woh26/",
-    "checked": "2026-11-30"
-   },
-   {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/poly-ritmo-live-at-woh26/",
     "checked": "2026-12-01"
+   },
+   {
+    "label": "WOH '26 set",
+    "url": "https://www.mixcloud.com/weoutherefestival/poly-ritmo-live-at-woh26/",
+    "checked": "2026-11-30"
    }
   ],
   "gary bartz": [
@@ -467,6 +467,11 @@
     "label": "Apple Music",
     "url": "https://music.apple.com/gb/artist/gary-bartz/2861499",
     "checked": "2026-11-30"
+   },
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-gary-bartz-04-06-26/",
+    "checked": "2026-12-01"
    },
    {
     "label": "Spotify (NTU Troop)",
@@ -477,59 +482,54 @@
     "label": "Worldwide FM show",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-gary-bartz-04-06-26/",
     "checked": "2026-11-30"
-   },
-   {
-    "label": "▶ Mix",
-    "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-gary-bartz-04-06-26/",
-    "checked": "2026-12-01"
    }
   ],
   "sampa the great": [
    {
-    "label": "Worldwide FM show",
-    "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-sampa-the-great-26-06-26/",
-    "checked": "2026-11-30"
-   },
-   {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-sampa-the-great-26-06-26/",
     "checked": "2026-12-01"
+   },
+   {
+    "label": "Worldwide FM show",
+    "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-sampa-the-great-26-06-26/",
+    "checked": "2026-11-30"
    }
   ],
   "plumm": [
    {
-    "label": "Worldwide FM show",
-    "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-plumm-09-07-26/",
-    "checked": "2026-11-30"
-   },
-   {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-plumm-09-07-26/",
     "checked": "2026-12-01"
+   },
+   {
+    "label": "Worldwide FM show",
+    "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-plumm-09-07-26/",
+    "checked": "2026-11-30"
    }
   ],
   "red city solidarity disco": [
    {
-    "label": "Worldwide FM show",
-    "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-red-city-solidarity-disco-refugee-week-2026-18-06-26/",
-    "checked": "2026-11-30"
-   },
-   {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-red-city-solidarity-disco-refugee-week-2026-18-06-26/",
     "checked": "2026-12-01"
+   },
+   {
+    "label": "Worldwide FM show",
+    "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-red-city-solidarity-disco-refugee-week-2026-18-06-26/",
+    "checked": "2026-11-30"
    }
   ],
   "amaro freitas": [
    {
-    "label": "Worldwide FM show",
-    "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-amaro-freitas-21-05-26/",
-    "checked": "2026-11-30"
-   },
-   {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-amaro-freitas-21-05-26/",
     "checked": "2026-12-01"
+   },
+   {
+    "label": "Worldwide FM show",
+    "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-amaro-freitas-21-05-26/",
+    "checked": "2026-11-30"
    }
   ],
   "shy one": [
@@ -604,20 +604,20 @@
   ],
   "pariah": [
    {
-    "label": "SoundCloud",
-    "url": "https://soundcloud.com/pariah_uk",
+    "label": "▶ Mix",
+    "url": "https://www.rinse.fm/episodes/pariah-05-11-2026-2100",
     "checked": "2026-12-01"
    },
    {
-    "label": "▶ Mix",
-    "url": "https://soundcloud.com/rinsefm/pariah040626",
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/pariah_uk",
     "checked": "2026-12-01"
    }
   ],
   "alexander nut": [
    {
     "label": "▶ Mix",
-    "url": "https://soundcloud.com/user-202286394-991268468/alexander-nut-060626",
+    "url": "https://www.nts.live/shows/alexander-nut/episodes/alexander-nut-21st-november-2026",
     "checked": "2026-12-01"
    },
    {
@@ -640,13 +640,13 @@
   ],
   "bradley zero": [
    {
-    "label": "Mixcloud",
-    "url": "https://www.mixcloud.com/bradleyzero/",
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/NTSRadio/bradley-zero-presents-rhythm-section-4th-march-2026/",
     "checked": "2026-12-01"
    },
    {
-    "label": "▶ Mix",
-    "url": "https://www.mixcloud.com/NTSRadio/bradley-zero-presents-rhythm-section-4th-march-2026/",
+    "label": "Mixcloud",
+    "url": "https://www.mixcloud.com/bradleyzero/",
     "checked": "2026-12-01"
    }
   ],
@@ -667,55 +667,55 @@
   "josey rebelle": [
    {
     "label": "▶ Mix",
-    "url": "https://soundcloud.com/thefacemagazine/the-face-mix-001-josey-rebelle",
+    "url": "https://www.rinse.fm/episodes/josey-rebelle-24-04-2023-1500",
     "checked": "2026-12-01"
    }
   ],
   "palms trax": [
    {
-    "label": "SoundCloud",
-    "url": "https://soundcloud.com/palmstrax",
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/palmstrax/bbc-radio-1-essential-mix-13o118/",
     "checked": "2026-12-01"
    },
    {
-    "label": "▶ Mix",
-    "url": "https://www.mixcloud.com/palmstrax/bbc-radio-1-essential-mix-13o118/",
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/palmstrax",
     "checked": "2026-12-01"
    }
   ],
   "calibre": [
    {
-    "label": "SoundCloud",
-    "url": "https://soundcloud.com/calibresignature",
+    "label": "▶ Mix",
+    "url": "https://soundcloud.com/calibresignature/sets/calibre-dj-mixes",
     "checked": "2026-12-01"
    },
    {
-    "label": "▶ Mix",
-    "url": "https://soundcloud.com/calibresignature/sets/calibre-dj-mixes",
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/calibresignature",
     "checked": "2026-12-01"
    }
   ],
   "king britt": [
    {
-    "label": "Mixcloud",
-    "url": "https://www.mixcloud.com/king-britt/",
+    "label": "▶ Mix",
+    "url": "https://soundcloud.com/coloringlessons/coloring-lessons-mix-series-063-king-britt",
     "checked": "2026-12-01"
    },
    {
-    "label": "▶ Mix",
-    "url": "https://soundcloud.com/coloringlessons/coloring-lessons-mix-series-063-king-britt",
+    "label": "Mixcloud",
+    "url": "https://www.mixcloud.com/king-britt/",
     "checked": "2026-12-01"
    }
   ],
   "nightmares on wax": [
    {
-    "label": "Mixcloud",
-    "url": "https://www.mixcloud.com/Nightmaresonwax/",
+    "label": "▶ Mix",
+    "url": "https://soundcloud.com/nightmares-on-wax/mixmag-cover-mix",
     "checked": "2026-12-01"
    },
    {
-    "label": "▶ Mix",
-    "url": "https://soundcloud.com/nightmares-on-wax/mixmag-cover-mix",
+    "label": "Mixcloud",
+    "url": "https://www.mixcloud.com/Nightmaresonwax/",
     "checked": "2026-12-01"
    }
   ],
@@ -742,6 +742,153 @@
    {
     "label": "Mixcloud",
     "url": "https://www.mixcloud.com/Kenny_Dope/",
+    "checked": "2026-12-01"
+   }
+  ],
+  "errol alex rita": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/touching-bass/episodes/touching-bass-21st-november-2026",
+    "checked": "2026-12-01"
+   }
+  ],
+  "ruf dug": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-30th-october-2026",
+    "checked": "2026-12-01"
+   }
+  ],
+  "macca": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/macca/episodes/macca-28th-november-2026",
+    "checked": "2026-12-01"
+   }
+  ],
+  "james k": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/james-k/episodes/james-k-14th-october-2026",
+    "checked": "2026-12-01"
+   }
+  ],
+  "in flames": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/in-flames/episodes/in-flames-7th-august-2026",
+    "checked": "2026-12-01"
+   }
+  ],
+  "miss mash": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/worldwidefm/tako-ti-je-to-miss-mash-27-11-26/",
+    "checked": "2026-12-01"
+   }
+  ],
+  "coco maria": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/worldwidefm/breakfast-club-coco-coco-maria-24-11-26/",
+    "checked": "2026-12-01"
+   }
+  ],
+  "magdalena moursy alexanderos": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/worldwidefm/magdalena-moursy-25-11-26/",
+    "checked": "2026-12-01"
+   }
+  ],
+  "alfie panaiotis tall nico": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/worldwidefm/alfie-panaiotis-25-11-26/",
+    "checked": "2026-12-01"
+   }
+  ],
+  "cosmo sofi": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/cosmosofi/we-out-here-monday-morning-mixtape-sofi-bastos/",
+    "checked": "2026-12-01"
+   }
+  ],
+  "rohan rakhit": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/worldwidefm/first-light-rohan-rakhit-w-save-the-bbe-store-01-12-26/",
+    "checked": "2026-12-01"
+   }
+  ],
+  "greg wilson": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/gregwilson/chicago-house-roots-jesse-saunders-vince-lawrence-selection-1986/",
+    "checked": "2026-12-01"
+   }
+  ],
+  "charlie dark": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/charliedark/school-of-dark-25323-live-from-tola-with-lebz-and-charlie-dark/",
+    "checked": "2026-12-01"
+   }
+  ],
+  "kay suzuki": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/kaysuzuki/live-at-giant-steps-houghton-festival-aug-2026/",
+    "checked": "2026-12-01"
+   }
+  ],
+  "papaoul": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/papaoul/the-basil-king-mix-003-baileafrotrapdancehall/",
+    "checked": "2026-12-01"
+   }
+  ],
+  "tasha": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.rinse.fm/episodes/tasha-16-11-2026-2200",
+    "checked": "2026-12-01"
+   }
+  ],
+  "mantra": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.rinse.fm/episodes/sweetpea-08-03-2026-1500",
+    "checked": "2026-12-01"
+   }
+  ],
+  "sweetpea": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.rinse.fm/episodes/sweetpea-08-03-2026-1500",
+    "checked": "2026-12-01"
+   }
+  ],
+  "dj flight": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.rinse.fm/episodes/dj-flight-25-12-2025-1900",
+    "checked": "2026-12-01"
+   }
+  ],
+  "ella knight": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.rinse.fm/episodes/ella-knight-16-10-2026-1600",
+    "checked": "2026-12-01"
+   }
+  ],
+  "salute": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.rinse.fm/episodes/salute-04-06-2023-1500",
     "checked": "2026-12-01"
    }
   ]
@@ -912,6 +1059,24 @@
    "type": "dj",
    "items": [
     {
+     "title": "Pariah presents Voam (Rinse FM, 5 Nov 2026)",
+     "url": "https://www.rinse.fm/episodes/pariah-05-11-2026-2100",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-11",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    },
+    {
+     "title": "Pariah presents Voam (Rinse FM, 1 Oct 2026)",
+     "url": "https://www.rinse.fm/episodes/pariah-01-10-2026-2200",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-10",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    },
+    {
      "title": "Pariah presents Voam, Rinse FM (June 2026)",
      "url": "https://soundcloud.com/rinsefm/pariah040626",
      "platform": "SoundCloud",
@@ -933,22 +1098,22 @@
    "type": "dj",
    "items": [
     {
-     "title": "Alexander Nut on NTS (June 2026)",
-     "url": "https://soundcloud.com/user-202286394-991268468/alexander-nut-060626",
-     "platform": "SoundCloud",
+     "title": "Alex Nut w/ Novelist (NTS, 21 Nov 2026)",
+     "url": "https://www.nts.live/shows/alexander-nut/episodes/alexander-nut-21st-november-2026",
+     "platform": "NTS",
      "by": "NTS",
-     "posted": "2026-06",
+     "posted": "2026-11",
      "seen": "2026-12-01",
-     "newUntil": ""
+     "newUntil": "2026-12-08"
     },
     {
-     "title": "Alexander Nut b2b Mr Scruff on NTS (Feb 2026)",
-     "url": "https://soundcloud.com/user-202286394-991268468/alexander-nut-b2b-mr-scruff",
-     "platform": "SoundCloud",
+     "title": "Alex Nut on NTS (24 Oct 2026)",
+     "url": "https://www.nts.live/shows/alexander-nut/episodes/alexander-nut-24th-october-2026",
+     "platform": "NTS",
      "by": "NTS",
-     "posted": "2026-02",
+     "posted": "2026-10",
      "seen": "2026-12-01",
-     "newUntil": ""
+     "newUntil": "2026-12-08"
     }
    ],
    "profiles": [
@@ -1035,6 +1200,15 @@
    "name": "Josey Rebelle",
    "type": "dj",
    "items": [
+    {
+     "title": "Josey Rebelle with Mr. Scruff (Rinse FM archive)",
+     "url": "https://www.rinse.fm/episodes/josey-rebelle-24-04-2023-1500",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2023-04",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    },
     {
      "title": "The Face Mix 001",
      "url": "https://soundcloud.com/thefacemagazine/the-face-mix-001-josey-rebelle",
@@ -1216,6 +1390,15 @@
    "type": "dj",
    "items": [
     {
+     "title": "Gilles Peterson w/ Munir Hossn (Worldwide FM, 26 Nov 2026)",
+     "url": "https://www.mixcloud.com/worldwidefm/gilles-peterson-w-munir-hossn-26-11-26/",
+     "platform": "Mixcloud",
+     "by": "Worldwide FM",
+     "posted": "2026-11",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    },
+    {
      "title": "Gilles Peterson live from We Out Here 2026",
      "url": "https://www.mixcloud.com/weoutherefestival/gilles-peterson-live-from-we-out-here-2026/",
      "platform": "Mixcloud",
@@ -1365,6 +1548,423 @@
      "platform": "Mixcloud",
      "by": "Worldwide FM",
      "posted": "",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "errol alex rita": {
+   "name": "Errol & Alex Rita",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Touching Bass w/ Baba T & CTRLZORA (NTS)",
+     "url": "https://www.nts.live/shows/touching-bass/episodes/touching-bass-21st-november-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-11",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    },
+    {
+     "title": "Touching Bass (NTS, Oct 2026)",
+     "url": "https://www.nts.live/shows/touching-bass/episodes/touching-bass-14th-october-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-10",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    }
+   ],
+   "profiles": []
+  },
+  "ruf dug": {
+   "name": "Ruf Dug",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Ruf Dug on NTS (30 Oct 2026)",
+     "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-30th-october-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-10",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    },
+    {
+     "title": "Ruf Dug on NTS (16 Oct 2026)",
+     "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-16th-october-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-10",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    }
+   ],
+   "profiles": []
+  },
+  "macca": {
+   "name": "Macca",
+   "type": "dj",
+   "items": [
+    {
+     "title": "One Glove Breakfast Show: A Toast to 5 Years of Saturdays (NTS)",
+     "url": "https://www.nts.live/shows/macca/episodes/macca-28th-november-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-11",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    }
+   ],
+   "profiles": []
+  },
+  "james k": {
+   "name": "James K",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Trip Lick w/ Sam Clarke (NTS)",
+     "url": "https://www.nts.live/shows/james-k/episodes/james-k-14th-october-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-10",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    },
+    {
+     "title": "Trip Lick w/ JASSS (NTS)",
+     "url": "https://www.nts.live/shows/james-k/episodes/james-k-19th-august-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-08",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "in flames": {
+   "name": "In Flames",
+   "type": "dj",
+   "items": [
+    {
+     "title": "In Flames on NTS (Aug 2026)",
+     "url": "https://www.nts.live/shows/in-flames/episodes/in-flames-7th-august-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-08",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "miss mash": {
+   "name": "Miss Mash",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Tako Ti Je To: Miss Mash (Worldwide FM, 27 Nov 2026)",
+     "url": "https://www.mixcloud.com/worldwidefm/tako-ti-je-to-miss-mash-27-11-26/",
+     "platform": "Mixcloud",
+     "by": "Worldwide FM",
+     "posted": "2026-11",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    }
+   ],
+   "profiles": []
+  },
+  "coco maria": {
+   "name": "Coco María",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Breakfast Club Coco (Worldwide FM, 24 Nov 2026)",
+     "url": "https://www.mixcloud.com/worldwidefm/breakfast-club-coco-coco-maria-24-11-26/",
+     "platform": "Mixcloud",
+     "by": "Worldwide FM",
+     "posted": "2026-11",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    }
+   ],
+   "profiles": []
+  },
+  "magdalena moursy alexanderos": {
+   "name": "Magdalena Moursy & Alexanderos",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Magdalena Moursy (Worldwide FM, 25 Nov 2026)",
+     "url": "https://www.mixcloud.com/worldwidefm/magdalena-moursy-25-11-26/",
+     "platform": "Mixcloud",
+     "by": "Worldwide FM",
+     "posted": "2026-11",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    }
+   ],
+   "profiles": []
+  },
+  "alfie panaiotis tall nico": {
+   "name": "Alfie Panaiotis & Tall Nico",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Alfie Panaiotis (Worldwide FM, 25 Nov 2026)",
+     "url": "https://www.mixcloud.com/worldwidefm/alfie-panaiotis-25-11-26/",
+     "platform": "Mixcloud",
+     "by": "Worldwide FM",
+     "posted": "2026-11",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    }
+   ],
+   "profiles": []
+  },
+  "cosmo sofi": {
+   "name": "Cosmo Sofi",
+   "type": "dj",
+   "items": [
+    {
+     "title": "We Out Here Monday Morning Mixtape: Cosmo Sofi",
+     "url": "https://www.mixcloud.com/cosmosofi/we-out-here-monday-morning-mixtape-sofi-bastos/",
+     "platform": "Mixcloud",
+     "by": "Cosmo Sofi",
+     "posted": "",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "rohan rakhit": {
+   "name": "Rohan Rakhit",
+   "type": "dj",
+   "items": [
+    {
+     "title": "First Light: Rohan Rakhit w/ Save The BBE Store (Worldwide FM, 1 Dec 2026)",
+     "url": "https://www.mixcloud.com/worldwidefm/first-light-rohan-rakhit-w-save-the-bbe-store-01-12-26/",
+     "platform": "Mixcloud",
+     "by": "Worldwide FM",
+     "posted": "2026-12",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    }
+   ],
+   "profiles": []
+  },
+  "greg wilson": {
+   "name": "Greg Wilson",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Chicago House Roots (Jesse Saunders & Vince Lawrence Selection 1986)",
+     "url": "https://www.mixcloud.com/gregwilson/chicago-house-roots-jesse-saunders-vince-lawrence-selection-1986/",
+     "platform": "Mixcloud",
+     "by": "Greg Wilson",
+     "posted": "2026-11",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    },
+    {
+     "title": "Timepiece Funk (Greg Wilson Selection)",
+     "url": "https://www.mixcloud.com/gregwilson/timepiece-funk-greg-wilson-selection/",
+     "platform": "Mixcloud",
+     "by": "Greg Wilson",
+     "posted": "2026-10",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    }
+   ],
+   "profiles": []
+  },
+  "charlie dark": {
+   "name": "Charlie Dark",
+   "type": "dj",
+   "items": [
+    {
+     "title": "School of Dark: Live From Tola with Lebz and Charlie Dark",
+     "url": "https://www.mixcloud.com/charliedark/school-of-dark-25323-live-from-tola-with-lebz-and-charlie-dark/",
+     "platform": "Mixcloud",
+     "by": "Charlie Dark",
+     "posted": "2023-03",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    },
+    {
+     "title": "School of Dark debut Rinse FM show",
+     "url": "https://www.mixcloud.com/charliedark/school-of-dark-debut-rinse-fm-show-19223/",
+     "platform": "Mixcloud",
+     "by": "Charlie Dark",
+     "posted": "2023-02",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "kay suzuki": {
+   "name": "Kay Suzuki",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Live at Giant Steps, Houghton Festival (Aug 2026)",
+     "url": "https://www.mixcloud.com/kaysuzuki/live-at-giant-steps-houghton-festival-aug-2026/",
+     "platform": "Mixcloud",
+     "by": "Kay Suzuki",
+     "posted": "2026-10",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    },
+    {
+     "title": "SPACE TALK (July 2026)",
+     "url": "https://www.mixcloud.com/kaysuzuki/space-talk-july-2026/",
+     "platform": "Mixcloud",
+     "by": "Kay Suzuki",
+     "posted": "2026-07",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "papaoul": {
+   "name": "Papaoul",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Papaoul: The Basil King Mix 003",
+     "url": "https://www.mixcloud.com/papaoul/the-basil-king-mix-003-baileafrotrapdancehall/",
+     "platform": "Mixcloud",
+     "by": "Papaoul",
+     "posted": "2018",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "tasha": {
+   "name": "Tasha",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Tasha on Rinse FM (16 Nov 2026)",
+     "url": "https://www.rinse.fm/episodes/tasha-16-11-2026-2200",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-11",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    },
+    {
+     "title": "Tasha on Rinse FM (19 Oct 2026)",
+     "url": "https://www.rinse.fm/episodes/tasha-19-10-2026-2200",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-10",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    }
+   ],
+   "profiles": []
+  },
+  "mantra": {
+   "name": "Mantra",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Sweetpea b2b Mantra (Rinse FM)",
+     "url": "https://www.rinse.fm/episodes/sweetpea-08-03-2026-1500",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-03",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    },
+    {
+     "title": "DJ Flight b2b Mantra: Flight:Mode Christmas Special (Rinse FM)",
+     "url": "https://www.rinse.fm/episodes/dj-flight-25-12-2025-1900",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2025-12",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "sweetpea": {
+   "name": "Sweetpea",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Sweetpea b2b Mantra (Rinse FM)",
+     "url": "https://www.rinse.fm/episodes/sweetpea-08-03-2026-1500",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-03",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "dj flight": {
+   "name": "DJ Flight",
+   "type": "dj",
+   "items": [
+    {
+     "title": "DJ Flight b2b Mantra: Flight:Mode Christmas Special (Rinse FM)",
+     "url": "https://www.rinse.fm/episodes/dj-flight-25-12-2025-1900",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2025-12",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "ella knight": {
+   "name": "Ella Knight",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Ella Knight with Groove Candy (Rinse FM, Oct 2026)",
+     "url": "https://www.rinse.fm/episodes/ella-knight-16-10-2026-1600",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-10",
+     "seen": "2026-12-01",
+     "newUntil": "2026-12-08"
+    },
+    {
+     "title": "Ella Knight on Rinse FM (Sep 2026)",
+     "url": "https://www.rinse.fm/episodes/ella-knight-18-09-2026-1600",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-09",
+     "seen": "2026-12-01",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "salute": {
+   "name": "Salute",
+   "type": "dj",
+   "items": [
+    {
+     "title": "salute on Rinse FM",
+     "url": "https://www.rinse.fm/episodes/salute-04-06-2023-1500",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2023-06",
      "seen": "2026-12-01",
      "newUntil": ""
     }
