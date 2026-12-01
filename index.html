@@ -643,7 +643,7 @@ const renderActs=()=>{
 };
 
 let ACTS={};
-const actOf=n=>ACTS[norm(n)]||null;
+const actOf=n=>ACTS[norm(n)]||parts(n).map(k=>ACTS[k]).find(Boolean)||null;
 const actInfo=n=>{const a=actOf(n);if(!a||!a.bio)return'';const p=safeUrl(a.page||'');
   return`<details class="ainfo"><summary><span class="atags">${(a.tags||[]).slice(0,3).map(g=>`<span class="gtag">${esc(g)}</span>`).join('')}${a.from?`<span class="afrom">${esc(a.from)}</span>`:''}</span><span class="ashort">${esc(a.bio)}</span></summary><div class="amore">${esc(a.bio)}${p?` <a href="${esc(p)}" target="_blank" rel="noopener">${/weoutherefestival\.com/.test(p)?'Festival page':'More: '+esc(new URL(p).hostname.replace(/^www\./,''))} ↗</a>`:''}</div></details>`};
 const renderFinds=()=>{
