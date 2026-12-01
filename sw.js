@@ -1,6 +1,6 @@
 // Offline support. Pages and data: network first, cached copy when there's no signal.
 // Images, fonts and audio: cached copy first.
-const V='we-out-here-v5';
+const V='we-out-here-v6';
 const CORE=["./", "index.html", "data/site.json", "lineup-2026.csv", "img/hero-900.webp", "img/hero.webp", "img/paper.webp", "img/mixes-900.webp", "img/stories-900.webp", "img/icon-192.png"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
