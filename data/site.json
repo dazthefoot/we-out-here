@@ -3081,6 +3081,461 @@
    "from": "Mexico",
    "page": "https://weoutherefestival.com/artist/coco-maria/",
    "checked": "2026-12-01"
+  },
+  "zena": {
+   "name": "Zena (Live)",
+   "bio": "Duo of Kokoroko keyboardist-producer Yohan Kebede and bassist-producer Menelik, drawing on the Ethio-jazz they grew up with.",
+   "tags": [
+    "Alternative R&B",
+    "Trip hop",
+    "Dub"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/zena/",
+   "checked": "2026-12-01"
+  },
+  "zena x mereba x kibrom birhane": {
+   "name": "Zena x Mereba x Kibrom Birhane",
+   "bio": "ZENA, the duo of Yohan Kebede and Menelik, in a special collaboration with singer Mereba and keyboardist Kibrom Birhane.",
+   "tags": [
+    "Alternative R&B",
+    "Ethio-jazz"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/zena/",
+   "checked": "2026-12-01"
+  },
+  "tomorrow s warriors frontline": {
+   "name": "Tomorrow's Warriors Frontline",
+   "bio": "Tomorrow's Warriors' all-female development ensemble, blending jazz, Latin and contemporary sounds under drummer Romarna Campbell.",
+   "tags": [
+    "Jazz",
+    "Latin"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/tomorrows-warriors-frontline/",
+   "checked": "2026-12-01"
+  },
+  "a grime supreme": {
+   "name": "A Grime Supreme",
+   "bio": "Tomorrow's Warriors collective of young London players fusing grime and jazz, mentored by Moses Boyd and others.",
+   "tags": [
+    "Grime",
+    "Jazz"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/a-grime-supreme/",
+   "checked": "2026-12-01"
+  },
+  "izco": {
+   "name": "IZCO",
+   "bio": "Hackney-raised garage and grime DJ and producer with a weekly Rinse FM show, part of the Brighter Days family.",
+   "tags": [
+    "Garage",
+    "Grime"
+   ],
+   "from": "Hackney, London",
+   "page": "https://weoutherefestival.com/artist/izco/",
+   "checked": "2026-12-01"
+  },
+  "izco brighter days family": {
+   "name": "Izco & Brighter Days Family",
+   "bio": "IZCO, the Hackney garage and grime DJ with a weekly Rinse FM show, with his Brighter Days crew.",
+   "tags": [
+    "Garage",
+    "Grime"
+   ],
+   "from": "Hackney, London",
+   "page": "https://weoutherefestival.com/artist/izco/",
+   "checked": "2026-12-01"
+  },
+  "dj lovie": {
+   "name": "DJ Lovie",
+   "bio": "D.C.-born DJ now in New York, with a weekly Lot Radio residency, who co-founded Soul Connection.",
+   "tags": [
+    "Soul",
+    "House",
+    "Disco"
+   ],
+   "from": "Washington D.C.",
+   "page": "https://weoutherefestival.com/artist/dj-lovie/",
+   "checked": "2026-12-01"
+  },
+  "yoofee": {
+   "name": "Yoofee",
+   "bio": "Producer and composer with several EPs and singles, known for off-kilter rhythms and inventive basslines.",
+   "tags": [
+    "Jazz",
+    "Electronic"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/yoofee/",
+   "checked": "2026-12-01"
+  },
+  "dj flight": {
+   "name": "DJ Flight",
+   "bio": "Drum and bass DJ with over 25 years behind the decks, the first woman to host a national D&B show (on 1Xtra), and founder of play:musik.",
+   "tags": [
+    "Drum and bass"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/dj-flight/",
+   "checked": "2026-12-01"
+  },
+  "silva snipa": {
+   "name": "Silva Snipa",
+   "bio": "Croydon DJ spinning mostly late-90s and early-2000s drum and bass on vinyl, with a residency on the relaunched Kool FM.",
+   "tags": [
+    "Drum and bass",
+    "Jungle",
+    "UK garage"
+   ],
+   "from": "Croydon, London",
+   "page": "https://weoutherefestival.com/artist/silva-snipa/",
+   "checked": "2026-12-01"
+  },
+  "ella knight": {
+   "name": "Ella Knight",
+   "bio": "Singer-songwriter and Brownswood Future Bubblers alum turned DJ, who runs Ella Knight's House Party and the all-female series Madame Jazz.",
+   "tags": [
+    "Deep house",
+    "Garage",
+    "Disco"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/ella-knight/",
+   "checked": "2026-12-01"
+  },
+  "dr banana": {
+   "name": "Dr Banana",
+   "bio": "London DJ, producer and label boss championing emerging artists in UK garage and related styles.",
+   "tags": [
+    "UK garage",
+    "House",
+    "Bass"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/dr-banana/",
+   "checked": "2026-12-01"
+  },
+  "sammseed": {
+   "name": "Sammseed",
+   "bio": "DJ who co-founded Scene + Heard, intimate gatherings mixing independent cinema, art and music.",
+   "tags": [
+    "Soul",
+    "Dance",
+    "Global"
+   ],
+   "from": "South London",
+   "page": "https://weoutherefestival.com/artist/sammseed/",
+   "checked": "2026-12-01"
+  },
+  "lena c": {
+   "name": "Lena C",
+   "bio": "DJ and producer who spent three years in Manchester's Me Gusta collective before going solo in 2020.",
+   "tags": [
+    "Afrobeat",
+    "Zouk",
+    "Jazz"
+   ],
+   "from": "Manchester / Brittany",
+   "page": "https://weoutherefestival.com/artist/lena-c/",
+   "checked": "2026-12-01"
+  },
+  "melomaniacs": {
+   "name": "Melomaniacs",
+   "bio": "Crew of DJs, presenters and music lovers formed through Worldwide FM during lockdown, now spread across the UK and Europe.",
+   "tags": [
+    "Eclectic"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/melomaniacs/",
+   "checked": "2026-12-01"
+  },
+  "cosmo sofi": {
+   "name": "Cosmo Sofi",
+   "bio": "DJ blending jazz, soul and dub with Afro-Latin roots, who presents the monthly Spectrums show on Worldwide FM.",
+   "tags": [
+    "Jazz",
+    "Soul",
+    "House"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/cosmo-sofi/",
+   "checked": "2026-12-01"
+  },
+  "cosmo sofi sanoy": {
+   "name": "Cosmo Sofi & Sanoy",
+   "bio": "Cosmo Sofi, the Worldwide FM Spectrums host blending jazz, soul and dub with Afro-Latin roots, here with Sanoy.",
+   "tags": [
+    "Jazz",
+    "Soul",
+    "House"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/cosmo-sofi/",
+   "checked": "2026-12-01"
+  },
+  "lil minx": {
+   "name": "Lil' Minx",
+   "bio": "Fran Hayfron, a DJ and broadcaster for decades, moving between soul, jazz and disco to suit the room.",
+   "tags": [
+    "Soul",
+    "Jazz",
+    "Disco"
+   ],
+   "from": "Manchester",
+   "page": "https://weoutherefestival.com/artist/lil-minx/",
+   "checked": "2026-12-01"
+  },
+  "alex intas": {
+   "name": "Alex Intas",
+   "bio": "Australian curator and writer who has championed underground soul and club sounds for nearly two decades, including on the Love High radio show.",
+   "tags": [
+    "Soul",
+    "Boogie funk",
+    "Club"
+   ],
+   "from": "Australia",
+   "page": "https://weoutherefestival.com/artist/alex-intas/",
+   "checked": "2026-12-01"
+  },
+  "tyson selassie": {
+   "name": "Tyson & Selassie",
+   "bio": "London singer and DJ TYSON, known for modern soul EPs Chaos and Sunsetters / Daybreakers, sharing the decks with Selassie.",
+   "tags": [
+    "Soul",
+    "R&B"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/tyson/",
+   "checked": "2026-12-01"
+  },
+  "marina yazmin lacey": {
+   "name": "Marina & Yazmin Lacey",
+   "bio": "London DJ and creative producer Marina, part of the Ladies Music Pub collective, going back to back with Yazmin Lacey.",
+   "tags": [
+    "Eclectic"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/marina/",
+   "checked": "2026-12-01"
+  },
+  "joe lye katie barber": {
+   "name": "Joe Lye & Katie Barber",
+   "bio": "Joe Lye has played party sets around London for a decade and runs the monthly DEETOUR night at XOYO; here with Katie Barber.",
+   "tags": [
+    "Party"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/joe-lye/",
+   "checked": "2026-12-01"
+  },
+  "mr disco kid": {
+   "name": "Mr. Disco Kid",
+   "bio": "DJ and vinyl dealer since his teens, known for digging out obscure, hard-to-find records.",
+   "tags": [
+    "House",
+    "Techno",
+    "Global"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/mr-disco-kid/",
+   "checked": "2026-12-01"
+  },
+  "guedra guedra": {
+   "name": "Guedra Guedra",
+   "bio": "DJ and producer fusing ancient tribal polyrhythms with dancefloor-focused music.",
+   "tags": [
+    "Polyrhythm",
+    "Dancefloor"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/guedra-guedra/",
+   "checked": "2026-12-01"
+  },
+  "kay suzuki": {
+   "name": "Kay Suzuki",
+   "bio": "London-based since 2004, he runs the Time Capsule reissue label for overlooked global music and leads the Tokyo Riddim Band.",
+   "tags": [
+    "Funk",
+    "Fusion",
+    "Reggae"
+   ],
+   "from": "Japan",
+   "page": "https://weoutherefestival.com/artist/kay-suzuki/",
+   "checked": "2026-12-01"
+  },
+  "dom servini": {
+   "name": "Dom Servini",
+   "bio": "London DJ and broadcaster who co-runs the Wah Wah 45s label and hosts Jazztronics on Jazz FM.",
+   "tags": [
+    "Afrobeat",
+    "Jazz",
+    "House"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/dom-servini/",
+   "checked": "2026-12-01"
+  },
+  "sarah love": {
+   "name": "Sarah Love",
+   "bio": "Veteran club DJ, broadcaster and journalist who has played over 30 countries and was the first woman to host a national hip hop show.",
+   "tags": [
+    "Hip hop",
+    "Club"
+   ],
+   "from": "UK",
+   "page": "https://weoutherefestival.com/artist/sarah-love/",
+   "checked": "2026-12-01"
+  },
+  "tara lily": {
+   "name": "Tara Lily (Shakti Jazz)",
+   "bio": "Artist blending East and West, mixing jazz, alt R&B, Indian classical and dance music with tabla, sitar and saxophone.",
+   "tags": [
+    "Jazz",
+    "Alt R&B",
+    "Indian classical"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/tara-lily/",
+   "checked": "2026-12-01"
+  },
+  "nina yamada": {
+   "name": "Nina Yamada",
+   "bio": "DJ who founded Jazzy Sport London, the international arm of the Japanese indie label, and whose UK trip hop set passed 500,000 views.",
+   "tags": [
+    "Deep house",
+    "Afrobeat",
+    "Jazz"
+   ],
+   "from": "Kamakura, Japan",
+   "page": "https://weoutherefestival.com/artist/nina-yamada/",
+   "checked": "2026-12-01"
+  },
+  "tomorrow s warriors big band": {
+   "name": "Tomorrow's Warriors Big Band",
+   "bio": "Sixteen-piece youth big band for players aged 14 to 25, mentored by trumpeter Axel Kaner-Lidstrom, which has played the Queen Elizabeth Hall.",
+   "tags": [
+    "Jazz",
+    "Big band"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/tomorrows-warriors-big-band/",
+   "checked": "2026-12-01"
+  },
+  "your brother s keeper": {
+   "name": "Your Brother's Keeper (w/ Gary Bartz)",
+   "bio": "Group born from a meeting at We Out Here 2018, pairing Jake Long and former Maisha members with saxophone great Gary Bartz on new spiritual jazz.",
+   "tags": [
+    "Jazz",
+    "Spiritual jazz"
+   ],
+   "from": "UK",
+   "page": "https://weoutherefestival.com/artist/your-brothers-keeper/",
+   "checked": "2026-12-01"
+  },
+  "brown excellence": {
+   "name": "Brown Excellence",
+   "bio": "Duo Zain Shah and Rishi Bagdai, weaving Persian disco, Detroit sounds, Indian vocals and tabla into live sets exploring their heritage.",
+   "tags": [
+    "House",
+    "Techno",
+    "Dubstep"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/brown-excellence/",
+   "checked": "2026-12-01"
+  },
+  "mithun": {
+   "name": "Mithun",
+   "bio": "DJ, presenter and curator exploring music shaped by migration, who has played Corsica Studios, EartH Hackney and Colour Factory.",
+   "tags": [
+    "Global"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/mithun/",
+   "checked": "2026-12-01"
+  },
+  "tomorrow s warriors youth ensemble": {
+   "name": "Tomorrow's Warriors Youth Ensemble",
+   "bio": "Six-piece of 15 to 19 year olds mentored by Denys Baptiste, Binker Golding, Sultan Stevenson and Gary Crosby, playing everything from bebop to fusion.",
+   "tags": [
+    "Jazz",
+    "Hard bop",
+    "Spiritual jazz"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/tomorrows-warriors-youth-ensemble/",
+   "checked": "2026-12-01"
+  },
+  "new gen jazz": {
+   "name": "New Gen Jazz",
+   "bio": "Ensemble born from New Generation Jazz's youth programme, spotlighting young southern talent with energetic, commissioned pieces.",
+   "tags": [
+    "Jazz"
+   ],
+   "from": "South of England",
+   "page": "https://weoutherefestival.com/artist/new-gen-jazz/",
+   "checked": "2026-12-01"
+  },
+  "another sunday afternoon at dingwalls with patrick forge friends": {
+   "name": "Another Sunday Afternoon at Dingwalls with Patrick Forge & friends",
+   "bio": "Patrick Forge recreates the Dingwalls Sunday sessions in Camden, where he DJed alongside Gilles Peterson in the late 80s and early 90s.",
+   "tags": [
+    "Jazz",
+    "Jazz dance",
+    "Soul"
+   ],
+   "from": "UK",
+   "page": "https://weoutherefestival.com/artist/patrick-forge/",
+   "checked": "2026-12-01"
+  },
+  "miss mash": {
+   "name": "Miss Mash",
+   "bio": "Bristol selector blending her Serbian heritage with Creole, Arabic disco and nu jazz, with a passion for lost Yugoslavian funk and soul.",
+   "tags": [
+    "Nu jazz",
+    "Reggae",
+    "Disco"
+   ],
+   "from": "Bristol",
+   "page": "https://weoutherefestival.com/artist/miss-mash/",
+   "checked": "2026-12-01"
+  },
+  "gena dj set ft liv e karriem riggins": {
+   "name": "GENA DJ set ft Liv.e & Karriem Riggins",
+   "bio": "A DJ set from GENA, the duo of drummer Karriem Riggins and singer Liv.e, whose debut album is The Pleasure Is Yours.",
+   "tags": [
+    "Jazz",
+    "Soul",
+    "Hip hop"
+   ],
+   "from": "Dallas and Detroit",
+   "page": "https://weoutherefestival.com/artist/gena/",
+   "checked": "2026-12-01"
+  },
+  "ruby savage": {
+   "name": "Ruby Savage",
+   "bio": "London DJ and former label manager at Gilles Peterson's Brownswood Recordings.",
+   "tags": [
+    "Eclectic"
+   ],
+   "from": "London",
+   "page": "https://weoutherefestival.com/artist/ruby-savage/",
+   "checked": "2026-12-01"
+  },
+  "macca": {
+   "name": "Macca",
+   "bio": "Liverpool DJ on NTS since 2015 and host of its Saturday breakfast show, playing folk, jazz, soul, Balearic, hip hop and house.",
+   "tags": [
+    "Folk",
+    "Jazz",
+    "House"
+   ],
+   "from": "Liverpool",
+   "page": "https://weoutherefestival.com/artist/macca/",
+   "checked": "2026-12-01"
   }
  }
 }
