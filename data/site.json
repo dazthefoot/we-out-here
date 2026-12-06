@@ -1,396 +1,447 @@
 {
- "generated": "2026-12-01T17:00:00Z",
+ "generated": "2026-12-06T22:30:00Z",
  "stories": [
   {
-   "id": "2026-11-30-gilles-peterson",
-   "name": "Gilles Peterson",
-   "type": "dj",
-   "week": "2026-11-30",
+   "id": "2026-12-07-amaro-freitas",
+   "name": "Amaro Freitas",
+   "type": "live",
+   "week": "2026-12-07",
    "order": 1,
-   "readMins": 4,
-   "headline": "The pirate who built a village",
-   "standfirst": "Before there was a field in Dorset, there was a teenager with an illegal transmitter and a box of jazz records.",
+   "readMins": 3,
+   "headline": "The pianist who practised on an imaginary keyboard",
+   "standfirst": "From a church band in Recife to a Latin Grammy, Amaro Freitas has turned the piano into a drum, a river and a forest.",
    "paras": [
-    "Every We Out Here story starts with one man's record bag. Gilles Peterson was born in Caen, in northern France, in 1964, and grew up in and around London. As a teenager he did what plenty of music-obsessed kids in that city did. He went pirate. He helped set up unlicensed transmitters and played jazz and soul on a station called Radio Invicta, for anyone who happened to find it on the dial.",
-    "That instinct, to find something brilliant and get it into as many ears as possible, has driven everything since. He moved from the pirates to the legal stations, first London's brand new Jazz FM when it launched in 1990, and then Kiss FM. The BBC hired him for Radio One in 1998. Since 2012 his three-hour Saturday afternoon show on 6 Music has become one of the station's best-loved programmes.",
-    "Along the way he started record labels the way other people start book clubs. Acid Jazz. Talkin' Loud. Then, in 2006, Brownswood Recordings, which is still his home today. He has put together more than a hundred compilations. In 2013 he even ran a radio station inside the video game Grand Theft Auto Five, and three years later that became Worldwide FM, a real station broadcasting to the world.",
-    "Here's where our festival comes in. In 2018 Brownswood released a compilation called We Out Here. It captured a moment, young London players like Shabaka Hutchings and Moses Boyd reshaping what British jazz could sound like. A year later the name jumped off the record sleeve and into a field. The first We Out Here took place in August 2019 at Abbots Ripton in Cambridgeshire, on the land that used to host Secret Garden Party. In 2023 it moved to its current home at Wimborne St Giles in Dorset.",
-    "He is also a talent spotter with a system. His Future Bubblers programme has given early support to artists who went on to fill tents at this very festival. Yazmin Lacey, whose story is also in this week's set, is one of them.",
-    "So when you're standing in a Dorset field in August, with legends and newcomers on stages a few minutes' walk apart, you're standing inside Gilles Peterson's record collection. The pirate built a village."
+    "Picture a fifteen-year-old in Recife, in the north-east of Brazil, watching a concert film of Chick Corea and feeling his mind being blown wide open. Amaro Freitas had no piano at home. So he practised on keys that weren't there, running patterns on an imaginary keyboard, until a local restaurant agreed to let him play its piano in the hours before it opened.",
+    "Music had found him early. His father led the band at their church, and when Amaro was around eleven or twelve, his dad moved him from the drums to the piano. He won a place at the city's music conservatory, but his family couldn't stretch to the bus fares, and he left after a few months. Instead he taught himself, soaking up whatever the working musicians of Recife could pass on, and paid for lessons by playing weddings and working shifts in a call centre.",
+    "By twenty-two he was the house pianist at a Recife jazz bar called Mingus, playing standards night after night. There he built a trio with bassist Jean Elton and drummer Hugo Medeiros, and between 2016 and 2021 they made three albums. The first, Sangue Negro, he paid for himself. The third, Sankofa, came out on Far Out, its title taken from an Adinkra symbol he spotted at an African market in Harlem in 2019, while he was in New York to play Dizzy's Club.",
+    "What makes Amaro different is the way he treats the instrument. His music runs on the rhythms of his home state, Pernambuco, the maracatu, frevo and baião, as much as on Coltrane, Parker and Monk. At one solo recital in Bergamo, in Italy, he prepared the piano as he played, slipping Amazonian seeds and clothes pegs among the strings so the keys rattled and buzzed like percussion.",
+    "That Amazon thread became his album Y'Y, released in 2024 on Psychic Hotline. It grew out of a 2020 trip to Manaus, where he met people from the Sateré-Mawé community, and the title is their word for water, or river. Shabaka Hutchings added flute, Jeff Parker guitar and Brandee Younger harp, with Hamid Drake on drums. The two had met at a festival in Skopje, where Drake greeted him with a hug. One track honours the great percussionist Naná Vasconcelos, and another, Gloriosa, is dedicated to his mother.",
+    "Now he's on a remarkable run. In November 2026 he won a Latin Grammy with the rapper Criolo and the singer Dino D'Santiago for their shared album Criolo, Amaro e Dino, a record that ties together Brazil, Portugal and Cape Verde. Accepting it, he dedicated the award to the north side of Recife. Then, at the start of December, he announced his next album, Feat'Fòònese, due on Psychic Hotline on the twenty-sixth of February, with guests including Ichiko Aoba, Lisa Fischer and the poet aja monet, who joins him on the first single, What Kind of World Do We Want?",
+    "So remember this name for next summer. Here is a pianist who learned on an imaginary keyboard and now makes a grand piano sound like a rainforest. Wherever he lands on a festival bill, draw a circle round it, and get to the field early."
    ],
    "facts": [
     {
-     "k": "Born",
-     "v": "Caen, France, 1964"
+     "k": "Home",
+     "v": "Recife, Pernambuco, Brazil"
     },
     {
-     "k": "Labels",
-     "v": "Acid Jazz, Talkin' Loud, Brownswood (2006)"
-    },
-    {
-     "k": "Radio",
-     "v": "BBC 6 Music, Saturdays since 2012"
-    },
-    {
-     "k": "Founded",
-     "v": "We Out Here, 2019"
-    }
-   ],
-   "atWoh": "In 2026 he opened Friday morning in The Bowl, hosted 'The Road To We Out Here' on the radio stage, and closed the festival late on Sunday at Rhythm Corner. If you only play one set this week, make it his.",
-   "listen": [
-    {
-     "label": "Live from We Out Here 2026 (Mixcloud)",
-     "url": "https://www.mixcloud.com/weoutherefestival/gilles-peterson-live-from-we-out-here-2026/"
-    }
-   ],
-   "sources": [
-    {
-     "label": "Wax Poetics: the origins of We Out Here",
-     "url": "https://magazine.waxpoetics.com/article/we-out-here-with-gilles-peterson-interview"
-    },
-    {
-     "label": "We Out Here: Gilles Peterson profile",
-     "url": "https://weoutherefestival.com/?p=5128"
-    },
-    {
-     "label": "Mixmag: the 2019 festival announcement",
-     "url": "https://mixmag.net/read/gilles-peterson-new-uk-festival-2019-news"
-    },
-    {
-     "label": "Wikipedia: Gilles Peterson",
-     "url": "https://en.wikipedia.org/wiki/Gilles_Peterson"
-    }
-   ],
-   "audio": "audio/2026-11-30-gilles-peterson.mp3",
-   "audioSecs": 166
-  },
-  {
-   "id": "2026-11-30-gary-bartz",
-   "name": "Gary Bartz",
-   "type": "live",
-   "week": "2026-11-30",
-   "order": 2,
-   "readMins": 4,
-   "headline": "The saxophonist who closed the circle",
-   "standfirst": "He headlined the very first We Out Here. Seven years later, at eighty-five, he came back to close it.",
-   "paras": [
-    "Gary Bartz was born in Baltimore in September 1940, and he didn't have to go looking for jazz. His parents ran a jazz nightclub, so the music, and the musicians, came to him. By the time he'd finished at the Juilliard School in New York, he was ready for the deep end.",
-    "And what a deep end it was. In 1964 he joined the band of drummer Max Roach and singer Abbey Lincoln. Then came Art Blakey's Jazz Messengers, then McCoy Tyner, along with time alongside Charles Mingus. These are the names that built modern jazz, and the young alto player from Baltimore was in the room with all of them.",
-    "Then, in 1970, Miles Davis called. Bartz joined Miles's electric band that summer and played with him in front of an enormous crowd at the Isle of Wight Festival. Later that year he was on stage for the run of shows at the Cellar Door club in Washington that fed into the album Live-Evil. His solos on that record are still passed around like treasure.",
-    "That same year, he started a band of his own and called it NTU Troop. Ntu is a Bantu word for essence, and the music lived up to the name. It mixed soul, funk, African folk music, hard bop and the avant-garde. Between 1970 and 1974 they made seven albums. One of them, I've Known Rivers, took its inspiration from the poetry of Langston Hughes. Hip-hop producers have been sampling those records ever since, which is one reason so many younger listeners know his sound without knowing his name.",
-    "The honours followed. A Grammy for his playing on McCoy Tyner's album Illuminations. Years spent teaching at the Oberlin Conservatory in Ohio. In 2024 he was named an NEA Jazz Master, the highest honour American jazz gives.",
-    "But he never stopped looking forward. He made records with the London band Maisha, and in 2026 they released Where Rivers Meet together, with the band now called Your Brother's Keeper. That's the thread that ties him to this festival. A man who stood next to Miles Davis, still playing with the young players Gilles Peterson champions, and still sounding like nobody else."
-   ],
-   "facts": [
-    {
-     "k": "Born",
-     "v": "Baltimore, 1940"
-    },
-    {
-     "k": "Played with",
-     "v": "Miles Davis, Max Roach, Art Blakey, McCoy Tyner"
-    },
-    {
-     "k": "Band",
-     "v": "NTU Troop, 1970 to 1974"
-    },
-    {
-     "k": "Honour",
-     "v": "NEA Jazz Master, 2024"
-    }
-   ],
-   "atWoh": "In 2026 he played twice: on Saturday in Brawnswood with Your Brother's Keeper, then on Sunday night he closed the Main Stage, seven years after headlining the first ever We Out Here.",
-   "listen": [
-    {
-     "label": "It Takes A Village with Gary Bartz (Worldwide FM)",
-     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-gary-bartz-04-06-26/"
-    }
-   ],
-   "sources": [
-    {
-     "label": "NEA: tribute to Gary Bartz",
-     "url": "https://Arts.gov/stories/video/nea-jazz-masters-tribute-gary-bartz"
-    },
-    {
-     "label": "Wikipedia: Gary Bartz",
-     "url": "https://en.wikipedia.org/wiki/Gary_Bartz"
-    },
-    {
-     "label": "Qobuz: Gary Bartz biography",
-     "url": "https://www.qobuz.com/ca-en/interpreter/gary-bartz/35195"
-    },
-    {
-     "label": "Qobuz: Where Rivers Meet note",
-     "url": "https://www.qobuz.com/es-es/interpreter/gary-bartz/35195"
-    }
-   ],
-   "audio": "audio/2026-11-30-gary-bartz.mp3",
-   "audioSecs": 158
-  },
-  {
-   "id": "2026-11-30-yazmin-lacey",
-   "name": "Yazmin Lacey",
-   "type": "live",
-   "week": "2026-11-30",
-   "order": 3,
-   "readMins": 4,
-   "headline": "The singer who said yes after one drink too many",
-   "standfirst": "She never planned to sing for a living. A night out in Nottingham changed that.",
-   "paras": [
-    "Yazmin Lacey grew up in east London, in a family full of music. She'd sing in the church choir now and then, and she loved the radio, but music as a career was never the plan. She moved to Nottingham to study drama and education, and ended up working in the charity sector, running a charity for young people.",
-    "Then, one night in her late twenties, after a few drinks, a friend talked her into singing. That was the spark. Another friend suggested she start recording her thoughts as voice notes on her phone, little musical diary entries, and before long those diary entries were turning into songs. She has said she probably wouldn't be making music at all if she hadn't moved to Nottingham.",
-    "The break came through Gilles Peterson's Future Bubblers programme, which supports new artists from outside the usual industry routes. From 2017 she released a run of EPs that sat somewhere between soul, jazz and reggae, sung in a voice that sounds like a friend telling you something true.",
-    "Her debut album, released in 2023, was called Voice Notes, and that title was literal. Every song on it started life as a voice memo, a hummed line or a conversation with her collaborators. Then in 2024 she turned up on Ezra Collective's God Gave Me Feet For Dancing, and a lot more people suddenly knew her name.",
-    "Her second album, Teal Dreams, followed in October 2025. She took the title from the painter Danielle Mckinney, whose pictures show Black women in quiet, solitary moments. One painting had a teal room, and at the time Yazmin was living in a teal room herself. The record leans further into her Caribbean roots. Her mother is from Antigua and her father from Bequia, and you can hear that reggae pulse running through it.",
-    "In March 2026 she played Electric Brixton, the biggest headline show of her career so far. That June came Sweetest Season, a new single produced by Ezra Collective's drummer Femi Koleoso. The friend who once had to be persuaded to sing is now one of the voices people travel to hear."
-   ],
-   "facts": [
-    {
-     "k": "From",
-     "v": "East London, made in Nottingham"
-    },
-    {
-     "k": "Debut album",
-     "v": "Voice Notes, 2023"
+     "k": "Trio albums",
+     "v": "Three, from Sangue Negro to Sankofa (2016 to 2021)"
     },
     {
      "k": "Latest album",
-     "v": "Teal Dreams, October 2025"
+     "v": "Y'Y, 2024 (Psychic Hotline)"
     },
     {
-     "k": "Big break",
-     "v": "Gilles Peterson's Future Bubblers"
+     "k": "Award",
+     "v": "Latin Grammy 2026, with Criolo and Dino D'Santiago"
+    },
+    {
+     "k": "Next",
+     "v": "Feat'Fòònese, due 26 February"
     }
    ],
-   "atWoh": "In 2026 she played twice: a Saturday night set with Marina in Brawnswood, then a Sunday evening slot on Lush Life as the sun went down.",
+   "atWoh": "In 2026 he opened the Main Stage at midday on the Saturday, and back in May he was the guest on Worldwide FM's It Takes A Village show in the run-up to the festival.",
    "listen": [
     {
-     "label": "News: Sweetest Season, produced by Femi Koleoso",
-     "url": "https://www.thelineofbestfit.com/news/yazmin-lacey-returns-with-femi-koleoso-produced-single-sweetest-season"
+     "label": "It Takes A Village with Amaro Freitas (Worldwide FM)",
+     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-amaro-freitas-21-05-26/"
     }
    ],
    "sources": [
     {
-     "label": "TIDAL: Finding Your Sound",
-     "url": "https://tidal.com/magazine/article/finding-your-sound-yazmin-lacey/1-97650"
+     "label": "We Out Here: Amaro Freitas",
+     "url": "https://weoutherefestival.com/artist/amaro-freitas/"
     },
     {
-     "label": "Time Out: her Nottingham city guide",
-     "url": "https://www.timeout.com/uk/news/soul-singer-yazmin-lacey-city-guide-nottingham-083023"
+     "label": "DownBeat: Amaro Freitas explores his Brazilian roots",
+     "url": "https://downbeat.com/news/detail/amaro-freitas-explores-his-brazilian-roots"
     },
     {
-     "label": "Spitfire Audio: on Voice Notes",
-     "url": "https://composer.spitfireaudio.com/en/articles/yazmin-lacey-on-celebrating-imperfections-on-debut-album-voice-notes-2"
+     "label": "TIDAL Magazine: Amaro Freitas lets go of himself",
+     "url": "https://tidal.com/magazine/article/amaro-freitas-lets-go-of-himself/1-95731"
     },
     {
-     "label": "Nataal: on Teal Dreams",
-     "url": "https://nataal.com/yazmin-lacey"
+     "label": "Folha de Pernambuco: Latin Grammy win",
+     "url": "https://www.folhape.com.br/cultura/amaro-freitas-leva-grammy-latino-por-album-com-criolo-e-dino/523973/"
     },
     {
-     "label": "The Line of Best Fit: Sweetest Season",
-     "url": "https://www.thelineofbestfit.com/news/yazmin-lacey-returns-with-femi-koleoso-produced-single-sweetest-season"
+     "label": "Crónica: Feat'Fòònese announced",
+     "url": "https://www.cronica.com.mx/escenario/2026/12/02/amaro-freitasanuncia-su-nuevo-album-featfoonese-cuando-estara-disponible/"
     }
    ],
-   "audio": "audio/2026-11-30-yazmin-lacey.mp3",
-   "audioSecs": 148
+   "audio": "audio/2026-12-07-amaro-freitas.mp3",
+   "audioSecs": 202
   },
   {
-   "id": "2026-11-30-shy-one",
-   "name": "Shy One",
+   "id": "2026-12-07-coco-maria",
+   "name": "Coco María",
    "type": "dj",
-   "week": "2026-11-30",
-   "order": 4,
-   "readMins": 4,
-   "headline": "Raised on pirate radio, writing London's love letter",
-   "standfirst": "Her new album opens with her mum talking about the radio. That's the whole story, really.",
+   "week": "2026-12-07",
+   "order": 2,
+   "readMins": 3,
+   "headline": "From a border town to the breakfast show",
+   "standfirst": "Coco María went from Saltillo to Berlin to London, and built Club Coco, a home for the Latin sound of now.",
    "paras": [
-    "Shy One's real name is Mali Larrington-Nelson, and she comes from Harrow, on the north-west edge of London. She grew up in a city where some of the most exciting music came from pirate stations, and pirate radio and soundsystem culture shaped her before any club did.",
-    "She started young. In her early teens, between about 2006 and 2009, she was making grime. Those tracks sat unreleased for more than a decade before they finally came out. As she grew, her ears kept widening: house music, hip-hop, jazz, and the broken beat sound that came out of west London. You can hear all of it in her radio shows on NTS, Rinse FM and Balamii, where Black British music sits right next to sounds from America, the Caribbean and Africa.",
-    "Her first album was called Bedknobs and Boomkicks. These days she fondly calls the title slightly cheesy, but it captured how free she felt making it. For years after that, she has said, there was pressure to make tracks that worked for DJs and clubs, and not much else.",
-    "Then, in March 2026, came Mali. She named her second album after herself, and it plays like a love letter to London and to the history of Black British electronic music. It opens with a recording of her mother, Dianne, talking about sitting by the radio to stay connected to the scene she loved. The album moves from house to jazz to breakbeat, with guests including Steve Spacek and the poet James Massiah. It came out on Touching Bass, the label run by the DJs Errol and Alex Rita, and its first vinyl pressing sold out within weeks.",
-    "That's the thing about Shy One. Whether she's behind the decks or in the studio, she's always pointing back at the people and places that made her. And she's very good at making a tent full of strangers feel like they grew up on the same pirate station."
+    "Coco María's story starts in Saltillo, an industrial city in northern Mexico, not far from the Texas border. Her real name is Ana Lucía, and she grew up in a musical family. Her father, an engineer who played guitar, bought her a little guitar when she was five, and she played at family parties and school events until she was nine. She's been collecting music since she was a child.",
+    "As a teenager she moved to a freer school, and a trip to France opened her ears to nu jazz, Manu Chao and the Buena Vista Social Club. Back home she volunteered at a shelter for migrants near the border. The people she met there nudged her towards Berlin, where she worked at the famous Tacheles art squat and found her way to a Latin bar called Café Zapata, making friends with the DJs and learning how a good party really runs.",
+    "Visa rules then took her to London, and that's where the records began to pile up. Friends took her to record fairs and markets, and one early find, a forgotten single by a British band she'd never heard of, bought for fifty pence, gave her the bug for chasing music the world had overlooked. She started DJing, opening for friends' bands, and fell back in love with cumbia, helped along by the compilation Roots of Chicha.",
+    "Radio came almost by accident. A guest slot at a charity event in London led Worldwide FM to offer her a monthly show called Club Coco. During lockdown it became a weekly morning programme, which she has said gave her days some shape and a real bond with listeners. Today it's Breakfast Club Coco, and a set at Gilles Peterson's Worldwide Festival in France was, in her telling, a turning point.",
+    "Club Coco grew into much more than a show. With the Geneva label Bongo Joe she released a 2021 compilation of contemporary bands reworking older Latin sounds, followed in 2023 by Club Coco Ahora, The Latin Sound of Now. She now runs Club Coco as her own label, and her takeovers have travelled from Pickle Factory in London and Body and Soul in Ireland to North Sea Jazz, Flow in Finland, Potato Head in Bali and Dekmantel Selectors in Croatia. After another spell in Berlin, she moved to Amsterdam during the pandemic, and in 2020 she presented Who's There?, a short film about the city's record shops for The Vinyl Factory.",
+    "What you get from a Coco María set is joy with deep roots: samba, cumbia, Caribbean rarities and fresh electronic Latin music, all moving as one. Tune in to her breakfast show on Worldwide FM, and keep an eye out for her name when the We Out Here bill drops."
    ],
    "facts": [
     {
-     "k": "Real name",
-     "v": "Mali Larrington-Nelson"
-    },
-    {
      "k": "From",
-     "v": "Harrow, London"
-    },
-    {
-     "k": "New album",
-     "v": "Mali, March 2026 (Touching Bass)"
+     "v": "Saltillo, Mexico"
     },
     {
      "k": "Radio",
-     "v": "NTS, Rinse FM, Balamii"
+     "v": "Breakfast Club Coco, Worldwide FM"
+    },
+    {
+     "k": "Compilations",
+     "v": "Club Coco (2021), Club Coco ¡Ahora! (2023)"
+    },
+    {
+     "k": "Label",
+     "v": "Club Coco"
     }
    ],
-   "atWoh": "In 2026 she played three times: an after-midnight set in Love Dancin' on the Thursday, Saturday afternoon in The Bowl, and Sunday in the Lemon Lounge. Errol and Alex Rita, who released Mali, played Love Dancin' on the Friday too.",
+   "atWoh": "In 2026 she played twice: a Saturday afternoon set in the Lemon Lounge, then a two-hour Sunday session at the Beat Hotel.",
    "listen": [
     {
-     "label": "Shy One on Bleep (Mali and earlier releases)",
-     "url": "https://bleep.com/artist/19656-shy-one"
+     "label": "Breakfast Club Coco, 24 Nov 2026 (Worldwide FM)",
+     "url": "https://www.mixcloud.com/worldwidefm/breakfast-club-coco-coco-maria-24-11-26/"
     }
    ],
    "sources": [
     {
-     "label": "DJ Mag: Recognise, Shy One",
-     "url": "https://djmag.com/features/recognise-118-shy-one"
+     "label": "We Out Here: Coco María",
+     "url": "https://weoutherefestival.com/artist/coco-maria/"
     },
     {
-     "label": "Clash: review of Mali",
-     "url": "https://www.clashmusic.com/reviews/shy-one-mali/"
+     "label": "The Vinyl Factory: Meet the selectors, Coco María",
+     "url": "https://www.thevinylfactory.com/features/meet-the-selectors-coco-maria"
     },
     {
-     "label": "Clash: Full Circle interview",
-     "url": "https://www.clashmusic.com/?p=448139"
-    },
-    {
-     "label": "Test Pressing: review of Mali",
-     "url": "https://testpressing.org/review/shy-one-mali"
-    },
-    {
-     "label": "The SHFL: Bedknobs & Boomkicks",
-     "url": "https://theshfl.com/album/Bedknobs-and-Boomkicks"
+     "label": "Wax Poetics: Coco María",
+     "url": "https://magazine.waxpoetics.com/article/coco-maria"
     }
    ],
-   "audio": "audio/2026-11-30-shy-one.mp3",
-   "audioSecs": 139
+   "audio": "audio/2026-12-07-coco-maria.mp3",
+   "audioSecs": 170
   },
   {
-   "id": "2026-11-30-momoko-gill",
-   "name": "Momoko Gill",
+   "id": "2026-12-07-arthur-verocai",
+   "name": "Arthur Verocai",
    "type": "live",
-   "week": "2026-11-30",
-   "order": 5,
-   "readMins": 4,
-   "headline": "The drummer who found her own voice",
-   "standfirst": "In a loud, musical family, she picked up the drums so she could be heard. Now she's the one everyone is listening to.",
+   "week": "2026-12-07",
+   "order": 3,
+   "readMins": 3,
+   "headline": "The record that took thirty years to land",
+   "standfirst": "Arthur Verocai's 1972 album flopped so badly he stopped making his own music. Then the crate diggers found it.",
    "paras": [
-    "Momoko Gill grew up in Japan, with time in the United States too, in a house full of music. Her uncle played ragtime piano. Her brother played guitar. Her mother sang. So she went for the drums, partly so she could make herself heard. She taught herself. Music wasn't her only passion, either: as a teenager in Japan she went on a basketball tour of Australia.",
-    "She came to London to study anthropology, and became part of the city's experimental music scene. For years she was what other musicians call a musician's musician: the drummer, the keyboard player, the backing vocalist, the person you call when you want the record to feel alive. She worked with Tirzah, Coby Sey, Alabaster DePlume and Nadeem Din-Gabisi, and toured widely behind other people's names.",
-    "Then came Matthew Herbert, the electronic producer known for turning everyday sounds into music. The two started working together in 2024 with a song called Fallen, and in June 2025 they released a full album, Clay. It used all kinds of found sounds, from Japanese kotos to bouncing basketballs, and critics loved it. Plenty of people discovered her through that record.",
-    "What most of them didn't know was that she'd already largely finished an album of her own. Momoko came out on Strut Records in February 2026. She recorded it at Total Refreshment Centre in London, Herbert mixed it, and it was mastered at Abbey Road. The music moves between jazz, soul and electronics, and it's soft but never weak. One of its songs, When Palestine Is Free, became something of an anthem. The music service Qobuz gave it its Qobuzissime award, which it hands to debuts it thinks are special.",
-    "She toured the record through 2026, including dates in Europe in the autumn. The kid behind the drum kit, making sure she was heard over the family, has become one of the most interesting voices in London music."
+    "In 1972 a young arranger from Rio de Janeiro made exactly the record he wanted. Arthur Verocai insisted on full creative control. He wrote the music, played guitar, sang, and gathered a band of serious players, among them saxophonist Paulo Moura and drummers Robertinho Silva and Pascoal Meirelles. He called the sound samba mixed with soul. Then the album came out on the Continental label, and almost nobody noticed.",
+    "Verocai, born in Rio in 1945, had actually trained as a civil engineer, graduating in 1968. But music pulled harder. Working under Roberto Menescal, he wrote arrangements for some of the biggest names in Brazilian music, including Jorge Ben, Gal Costa, Elis Regina, Ivan Lins and Marcos Valle. His own album was meant to be his statement. Instead, critics ignored it, the label barely promoted it, and it sold very few copies. Bruised, he stopped making his own records for around thirty years, and earned his living arranging advertising jingles.",
+    "Meanwhile the record was quietly turning into a legend. Copies drifted into collectors' crates in Britain and America, and in the 2000s hip hop producers started listening closely. MF Doom built Orris Root Powder around Na Boca Do Sol in 2005. Little Brother flipped Caboclo the same year. Ludacris, Action Bronson and Curren$y followed. Madlib has said he could listen to it every day, and original pressings now sell for thousands.",
+    "Rather than resent the samples, Verocai has said he's grateful, because those producers made his work known all over again. In 2009 he finally played the album live, with a thirty-piece orchestra at the Luckman Theater in Los Angeles. That night became the live album Timeless, and it opened a second career. He'd already released Saudade Demais in 2002 and Encore on Far Out Recordings in 2007, and in 2016 came No Voo do Urubu.",
+    "A new generation came looking for him too. He wrote arrangements for BadBadNotGood's Talk Memory and for Hiatus Kaiyote's Get Sun, both in 2021, worked with Gal Costa again that same year, and in 2024 arranged for the Japanese singer Reina Kawamura.",
+    "The 1972 album itself is short, ten songs in barely half an hour, with lyrics by his friend Vitor Martins, and its credits also include Toninho Horta, Carlos Dafé and Paulinho da Costa. AllMusic later praised the way it fuses Brazilian tropicália with American funk, and it is that blend, lush and loose at the same time, that kept drawing the diggers back.",
+    "This summer he brought the album to Europe with the thirty-piece Nu Civilisation Orchestra. On the nineteenth of August they filled the Grand Hall of the Elbphilharmonie in Hamburg, and a few days later they were playing in a field in Dorset. That's the arc of Arthur Verocai: a record the world missed, found again by people who dig. Which, when you think about it, is exactly what We Out Here is all about."
    ],
    "facts": [
     {
-     "k": "Raised in",
-     "v": "Japan and the US, now London"
+     "k": "Born",
+     "v": "Rio de Janeiro, 1945"
     },
     {
-     "k": "Plays",
-     "v": "Drums, keys, vocals, production"
+     "k": "Debut",
+     "v": "Arthur Verocai, 1972 (Continental)"
     },
     {
-     "k": "With Herbert",
-     "v": "Clay, June 2025"
+     "k": "Sampled by",
+     "v": "MF Doom, Little Brother, Ludacris"
     },
     {
-     "k": "Solo debut",
-     "v": "Momoko, February 2026 (Strut)"
+     "k": "Arranged for",
+     "v": "Jorge Ben, Gal Costa, Elis Regina, BadBadNotGood"
     }
    ],
-   "atWoh": "In 2026 she played her own set on the Main Stage on Saturday afternoon, then joined Matthew Herbert as Herbert & Momoko on the Lush Life stage on Sunday. Herbert also played his own set in Brawnswood on the Friday night.",
+   "atWoh": "In 2026 he played the Main Stage on Saturday evening with the Nu Civilisation Orchestra, days after their concert at Hamburg's Elbphilharmonie.",
+   "listen": [],
+   "sources": [
+    {
+     "label": "Wikipedia: Arthur Verocai",
+     "url": "https://en.wikipedia.org/wiki/Arthur_Verocai"
+    },
+    {
+     "label": "Wikipedia: Arthur Verocai (album)",
+     "url": "https://en.wikipedia.org/wiki/Arthur_Verocai_(album)"
+    },
+    {
+     "label": "HHV Mag: Why Brazilian music would be different without Arthur Verocai",
+     "url": "https://www.hhv-mag.com/feature/wieso-die-brasilianische-musik-ohne-arthur-verocai-eine-andere-waere/?lang=en"
+    },
+    {
+     "label": "HHV Mag: Verocai and Nu Civilisation Orchestra at the Elbphilharmonie",
+     "url": "https://www.hhv-mag.com/news/arthur-verocai-nu-civilisation-orchestra-brasilianische-legende-kommt-in-die-elbphilharmonie/?lang=en"
+    }
+   ],
+   "audio": "audio/2026-12-07-arthur-verocai.mp3",
+   "audioSecs": 200
+  },
+  {
+   "id": "2026-12-07-da-lata",
+   "name": "Da Lata",
+   "type": "live",
+   "week": "2026-12-07",
+   "order": 4,
+   "readMins": 3,
+   "headline": "Brazilian beats from a Camden dancefloor",
+   "standfirst": "Born out of the jazz dance scene Gilles Peterson helped build, Da Lata has been remaking Brazilian music in London for a quarter of a century.",
+   "paras": [
+    "To understand Da Lata, start in Camden in the late 1980s. At Dingwalls, two young DJs were playing jazz to a room full of dancers: Gilles Peterson and Patrick Forge. Forge, who was born in Ipswich, had worked behind the counter at Reckless Records, written for the magazine Soul Underground and become a voice on Kiss FM, where his late-night Sunday show The Cosmic Jam went out. Of the two, he leaned harder into Latin jazz and Brazilian sounds.",
+    "In the early nineties Forge was making music with the multi-instrumentalist Chris Franck in a group called Batu, alongside the Brazilian singer Liliana Chachian and the percussionist Oli Savill. Out of that came Da Lata. A track called Pra Manha, recorded in 1998, caught the ear of Chris Blackwell and won them a deal with his label, Palm Pictures.",
+    "Their debut, Songs From The Tin, arrived in 2000, with Chachian on vocals and Savill on percussion. Three years later Serious widened the map towards Afrobeat, with guests including Baaba Maal and the singer Jhelisa. Their take on Edu Lobo's Ponteio became a cult favourite with house and jazz dance crowds, especially in Japan and New York, and they remixed everyone from Femi Kuti to Bebel Gilberto and Sly and Robbie.",
+    "Over time Forge stepped further back and Franck became the main creative engine, writing, producing and playing guitar, bass, keys and percussion. The line-up changes with every record, pulling in musicians from all over the world. A cover of The Jam's Going Underground, sung by Floetic Lara, came out at the end of 2012, the album Fabiola followed on Agogo Records in 2013, and Birds, mixing samba, tropicália and Ethio-jazz, arrived in 2019.",
+    "Forge, meanwhile, never stopped digging. In 1996 he co-compiled Rebirth of Cool Six, he carried his radio show from Kiss on to Mi-Soul, and later hosted a monthly show on NTS. His Brazilian Love Affair and Sunday Afternoon at Dingwalls sets keep the old club spirit alive, and his selections can still surprise you, wandering from Latin jazz to Crosby, Stills and Nash or Pentangle.",
+    "Last year brought Edge of Blue, released in October 2025 on their own Da Lata Music. It's a warm, soulful record with guests including Sukirti Uikey, Bembé Segué, Finn Peters and Adriana Vasques, and PopMatters heard it as some of the most refined work of their career, a quarter of a century after Songs From The Tin.",
+    "There's something fitting about Da Lata opening the Main Stage on a Sunday at We Out Here. It's the sound of those Dingwalls afternoons, grown up and still dancing. If you missed them this year, find Ponteio, turn it up, and make sure you're at the front next time."
+   ],
+   "facts": [
+    {
+     "k": "Formed",
+     "v": "London, 1990s, by Chris Franck and Patrick Forge"
+    },
+    {
+     "k": "Debut",
+     "v": "Songs From The Tin, 2000 (Palm Pictures)"
+    },
+    {
+     "k": "Latest",
+     "v": "Edge of Blue, 2025"
+    },
+    {
+     "k": "Signature tune",
+     "v": "Ponteio, an Edu Lobo cover"
+    }
+   ],
+   "atWoh": "In 2026 Da Lata opened the Main Stage at midday on the Sunday.",
    "listen": [
     {
-     "label": "Momoko on Bandcamp",
-     "url": "https://momokogill.bandcamp.com"
+     "label": "Patrick Forge: Da Bossa (Mixcloud)",
+     "url": "https://www.mixcloud.com/patrickforge5/da-bossa/"
     }
    ],
    "sources": [
     {
-     "label": "Cafe OTO: artist biography",
-     "url": "https://www.cafeoto.co.uk/artists/momoko-gill/"
+     "label": "Wikipedia: Da Lata",
+     "url": "https://en.wikipedia.org/wiki/Da_Lata"
     },
     {
-     "label": "HHV Mag: an uprising against the beat",
-     "url": "https://www.hhv-mag.com/feature/momoko-gill-an-uprising-against-the-beat/?lang=en"
+     "label": "Wikipedia: Patrick Forge",
+     "url": "https://en.wikipedia.org/wiki/Patrick_Forge"
     },
     {
-     "label": "RRR: interview with Anthony Carew",
-     "url": "https://www.rrr.org.au/on-demand/segments/the-international-pop-underground-momoko-gill-on-her-collaboration-with-matthew-herbert-gorgeous-debut-solo-lp-momoko"
+     "label": "PopMatters: Da Lata, Edge of Blue",
+     "url": "https://www.popmatters.com/da-lata-edge-of-blue"
     },
     {
-     "label": "Matthew Herbert Bandcamp: Clay",
-     "url": "https://matthewherbert.bandcamp.com/album/clay"
+     "label": "Bandcamp Daily: Da Lata, Birds",
+     "url": "https://daily.bandcamp.com/da-lata-birds-review"
     },
     {
-     "label": "Reflektor: November 2026 show",
-     "url": "https://reflektor.be/en/concert/momoko-gill/"
+     "label": "Patrick Forge on Mixcloud",
+     "url": "https://www.mixcloud.com/patrickforge5/"
     }
    ],
-   "audio": "audio/2026-11-30-momoko-gill.mp3",
-   "audioSecs": 142
+   "audio": "audio/2026-12-07-da-lata.mp3",
+   "audioSecs": 179
+  },
+  {
+   "id": "2026-12-07-ana-frango-eletrico",
+   "name": "Ana Frango Elétrico",
+   "type": "live",
+   "week": "2026-12-07",
+   "order": 5,
+   "readMins": 3,
+   "headline": "The electric chicken from Rio",
+   "standfirst": "Singer, producer, poet and painter, Ana Frango Elétrico makes Brazilian pop that sounds like a perfect late-night dream.",
+   "paras": [
+    "Start with the name, because everyone does. Ana Faria Fainguelernt, born in Rio de Janeiro in December 1997, borrowed it from their grandfather. At school, his classmates couldn't manage his Russian surname, so they gave him a nickname instead: Frango Elétrico, the electric chicken. Ana first used it at a school-occupation protest in Rio in 2016, and it stuck.",
+    "Ana picked up the guitar at ten, played in a high school band called Almoço Nu, and went on to study fine art at the Federal University of Rio de Janeiro. That visual streak never went away. In 2021 they published Escoliose, a book of poems, prints and illustrations gathered over four years.",
+    "The debut album, Mormaço Queima, arrived in 2018 with a post-punk edge. A year later Little Electric Chicken Heart, co-produced with Martin Scian, won an APCA award in Brazil and a Latin Grammy nomination. Around then Ana fell for the studio itself. They've said that recording and building an album is their favourite part of being a musician, and during lockdown they set up gear at home and produced their own singles.",
+    "Their ears stay wide open. Ana has said that Ava Rocha's second album taught them to listen harder to bass, percussion and the layers in a mix, and at one point they planned to record an album in about a week at Electric Lady Studios in New York, all analogue gear, with muted horns, flute and organ.",
+    "That studio brain made Ana a sought-after producer for friends, including the debut album by Sophia Chablau e Uma Enorme Perda de Tempo and Bala Desejo's Sim Sim Sim, which brought Ana a Latin Grammy as co-producer in 2022. Ask about influences and you get a wonderful list: Jorge Ben, Rita Lee, Os Mutantes and Johnny Alf, alongside Burt Bacharach, Quincy Jones and Blossom Dearie. Ana isn't keen on being filed under MPB, and likes music that's hard to pin down.",
+    "Then came the breakthrough. Me Chama de Gato Que Eu Sou Sua, released in 2023 on Risco in Brazil and Mr Bongo in the UK, is a glossy, funky, lovestruck record that took the APCA prize for album of the year and another Latin Grammy nomination. In 2024 the band played sold-out shows in eleven countries across three continents. To close that chapter, Ana teamed up with the bossa nova great Marcos Valle on two 2025 singles: A Sua Diversão, and a duet on Valle's own 1973 song Não Tem Nada Não, which even slips in a nod to Crystal Waters' Gypsy Woman.",
+    "If you were at We Out Here this year, you might have caught Ana twice on the Sunday. If you weren't, put the Gato album on, picture a Rio sunset and a full band locked in, and start planning for August."
+   ],
+   "facts": [
+    {
+     "k": "Born",
+     "v": "Rio de Janeiro, 1997"
+    },
+    {
+     "k": "Breakthrough",
+     "v": "Me Chama de Gato Que Eu Sou Sua, 2023"
+    },
+    {
+     "k": "Labels",
+     "v": "Risco, Mr Bongo, Psychic Hotline"
+    },
+    {
+     "k": "Latin Grammy",
+     "v": "Co-producer of Bala Desejo, 2022"
+    }
+   ],
+   "atWoh": "In 2026 Ana played twice on the Sunday: a late-afternoon slot on the Main Stage, then an evening set in Brawnswood.",
+   "listen": [],
+   "sources": [
+    {
+     "label": "Wikipedia: Ana Frango Elétrico",
+     "url": "https://en.wikipedia.org/wiki/Ana_Frango_El%C3%A9trico"
+    },
+    {
+     "label": "Psychic Hotline: new 7-inch with Marcos Valle",
+     "url": "https://psychic-hotline.net/journal/ana-frango-eletrico-unveils-new-7-collaboration-with-brazilian-legend-marcos-valle"
+    },
+    {
+     "label": "HHV Mag: A Sua Diversão review",
+     "url": "https://www.hhv-mag.com/review/ana-frango-eletrico-a-sua-diversao-nao-tem-nada-nao/?lang=en"
+    },
+    {
+     "label": "Sounds and Colours: A creative island",
+     "url": "https://soundsandcolours.com/articles/brazil/a-creative-island-rios-wunderkind-ana-frango-eletrico-talks-studios-sex-and-saudade-59084/"
+    }
+   ],
+   "audio": "audio/2026-12-07-ana-frango-eletrico.mp3",
+   "audioSecs": 186
   }
  ],
  "storyMeta": {
   "startWeek": "2026-11-30",
   "perWeek": 5,
   "themes": {
-   "2026-11-30": "Roots of the village"
+   "2026-11-30": "Roots of the village",
+   "2026-12-07": "Brazil and beyond"
   },
   "featured": [
    "Gilles Peterson",
    "Gary Bartz",
    "Yazmin Lacey",
    "Shy One",
-   "Momoko Gill"
+   "Momoko Gill",
+   "Amaro Freitas",
+   "Coco María",
+   "Arthur Verocai",
+   "Da Lata",
+   "Ana Frango Elétrico"
   ]
  },
  "scout": {
-  "lastRun": "2026-11-30T21:40:00Z",
-  "week": "2026-11-30",
-  "summary": "Starter pack: ten sets from the 2026 edition and this week's first five stories."
+  "lastRun": "2026-12-06T22:30:00Z",
+  "week": "2026-12-07",
+  "summary": "Brazil and beyond: stories on Amaro Freitas, Coco María, Arthur Verocai, Da Lata and Ana Frango Elétrico; 9 new mixes, a big Spotify push and nine new act profiles.",
+  "acts_skipped": {
+   "Rroxymore": "2026-12-06",
+   "Greentea Selecta": "2026-12-06",
+   "Alex Kassian": "2026-12-06",
+   "Mafe Maracuyeah": "2026-12-06",
+   "Nathaniel Taberner": "2026-12-06"
+  }
  },
  "buzz": {
-  "week": "2026-11-30",
+  "week": "2026-12-07",
+  "updated": "2026-12-06T22:30:00Z",
   "items": [
    {
-    "name": "Shy One",
-    "type": "dj",
+    "name": "Amaro Freitas",
+    "type": "live",
     "level": "hot",
     "rank": 1,
-    "why": "Her debut album Mali came out on Touching Bass in March. She played three sets at We Out Here 2026, and is a strong bet to return.",
-    "url": "https://bleep.com/artist/19656-shy-one",
-    "linkLabel": "Mali on Bleep"
+    "why": "Won a Latin Grammy in November with Criolo and Dino D'Santiago, then announced a new album, Feat'Fòònese, due in February on Psychic Hotline.",
+    "url": "https://www.folhape.com.br/cultura/amaro-freitas-leva-grammy-latino-por-album-com-criolo-e-dino/523973/",
+    "linkLabel": "Latin Grammy win"
    },
    {
     "name": "Momoko Gill",
     "type": "live",
     "level": "hot",
     "rank": 2,
-    "why": "Her solo debut Momoko (Strut) landed in February and won a Qobuzissime award, after last year's Clay album with Matthew Herbert. She's been touring Europe this autumn.",
+    "why": "A deluxe edition of her debut album Momoko landed on 4 November, following the Qobuzissime-winning original.",
     "url": "https://momokogill.bandcamp.com",
     "linkLabel": "Momoko on Bandcamp"
    },
    {
-    "name": "Yazmin Lacey",
+    "name": "aja monet",
     "type": "live",
     "level": "rising",
     "rank": 3,
-    "why": "New single Sweetest Season was produced by Ezra Collective's Femi Koleoso. It follows her Teal Dreams album and her biggest headline show yet at Electric Brixton.",
-    "url": "https://www.thelineofbestfit.com/news/yazmin-lacey-returns-with-femi-koleoso-produced-single-sweetest-season",
-    "linkLabel": "Line of Best Fit"
+    "why": "The poet fronts What Kind of World Do We Want?, the lead single from Amaro Freitas's new album, months after her Lush Life set at We Out Here.",
+    "url": "https://www.cronica.com.mx/escenario/2026/12/02/amaro-freitasanuncia-su-nuevo-album-featfoonese-cuando-estara-disponible/",
+    "linkLabel": "New album news"
    },
    {
-    "name": "Cleo Reed",
+    "name": "corto.alto",
     "type": "live",
     "level": "rising",
     "rank": 4,
-    "why": "A busy 2026: a US tour with a Big Ears Festival slot, then dates in Europe in the autumn. Her live show is built for a tent at dusk.",
-    "url": "https://www.setlist.fm/setlists/cleo-reed-73fa52f9.html",
-    "linkLabel": "Recent setlists"
+    "why": "Ninja Tune single THIEF mixed strings, breakbeats and Jersey club, and his biggest UK and EU headline tour runs into 2027 with a Barrowland homecoming.",
+    "url": "https://www.skiddle.com/news/all/cortoalto-shares-new-breakbeat-nu-jazz-banger-THIEF-alongside-biggest-headline-tour-yet/61655/",
+    "linkLabel": "Skiddle"
+   },
+   {
+    "name": "Shy One",
+    "type": "dj",
+    "level": "steady",
+    "rank": 5,
+    "why": "Her weekly Soup To Nuts show on NTS keeps rolling, with new episodes every Wednesday through November.",
+    "url": "https://www.nts.live/shows/soup-to-nuts-shy-one/episodes/soup-to-nuts-shy-one-25th-november-2026",
+    "linkLabel": "Latest NTS show"
+   },
+   {
+    "name": "Coco María",
+    "type": "dj",
+    "level": "steady",
+    "rank": 6,
+    "why": "Breakfast Club Coco is a fixture on Worldwide FM, and her Club Coco label keeps championing the Latin sound of now.",
+    "url": "https://www.mixcloud.com/worldwidefm/breakfast-club-coco-coco-maria-24-11-26/",
+    "linkLabel": "Breakfast Club Coco"
+   },
+   {
+    "name": "Thundercat",
+    "type": "live",
+    "level": "steady",
+    "rank": 7,
+    "why": "His Distracted AF tour has been crossing North America since October, finishing in Austin on 11 December.",
+    "url": "https://relix.com/news/detail/thundercat-confirms-the-distracted-af-tour",
+    "linkLabel": "Relix"
+   },
+   {
+    "name": "Lefto Early Bird",
+    "type": "dj",
+    "level": "steady",
+    "rank": 8,
+    "why": "The Brussels selector's Think Outside The Kiosk sessions on Kiosk Radio are as reliable as ever, with a fresh one on 22 November.",
+    "url": "https://soundcloud.com/kioskradio/think-outside-the-871641831",
+    "linkLabel": "Kiosk Radio session"
+   },
+   {
+    "name": "Yazmin Lacey",
+    "type": "live",
+    "level": "steady",
+    "rank": 9,
+    "why": "Sweetest Season, produced by Ezra Collective's Femi Koleoso, has kept her name in the mix since the summer.",
+    "url": "https://www.thelineofbestfit.com/news/yazmin-lacey-returns-with-femi-koleoso-produced-single-sweetest-season",
+    "linkLabel": "Line of Best Fit"
    },
    {
     "name": "Sarah Tandy",
     "type": "live",
     "level": "tip",
-    "rank": 5,
-    "why": "This London pianist self-released her debut album Delicious Capricious in October, mixing jazz with funk, grime and trip hop. She's not on a We Out Here bill yet, but she fits the festival perfectly.",
+    "rank": 10,
+    "why": "The London pianist's self-released debut Delicious Capricious arrived in October, mixing jazz with funk, grime and trip hop. Not booked yet, but made for the Big Top.",
     "url": "https://jazzjournal.co.uk/2026/11/10/new-releases-october-november-2026-t-y/",
     "linkLabel": "Jazz Journal"
    }
@@ -406,7 +457,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/gilles-peterson-w-munir-hossn-26-11-26/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "WOH '26 set",
@@ -418,7 +469,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/jamz-supernova-live-from-woh-26/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "WOH '26 set",
@@ -430,7 +481,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/colleen-cosmo-murphy-live-at-woh26/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "WOH '26 set",
@@ -442,7 +493,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/the-mighty-zaf-live-from-woh26/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "WOH '26 set",
@@ -453,8 +504,8 @@
   "poly ritmo": [
    {
     "label": "▶ Mix",
-    "url": "https://www.mixcloud.com/weoutherefestival/poly-ritmo-live-at-woh26/",
-    "checked": "2026-12-01"
+    "url": "https://www.mixcloud.com/worldwidefm/let-the-sunshine-in-poly-ritmo-02-12-26/",
+    "checked": "2026-12-06"
    },
    {
     "label": "WOH '26 set",
@@ -471,7 +522,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-gary-bartz-04-06-26/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "Spotify (NTU Troop)",
@@ -493,7 +544,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-sampa-the-great-26-06-26/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "Worldwide FM show",
@@ -505,7 +556,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-plumm-09-07-26/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "Worldwide FM show",
@@ -517,7 +568,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-red-city-solidarity-disco-refugee-week-2026-18-06-26/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "Worldwide FM show",
@@ -527,9 +578,19 @@
   ],
   "amaro freitas": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/3Y37ixG7KDgDqxSE6PL679",
+    "checked": "2026-12-06"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/amaro-freitas/1174719296",
+    "checked": "2026-12-06"
+   },
+   {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-amaro-freitas-21-05-26/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "Worldwide FM show",
@@ -539,9 +600,19 @@
   ],
   "shy one": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/2rVrgKwvQKGHe9wPjvpsDa",
+    "checked": "2026-12-06"
+   },
+   {
     "label": "Apple Music",
     "url": "https://music.apple.com/us/artist/shy-one/29056997",
     "checked": "2026-11-30"
+   },
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/soup-to-nuts-shy-one/episodes/soup-to-nuts-shy-one-25th-november-2026",
+    "checked": "2026-12-06"
    },
    {
     "label": "Mali on Bleep",
@@ -604,14 +675,14 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/luke-una-live-from-we-out-here-2025/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "pariah": [
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/pariah-05-11-2026-2100",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "SoundCloud",
@@ -623,7 +694,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/alexander-nut/episodes/alexander-nut-21st-november-2026",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "Mixcloud",
@@ -640,14 +711,14 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/sohoradio/kate-hutchinson-feat-daniel-avery-06032026/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "bradley zero": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/NTSRadio/bradley-zero-presents-rhythm-section-4th-march-2026/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "Mixcloud",
@@ -659,28 +730,28 @@
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/critical-music/ivy-lab-x-kasra-drum-bass-mini-mix-april-2025",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "tama sumo lakuti": [
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/dkmntl/dekmantel-mix-497-lakuti-tama-sumo",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "josey rebelle": [
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/josey-rebelle-24-04-2023-1500",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "palms trax": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/palmstrax/bbc-radio-1-essential-mix-13o118/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "SoundCloud",
@@ -692,7 +763,7 @@
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/calibresignature/sets/calibre-dj-mixes",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "SoundCloud",
@@ -704,7 +775,7 @@
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/coloringlessons/coloring-lessons-mix-series-063-king-britt",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "Mixcloud",
@@ -716,7 +787,7 @@
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/nightmares-on-wax/mixmag-cover-mix",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "Mixcloud",
@@ -728,21 +799,21 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/Mr_Scruff/mr-scruff-live-dj-mix-from-keep-it-unreal-band-on-the-wall-saturday-august-4th-2012/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "sadar bahar": [
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/platform/sadar-bahar",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "kenny dope": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/Kenny_Dope/benji-b-mix-kenny-dope/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    {
     "label": "Mixcloud",
@@ -754,147 +825,152 @@
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/touching-bass/episodes/touching-bass-21st-november-2026",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "ruf dug": [
    {
     "label": "▶ Mix",
-    "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-30th-october-2026",
-    "checked": "2026-12-01"
+    "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-27th-november-2026",
+    "checked": "2026-12-06"
    }
   ],
   "macca": [
    {
     "label": "▶ Mix",
-    "url": "https://www.nts.live/shows/macca/episodes/macca-28th-november-2026",
-    "checked": "2026-12-01"
+    "url": "https://www.nts.live/shows/macca/episodes/macca-5th-december-2026",
+    "checked": "2026-12-06"
    }
   ],
   "james k": [
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/james-k/episodes/james-k-14th-october-2026",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "in flames": [
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/in-flames/episodes/in-flames-7th-august-2026",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "miss mash": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/tako-ti-je-to-miss-mash-27-11-26/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "coco maria": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6heT0GAw4fcj0RF5YmTQF4",
+    "checked": "2026-12-06"
+   },
+   {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/breakfast-club-coco-coco-maria-24-11-26/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "magdalena moursy alexanderos": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/magdalena-moursy-25-11-26/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "alfie panaiotis tall nico": [
    {
     "label": "▶ Mix",
-    "url": "https://www.mixcloud.com/worldwidefm/alfie-panaiotis-25-11-26/",
-    "checked": "2026-12-01"
+    "url": "https://www.mixcloud.com/worldwidefm/alfie-panaiotis-02-12-26/",
+    "checked": "2026-12-06"
    }
   ],
   "cosmo sofi": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/cosmosofi/we-out-here-monday-morning-mixtape-sofi-bastos/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "rohan rakhit": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/first-light-rohan-rakhit-w-save-the-bbe-store-01-12-26/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "greg wilson": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/gregwilson/chicago-house-roots-jesse-saunders-vince-lawrence-selection-1986/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "charlie dark": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/charliedark/school-of-dark-25323-live-from-tola-with-lebz-and-charlie-dark/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "kay suzuki": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/kaysuzuki/live-at-giant-steps-houghton-festival-aug-2026/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "papaoul": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/papaoul/the-basil-king-mix-003-baileafrotrapdancehall/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "tasha": [
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/tasha-16-11-2026-2200",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "mantra": [
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/sweetpea-08-03-2026-1500",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "sweetpea": [
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/sweetpea-08-03-2026-1500",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "dj flight": [
    {
     "label": "▶ Mix",
-    "url": "https://www.rinse.fm/episodes/dj-flight-25-12-2025-1900",
-    "checked": "2026-12-01"
+    "url": "https://www.rinse.fm/episodes/dj-flight-11-11-2026-1900",
+    "checked": "2026-12-06"
    }
   ],
   "ella knight": [
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/ella-knight-16-10-2026-1600",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "salute": [
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/salute-04-06-2023-1500",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    }
   ],
   "thundercat": [
@@ -917,9 +993,474 @@
     "url": "https://open.spotify.com/album/5nS7jRCPubnZF0OsXEM0D7",
     "checked": "2026-12-01"
    }
+  ],
+  "arthur verocai": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1tP3R35TdPW8BMwmTPOoVZ",
+    "checked": "2026-12-06"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/arthur-verocai/205423115",
+    "checked": "2026-12-06"
+   }
+  ],
+  "ana frango eletrico": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/3qW1sJ2UZrGMwzH5KGLuJI",
+    "checked": "2026-12-06"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/ana-frango-el%C3%A9trico/1352795572",
+    "checked": "2026-12-06"
+   }
+  ],
+  "da lata": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4qjTbJHr1i0O0ViKgFgZqN",
+    "checked": "2026-12-06"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/da-lata/2688939",
+    "checked": "2026-12-06"
+   },
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/patrickforge5/da-bossa/",
+    "checked": "2026-12-06"
+   },
+   {
+    "label": "Mixcloud",
+    "url": "https://www.mixcloud.com/patrickforge5/",
+    "checked": "2026-12-06"
+   }
+  ],
+  "aja monet": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/6dclGxWbiv1ScMQwT5INQF",
+    "checked": "2026-12-06"
+   }
+  ],
+  "corto alto": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/7KXlRAmcindMlfpXMZskIN",
+    "checked": "2026-12-06"
+   }
+  ],
+  "zawose queens": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6X2Cxcd96iGRjRx0dG15uV",
+    "checked": "2026-12-06"
+   }
+  ],
+  "tom skinner": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/6WUuwGEgtKowXDyQtfB8S7",
+    "checked": "2026-12-06"
+   }
+  ],
+  "butcher brown": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/3wHESbXbqvwTjgHzxbWaE4",
+    "checked": "2026-12-06"
+   }
+  ],
+  "digable planets": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0gqIrDRL7CEPBWMmkuZPdQ",
+    "checked": "2026-12-06"
+   }
+  ],
+  "bel cobain": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/3wXkcZUBuCLj0kgHp0l6oS",
+    "checked": "2026-12-06"
+   }
+  ],
+  "dave okumu presents dvtn a prayer for d angelo": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/2tiPtyLI6jKUepbU3Uf0nA",
+    "checked": "2026-12-06"
+   }
+  ],
+  "dave okumu": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/2tiPtyLI6jKUepbU3Uf0nA",
+    "checked": "2026-12-06"
+   }
+  ],
+  "anaiis": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/5QoD2Hq5645Y85IfNw2zJE",
+    "checked": "2026-12-06"
+   }
+  ],
+  "jamie woon": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1fUMEn4Yk7ZUloozE0fRLL",
+    "checked": "2026-12-06"
+   }
+  ],
+  "jazzanova": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0nTErwSOllrcUWt3knOG2T",
+    "checked": "2026-12-06"
+   }
+  ],
+  "musclecars": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1Rd3VMOwsZQjTxWaYZYd1R",
+    "checked": "2026-12-06"
+   }
+  ],
+  "peven everett": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0v2oB2xMS64U3lcU5DFuCY",
+    "checked": "2026-12-06"
+   }
+  ],
+  "joshua idehen": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/0DcM6gjvAIGwlParaxKz8w",
+    "checked": "2026-12-06"
+   }
+  ],
+  "knats": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0l2OFUKz7eXLlPfO1LrGt7",
+    "checked": "2026-12-06"
+   }
+  ],
+  "zena": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0sk3E9OBTYlz5D1VQBcMo8",
+    "checked": "2026-12-06"
+   }
+  ],
+  "kahil el zabar": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/2DObXDWCKLRvSisbmYjeyV",
+    "checked": "2026-12-06"
+   }
+  ],
+  "kahil el zabar presents a love supreme": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/2DObXDWCKLRvSisbmYjeyV",
+    "checked": "2026-12-06"
+   }
+  ],
+  "kahil el zabar s ethnic heritage ensemble": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/3m5tJI0CWYWcml0T17dTWm",
+    "checked": "2026-12-06"
+   }
+  ],
+  "mereba": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/7lbbOGDYKIqpcWHdJlfvqJ",
+    "checked": "2026-12-06"
+   }
+  ],
+  "audrey powne": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/0ODzZxwuLij8Mqx1ayNvYc",
+    "checked": "2026-12-06"
+   }
+  ],
+  "keiyaa": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/542BY6B2YGEdf2XWvBFUJV",
+    "checked": "2026-12-06"
+   }
+  ],
+  "actress": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/3bg5rmICvmA8dmYVAdKGYH",
+    "checked": "2026-12-06"
+   }
+  ],
+  "the heliocentrics": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/2ixfiDs2AxbLXZbNLFf3Hh",
+    "checked": "2026-12-06"
+   }
+  ],
+  "john glacier": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0FNfiTQCR5o3ounOlWzm1d",
+    "checked": "2026-12-06"
+   }
+  ],
+  "yukimi": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/34U611pEEfxLSRX3NIPcHf",
+    "checked": "2026-12-06"
+   }
+  ],
+  "olive jones": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/2DwbPVZ7uyW2B0AgoHuzLn",
+    "checked": "2026-12-06"
+   }
+  ],
+  "adam f": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/3m38ZSwkLdeBDUhdGnFPrn",
+    "checked": "2026-12-06"
+   }
+  ],
+  "steam down": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/2dOnTAoXrpBwYAo1qIbemO",
+    "checked": "2026-12-06"
+   }
+  ],
+  "kofi stone": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/0qxGjLtQQpiH3C7R9bQgKu",
+    "checked": "2026-12-06"
+   }
+  ],
+  "natural information society": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6JFDnIPlSi3muCU0a0nDyP",
+    "checked": "2026-12-06"
+   }
+  ],
+  "shabaka": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/6ywMpa6AmGJpV5Sbyy58Js",
+    "checked": "2026-12-06"
+   }
+  ],
+  "sarah tandy": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/3epkMsTvBUkHIWVFVg1XW8",
+    "checked": "2026-12-06"
+   }
+  ],
+  "selassie": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/selassie-tbc/episodes/selassie-tbc-13th-november-2026",
+    "checked": "2026-12-06"
+   }
+  ],
+  "lefto early bird": [
+   {
+    "label": "▶ Mix",
+    "url": "https://soundcloud.com/kioskradio/think-outside-the-871641831",
+    "checked": "2026-12-06"
+   }
+  ],
+  "izco": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.rinse.fm/episodes/izco-22-05-2026-1730",
+    "checked": "2026-12-06"
+   }
+  ],
+  "160 unity khadija al hanafi": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/slime-fm/episodes/slime-fm-3rd-june-2026",
+    "checked": "2026-12-06"
+   }
+  ],
+  "nadia ksaiba": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/soup-to-nuts/episodes/soup-to-nuts-nadia-ksaiba-21st-may-2026",
+    "checked": "2026-12-06"
+   }
+  ],
+  "tornado wallace": [
+   {
+    "label": "▶ Mix",
+    "url": "https://soundcloud.com/thelotradio/tornado-wallace-the-lot-radio",
+    "checked": "2026-12-06"
+   }
+  ],
+  "jimpster": [
+   {
+    "label": "▶ Mix",
+    "url": "https://soundcloud.com/jimpster/pathfinder-mix-002-jimpster",
+    "checked": "2026-12-06"
+   },
+   {
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/jimpster",
+    "checked": "2026-12-06"
+   }
+  ],
+  "atjazz": [
+   {
+    "label": "▶ Mix",
+    "url": "https://soundcloud.com/atjazz/atjazz-dj-mix-arco-facebook-50",
+    "checked": "2026-12-06"
+   },
+   {
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/atjazz",
+    "checked": "2026-12-06"
+   }
+  ],
+  "ehua": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.rinse.fm/episodes/ehua-27-06-2026-2100",
+    "checked": "2026-12-06"
+   }
   ]
  },
  "finds": [
+  {
+   "id": "2026-12-06-final-ticket-release",
+   "kind": "tickets",
+   "title": "Final allocation of 2027 weekend tickets due early December",
+   "who": "We Out Here",
+   "source": "weoutherefestival.com",
+   "date": "Dec 2026",
+   "url": "https://weoutherefestival.com/tickets/",
+   "note": "General release has sold out. The festival says a final batch of weekend tickets lands in early December, so sign up on the tickets page to get the alert. Payment plans start from a £25 deposit.",
+   "week": "2026-12-07",
+   "rank": 0
+  },
+  {
+   "id": "2026-12-06-macca-one-glove",
+   "kind": "set",
+   "title": "The One Glove Breakfast Show w/ Macca & Spraoi Mór",
+   "who": "Macca",
+   "source": "NTS",
+   "date": "5 Dec 2026",
+   "url": "https://www.nts.live/shows/macca/episodes/macca-5th-december-2026",
+   "note": "Saturday breakfast on NTS from the Liverpool selector, a week after his special marking five years of Saturdays.",
+   "week": "2026-12-07",
+   "rank": 1
+  },
+  {
+   "id": "2026-12-06-poly-ritmo-sunshine",
+   "kind": "set",
+   "title": "Let The Sunshine In: Poly-Ritmo",
+   "who": "Poly-Ritmo",
+   "source": "Worldwide FM",
+   "date": "2 Dec 2026",
+   "url": "https://www.mixcloud.com/worldwidefm/let-the-sunshine-in-poly-ritmo-02-12-26/",
+   "note": "Two hours of soul, salsa, Brazilian boogie, soukous and zouk from her monthly Worldwide FM slot.",
+   "week": "2026-12-07",
+   "rank": 2
+  },
+  {
+   "id": "2026-12-06-alfie-panaiotis-wwfm",
+   "kind": "set",
+   "title": "Alfie Panaiotis on Worldwide FM",
+   "who": "Alfie Panaiotis",
+   "source": "Worldwide FM",
+   "date": "2 Dec 2026",
+   "url": "https://www.mixcloud.com/worldwidefm/alfie-panaiotis-02-12-26/",
+   "note": "A fresh two-hour show taking in dub, deep house and jazz.",
+   "week": "2026-12-07",
+   "rank": 3
+  },
+  {
+   "id": "2026-12-06-ruf-dug-nts",
+   "kind": "set",
+   "title": "Ruf Dug on NTS",
+   "who": "Ruf Dug",
+   "source": "NTS",
+   "date": "27 Nov 2026",
+   "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-27th-november-2026",
+   "note": "The Manchester shop owner and Ruf Kutz boss back on his NTS show.",
+   "week": "2026-12-07",
+   "rank": 4
+  },
+  {
+   "id": "2026-12-06-shy-one-soup-to-nuts",
+   "kind": "set",
+   "title": "Soup To Nuts w/ Shy One",
+   "who": "Shy One",
+   "source": "NTS",
+   "date": "25 Nov 2026",
+   "url": "https://www.nts.live/shows/soup-to-nuts-shy-one/episodes/soup-to-nuts-shy-one-25th-november-2026",
+   "note": "Her latest weekly NTS show, a good way into the producer behind the album Mali.",
+   "week": "2026-12-07",
+   "rank": 5
+  },
+  {
+   "id": "2026-12-06-lefto-kiosk",
+   "kind": "set",
+   "title": "Think Outside The Kiosk w/ Lefto Early Bird",
+   "who": "Lefto Early Bird",
+   "source": "Kiosk Radio",
+   "date": "22 Nov 2026",
+   "url": "https://soundcloud.com/kioskradio/think-outside-the-871641831",
+   "note": "The Brussels digger's regular session on Kiosk Radio.",
+   "week": "2026-12-07",
+   "rank": 6
+  },
+  {
+   "id": "2026-12-06-selassie-tbc",
+   "kind": "set",
+   "title": "Selassie TBC",
+   "who": "Selassie",
+   "source": "NTS",
+   "date": "13 Nov 2026",
+   "url": "https://www.nts.live/shows/selassie-tbc/episodes/selassie-tbc-13th-november-2026",
+   "note": "Monthly hour of alt rap, R&B, beats and hazy nu-soul from Selassie, who co-runs the label Pattern Sounds.",
+   "week": "2026-12-07",
+   "rank": 7
+  },
+  {
+   "id": "2026-12-06-dj-flight-flight-mode-014",
+   "kind": "set",
+   "title": "DJ Flight presents Flight:Mode 014",
+   "who": "DJ Flight",
+   "source": "Rinse FM",
+   "date": "11 Nov 2026",
+   "url": "https://www.rinse.fm/episodes/dj-flight-11-11-2026-1900",
+   "note": "The drum and bass veteran's monthly Rinse FM show.",
+   "week": "2026-12-07",
+   "rank": 8
+  },
   {
    "id": "2026-11-30-tickets",
    "kind": "tickets",
@@ -1489,6 +2030,15 @@
    "type": "live",
    "items": [
     {
+     "title": "Let The Sunshine In: Poly-Ritmo (Worldwide FM, 2 Dec 2026)",
+     "url": "https://www.mixcloud.com/worldwidefm/let-the-sunshine-in-poly-ritmo-02-12-26/",
+     "platform": "Mixcloud",
+     "by": "Worldwide FM",
+     "posted": "2026-12",
+     "seen": "2026-12-06",
+     "newUntil": "2026-12-13"
+    },
+    {
      "title": "Poly-Ritmo, Live at WOH '26",
      "url": "https://www.mixcloud.com/weoutherefestival/poly-ritmo-live-at-woh26/",
      "platform": "Mixcloud",
@@ -1610,6 +2160,15 @@
    "type": "dj",
    "items": [
     {
+     "title": "Ruf Dug (NTS, 27 Nov 2026)",
+     "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-27th-november-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-11",
+     "seen": "2026-12-06",
+     "newUntil": "2026-12-13"
+    },
+    {
      "title": "Ruf Dug on NTS (30 Oct 2026)",
      "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-30th-october-2026",
      "platform": "NTS",
@@ -1634,6 +2193,15 @@
    "name": "Macca",
    "type": "dj",
    "items": [
+    {
+     "title": "The One Glove Breakfast Show w/ Macca & Spraoi Mór (NTS, 5 Dec 2026)",
+     "url": "https://www.nts.live/shows/macca/episodes/macca-5th-december-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-12",
+     "seen": "2026-12-06",
+     "newUntil": "2026-12-13"
+    },
     {
      "title": "One Glove Breakfast Show: A Toast to 5 Years of Saturdays (NTS)",
      "url": "https://www.nts.live/shows/macca/episodes/macca-28th-november-2026",
@@ -1739,6 +2307,15 @@
    "name": "Alfie Panaiotis & Tall Nico",
    "type": "dj",
    "items": [
+    {
+     "title": "Alfie Panaiotis (Worldwide FM, 2 Dec 2026)",
+     "url": "https://www.mixcloud.com/worldwidefm/alfie-panaiotis-02-12-26/",
+     "platform": "Mixcloud",
+     "by": "Worldwide FM",
+     "posted": "2026-12",
+     "seen": "2026-12-06",
+     "newUntil": "2026-12-13"
+    },
     {
      "title": "Alfie Panaiotis (Worldwide FM, 25 Nov 2026)",
      "url": "https://www.mixcloud.com/worldwidefm/alfie-panaiotis-25-11-26/",
@@ -1945,12 +2522,30 @@
    "type": "dj",
    "items": [
     {
+     "title": "DJ Flight presents Flight:Mode 014 (Rinse FM, 11 Nov 2026)",
+     "url": "https://www.rinse.fm/episodes/dj-flight-11-11-2026-1900",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-11",
+     "seen": "2026-12-06",
+     "newUntil": "2026-12-13"
+    },
+    {
      "title": "DJ Flight b2b Mantra: Flight:Mode Christmas Special (Rinse FM)",
      "url": "https://www.rinse.fm/episodes/dj-flight-25-12-2025-1900",
      "platform": "Rinse FM",
      "by": "Rinse FM",
      "posted": "2025-12",
      "seen": "2026-12-01",
+     "newUntil": ""
+    },
+    {
+     "title": "DJ Flight presents Flight:Mode 013 (Rinse FM, 14 Oct 2026)",
+     "url": "https://www.rinse.fm/episodes/dj-flight-14-10-2026-1900",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-10",
+     "seen": "2026-12-06",
      "newUntil": ""
     }
    ],
@@ -1996,6 +2591,242 @@
     }
    ],
    "profiles": []
+  },
+  "shy one": {
+   "name": "Shy One",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Soup To Nuts w/ Shy One (NTS, 25 Nov 2026)",
+     "url": "https://www.nts.live/shows/soup-to-nuts-shy-one/episodes/soup-to-nuts-shy-one-25th-november-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-11",
+     "seen": "2026-12-06",
+     "newUntil": "2026-12-13"
+    },
+    {
+     "title": "Soup To Nuts w/ Shy One (NTS, 18 Nov 2026)",
+     "url": "https://www.nts.live/shows/soup-to-nuts-shy-one/episodes/soup-to-nuts-shy-one-18th-november-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-11",
+     "seen": "2026-12-06",
+     "newUntil": "2026-12-13"
+    }
+   ],
+   "profiles": []
+  },
+  "selassie": {
+   "name": "Selassie",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Selassie TBC (NTS, 13 Nov 2026)",
+     "url": "https://www.nts.live/shows/selassie-tbc/episodes/selassie-tbc-13th-november-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-11",
+     "seen": "2026-12-06",
+     "newUntil": "2026-12-13"
+    },
+    {
+     "title": "Selassie TBC (NTS, 18 Sep 2026)",
+     "url": "https://www.nts.live/shows/selassie-tbc/episodes/selassie-tbc-18th-september-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-09",
+     "seen": "2026-12-06",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "lefto early bird": {
+   "name": "Lefto Early Bird",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Think Outside The Kiosk w/ Lefto Early Bird (Kiosk Radio, 22 Nov 2026)",
+     "url": "https://soundcloud.com/kioskradio/think-outside-the-871641831",
+     "platform": "SoundCloud",
+     "by": "Kiosk Radio",
+     "posted": "2026-11",
+     "seen": "2026-12-06",
+     "newUntil": "2026-12-13"
+    },
+    {
+     "title": "Think Outside The Kiosk w/ Lefto Early Bird (Kiosk Radio, 24 May 2026)",
+     "url": "https://www.mixcloud.com/KioskRadio/think-outside-the-kiosk-w-lefto-early-bird-kiosk-radio-24052026/",
+     "platform": "Mixcloud",
+     "by": "Kiosk Radio",
+     "posted": "2026-05",
+     "seen": "2026-12-06",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "izco": {
+   "name": "IZCO",
+   "type": "dj",
+   "items": [
+    {
+     "title": "IZCO Live From GALA 2026 (Rinse FM)",
+     "url": "https://www.rinse.fm/episodes/izco-22-05-2026-1730",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-05",
+     "seen": "2026-12-06",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "160 unity khadija al hanafi": {
+   "name": "Khadija Al Hanafi",
+   "type": "dj",
+   "items": [
+    {
+     "title": "SLIME FM w/ Khadija Al Hanafi (NTS, 3 Jun 2026)",
+     "url": "https://www.nts.live/shows/slime-fm/episodes/slime-fm-3rd-june-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-06",
+     "seen": "2026-12-06",
+     "newUntil": ""
+    },
+    {
+     "title": "SLIME FM w/ Khadija Al Hanafi (NTS, 6 May 2026)",
+     "url": "https://www.nts.live/shows/slime-fm/episodes/slime-fm-6th-may-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-05",
+     "seen": "2026-12-06",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "nadia ksaiba": {
+   "name": "Nadia Ksaiba",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Soup To Nuts w/ Nadia Ksaiba (NTS, 21 May 2026)",
+     "url": "https://www.nts.live/shows/soup-to-nuts/episodes/soup-to-nuts-nadia-ksaiba-21st-may-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-05",
+     "seen": "2026-12-06",
+     "newUntil": ""
+    },
+    {
+     "title": "The NTS Breakfast Show w/ Sofie K & Nadia Ksaiba (9 Jan 2026)",
+     "url": "https://www.nts.live/shows/breakfast/episodes/breakfast-sofie-k-nadia-ksaiba-9th-january-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-01",
+     "seen": "2026-12-06",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "tornado wallace": {
+   "name": "Tornado Wallace",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Tornado Wallace @ The Lot Radio (26 May 2026)",
+     "url": "https://soundcloud.com/thelotradio/tornado-wallace-the-lot-radio",
+     "platform": "SoundCloud",
+     "by": "The Lot Radio",
+     "posted": "2026-05",
+     "seen": "2026-12-06",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "jimpster": {
+   "name": "Jimpster",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Pathfinder Mix 002",
+     "url": "https://soundcloud.com/jimpster/pathfinder-mix-002-jimpster",
+     "platform": "SoundCloud",
+     "by": "Jimpster",
+     "posted": "",
+     "seen": "2026-12-06",
+     "newUntil": ""
+    }
+   ],
+   "profiles": [
+    {
+     "label": "SoundCloud",
+     "url": "https://soundcloud.com/jimpster"
+    }
+   ]
+  },
+  "atjazz": {
+   "name": "Atjazz",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Atjazz DJ Mix - ARCo. FB 50000",
+     "url": "https://soundcloud.com/atjazz/atjazz-dj-mix-arco-facebook-50",
+     "platform": "SoundCloud",
+     "by": "Atjazz",
+     "posted": "",
+     "seen": "2026-12-06",
+     "newUntil": ""
+    }
+   ],
+   "profiles": [
+    {
+     "label": "SoundCloud",
+     "url": "https://soundcloud.com/atjazz"
+    }
+   ]
+  },
+  "ehua": {
+   "name": "Ehua",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Ehua (Rinse FM, 27 Jun 2026)",
+     "url": "https://www.rinse.fm/episodes/ehua-27-06-2026-2100",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-06",
+     "seen": "2026-12-06",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "da lata": {
+   "name": "Da Lata",
+   "type": "live",
+   "items": [
+    {
+     "title": "Patrick Forge: Da Bossa",
+     "url": "https://www.mixcloud.com/patrickforge5/da-bossa/",
+     "platform": "Mixcloud",
+     "by": "Patrick Forge",
+     "posted": "",
+     "seen": "2026-12-06",
+     "newUntil": ""
+    }
+   ],
+   "profiles": [
+    {
+     "label": "Mixcloud",
+     "url": "https://www.mixcloud.com/patrickforge5/"
+    }
+   ]
   }
  },
  "explore": {
@@ -4951,6 +5782,113 @@
    ],
    "from": "Cape Town / London",
    "page": "https://ra.co/dj/esa/biography",
+   "checked": "2026-12-01"
+  },
+  "olive jones": {
+   "name": "Olive Jones",
+   "bio": "Soul singer raised on the Dorset coast and now living in London, formerly the voice of Noya Rao, whose debut album For Mary came out on Nettwerk.",
+   "tags": [
+    "Soul",
+    "Jazz"
+   ],
+   "from": "Dorset; based in London",
+   "page": "https://www.thelineofbestfit.com/features/interviews/on-the-rise-olive-jones",
+   "checked": "2026-12-06"
+  },
+  "knats": {
+   "name": "Knats",
+   "bio": "Duo from Newcastle's West End, now based in London, whose self-titled Gearbox album was recorded in Damon Albarn's studio.",
+   "tags": [
+    "Jazz",
+    "Drum and bass"
+   ],
+   "from": "Newcastle upon Tyne",
+   "page": "https://downbeat.com/news/detail/knats-from-newcastle-with-lotsa-love",
+   "checked": "2026-12-06"
+  },
+  "powder": {
+   "name": "Powder",
+   "bio": "Tokyo-based producer and DJ from Nagasaki who launched her own label, Thinner Groove, in 2019.",
+   "tags": [
+    "Deep house"
+   ],
+   "from": "Nagasaki, Japan; based in Tokyo",
+   "page": "https://mutek.org/en/artists/powder",
+   "checked": "2026-12-06"
+  },
+  "ehua": {
+   "name": "Ehua",
+   "bio": "London-based Italo-Ivorian DJ and producer from the Femme Culture collective, moving between bass music, gqom, hard drum and house.",
+   "tags": [
+    "Bass",
+    "Gqom",
+    "House"
+   ],
+   "from": "London",
+   "page": "https://pan-african-music.com/en/italo-ivorian-dj-ehua-unveils-her-favourite-tracks/",
+   "checked": "2026-12-06"
+  },
+  "sadar bahar": {
+   "name": "Sadar Bahar",
+   "bio": "Vinyl-only selector born in Newark and raised in Chicago, known for his Soul in the Hole sound and his BBE compilation of that name.",
+   "tags": [
+    "Deep house",
+    "Soul",
+    "Funk"
+   ],
+   "from": "Chicago",
+   "page": "https://bbemusic.com/artist/sadar-bahar",
+   "checked": "2026-12-06"
+  },
+  "poly ritmo": {
+   "name": "Poly-Ritmo",
+   "bio": "London selector and SOAS-trained ethnomusicologist with a monthly Worldwide FM show, Let The Sunshine In.",
+   "tags": [
+    "Forró",
+    "Broken beat",
+    "Zouk"
+   ],
+   "from": "London",
+   "page": "https://www.warmagency.com/pages/poly-ritmo",
+   "checked": "2026-12-06"
+  },
+  "the mighty zaf": {
+   "name": "The Mighty Zaf",
+   "bio": "Disco and boogie digger who co-owns the Shoreditch record shop Love Vinyl and started out at Reckless Records in 1988.",
+   "tags": [
+    "Disco",
+    "Boogie"
+   ],
+   "from": "",
+   "page": "https://www.sneakypetes.co.uk/2024/06/22/athens-of-the-north-disco-clubthe-mighty-zaf/",
+   "checked": "2026-12-06"
+  },
+  "red city solidarity disco": {
+   "name": "Red City Solidarity Disco",
+   "bio": "Liverpool collective throwing fundraising parties at Bridewell Studios since 2019 for local causes around work, housing and migration.",
+   "tags": [],
+   "from": "Liverpool",
+   "page": "https://groundworld.substack.com/p/painting-the-town-red-city-solidarity",
+   "checked": "2026-12-06"
+  },
+  "robert luis": {
+   "name": "Robert Luis",
+   "bio": "Tru Thoughts artist who also records as Nirobi, with tracks alongside Barakas and the album Floating Heavy, made with TM Juke as Me&You.",
+   "tags": [],
+   "from": "",
+   "page": "https://tru-thoughts.co.uk/artists/robert-luis-aka-nirobi",
+   "checked": "2026-12-06"
+  },
+  "arthur verocai": {
+   "name": "Arthur Verocai",
+   "bio": "Brazilian composer and arranger whose 1972 self-titled album became a cult favourite; here with the Nu Civilisation Orchestra.",
+   "tags": [
+    "Bossa nova",
+    "Soul jazz",
+    "MPB"
+   ],
+   "from": "Rio de Janeiro",
+   "page": "https://en.wikipedia.org/wiki/Arthur_Verocai",
    "checked": "2026-12-01"
   }
  }
