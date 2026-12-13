@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:00:00Z",
+ "generated": "2026-12-13T21:43:00Z",
  "stories": [
   {
    "id": "2026-12-14-thundercat",
@@ -386,9 +386,9 @@
   ]
  },
  "scout": {
-  "lastRun": "2026-12-11T19:00:00Z",
+  "lastRun": "2026-12-13T21:43:00Z",
   "week": "2026-12-14",
-  "summary": "Bass lines and big voices: stories on Thundercat, aja monet, Calibre, corto.alto and Lefto Early Bird; 2027 is sold out; 19 new mixes, 41 new Spotify links and 8 new act profiles.",
+  "summary": "Sunday top-up: this week's stories (Bass lines and big voices) stay as published on 11 Dec; no 2027 lineup or resale news yet; 17 new mixes across 9 new artists, 32 new Spotify links (119 of 487 acts) and 18 new act profiles (274 of 487).",
   "acts_skipped": {
    "Rroxymore": "2026-12-06",
    "Greentea Selecta": "2026-12-06",
@@ -406,7 +406,25 @@
    "Lucy Locket": "2026-12-11",
    "Michael Upson": "2026-12-11",
    "Christ-Stéphane Boizi": "2026-12-11",
-   "Johnny Reckless": "2026-12-11"
+   "Johnny Reckless": "2026-12-11",
+   "The Return of She": "2026-12-13",
+   "Lev & Faro": "2026-12-13",
+   "Reek0 & Camille Munn": "2026-12-13",
+   "Alex Perez ft SP:MC": "2026-12-13",
+   "Ari B2B Lilla": "2026-12-13",
+   "Annie Nolan": "2026-12-13",
+   "Juliet Cromwell": "2026-12-13",
+   "Sorcha Bridge B2B MIKE": "2026-12-13",
+   "Hannah Sherlock (LITM)": "2026-12-13",
+   "Otra": "2026-12-13",
+   "Táina": "2026-12-13",
+   "Woody Boase": "2026-12-13",
+   "Dean Sunshine Smith": "2026-12-13",
+   "Love Sun Days": "2026-12-13",
+   "Claudia TCZ": "2026-12-13",
+   "Klash and Brown": "2026-12-13",
+   "Andrew Devine": "2026-12-13",
+   "Nisha Duggal": "2026-12-13"
   }
  },
  "buzz": {
@@ -538,14 +556,19 @@
    {
     "label": "WOH '26 set",
     "url": "https://www.mixcloud.com/weoutherefestival/gilles-peterson-live-from-we-out-here-2026/",
-    "checked": "2026-11-30"
+    "checked": "2026-12-13"
    }
   ],
   "jamz supernova": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6Y8aZK6QJNJyOlxDt7LMLp",
+    "checked": "2026-12-13"
+   },
+   {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/jamz-supernova-live-from-woh-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-13"
    },
    {
     "label": "WOH '26 set",
@@ -557,12 +580,12 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/colleen-cosmo-murphy-live-at-woh26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-13"
    },
    {
     "label": "WOH '26 set",
     "url": "https://www.mixcloud.com/weoutherefestival/colleen-cosmo-murphy-live-at-woh26/",
-    "checked": "2026-11-30"
+    "checked": "2026-12-13"
    }
   ],
   "the mighty zaf": [
@@ -574,7 +597,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/the-mighty-zaf-live-from-woh26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-13"
    },
    {
     "label": "WOH '26 set",
@@ -608,7 +631,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-gary-bartz-04-06-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-13"
    },
    {
     "label": "Spotify (NTU Troop)",
@@ -618,7 +641,7 @@
    {
     "label": "Worldwide FM show",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-gary-bartz-04-06-26/",
-    "checked": "2026-11-30"
+    "checked": "2026-12-13"
    }
   ],
   "sampa the great": [
@@ -630,7 +653,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-sampa-the-great-26-06-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-13"
    },
    {
     "label": "Worldwide FM show",
@@ -647,7 +670,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-plumm-09-07-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-13"
    },
    {
     "label": "Worldwide FM show",
@@ -659,7 +682,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-red-city-solidarity-disco-refugee-week-2026-18-06-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-13"
    },
    {
     "label": "Worldwide FM show",
@@ -681,12 +704,12 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-amaro-freitas-21-05-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-13"
    },
    {
     "label": "Worldwide FM show",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-amaro-freitas-21-05-26/",
-    "checked": "2026-11-30"
+    "checked": "2026-12-13"
    }
   ],
   "shy one": [
@@ -769,10 +792,20 @@
    {
     "label": "Setlists",
     "url": "https://www.setlist.fm/setlists/cleo-reed-73fa52f9.html",
-    "checked": "2026-11-30"
+    "checked": "2026-12-13"
    }
   ],
   "luke una": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/3E259vurvPuB8DEbZN7bDI",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/luke-una/1730037221",
+    "checked": "2026-12-13"
+   },
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/luke-una-09-12-26/",
@@ -780,6 +813,11 @@
    }
   ],
   "pariah": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/0QVgwsbiz8jOtgeioXbzRi",
+    "checked": "2026-12-13"
+   },
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/pariah-03-12-2026-2200",
@@ -817,9 +855,19 @@
   ],
   "bradley zero": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1Xi0Pg3RFzyY24xdLEP4UD",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/bradley-zero/1455356341",
+    "checked": "2026-12-13"
+   },
+   {
     "label": "▶ Mix",
-    "url": "https://www.mixcloud.com/NTSRadio/bradley-zero-presents-rhythm-section-4th-march-2026/",
-    "checked": "2026-12-11"
+    "url": "https://www.nts.live/shows/rhythmsection/episodes/rhythmsection-9th-december-2026",
+    "checked": "2026-12-13"
    },
    {
     "label": "Mixcloud",
@@ -828,6 +876,16 @@
    }
   ],
   "ivy lab": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/2gYIDloxJ4KaR4Gffssb8S",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/my/artist/ivy-lab/592742957",
+    "checked": "2026-12-13"
+   },
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/critical-music/ivy-lab-x-kasra-drum-bass-mini-mix-april-2025",
@@ -859,6 +917,16 @@
    }
   ],
   "palms trax": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/52XSRQqTAfZ8ZrIqkQvQyA",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/palms-trax/937085929",
+    "checked": "2026-12-13"
+   },
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/palmstrax/bbc-radio-1-essential-mix-13o118/",
@@ -894,6 +962,16 @@
   ],
   "king britt": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6JY7xIHpUAuJU9gPSrd8U0",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/king-britt/2900214",
+    "checked": "2026-12-13"
+   },
+   {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/coloringlessons/coloring-lessons-mix-series-063-king-britt",
     "checked": "2026-12-11"
@@ -906,6 +984,16 @@
   ],
   "nightmares on wax": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/3stVzMomzhVGw0prDxLY0K",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/nightmares-on-wax/39883158",
+    "checked": "2026-12-13"
+   },
+   {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/nightmares-on-wax/mixmag-cover-mix",
     "checked": "2026-12-11"
@@ -917,6 +1005,16 @@
    }
   ],
   "mr scruff": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/4210NXc6dJzEk1DhNTXbeK",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/mr-scruff/2236724",
+    "checked": "2026-12-13"
+   },
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/mr-scruff-dj-spinna-live-from-woh-26/",
@@ -962,18 +1060,28 @@
   "ruf dug": [
    {
     "label": "▶ Mix",
-    "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-27th-november-2026",
-    "checked": "2026-12-11"
+    "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-11th-december-2026",
+    "checked": "2026-12-13"
    }
   ],
   "macca": [
    {
     "label": "▶ Mix",
-    "url": "https://www.nts.live/shows/macca/episodes/macca-5th-december-2026",
-    "checked": "2026-12-11"
+    "url": "https://www.nts.live/shows/macca/episodes/macca-12th-december-2026",
+    "checked": "2026-12-13"
    }
   ],
   "james k": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/25BObiRSDCMwVrBGIVaLIf",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/james-k/955915784",
+    "checked": "2026-12-13"
+   },
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/james-k/episodes/james-k-9th-december-2026",
@@ -1043,6 +1151,11 @@
   ],
   "charlie dark": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/0PTMBrm1Wa3rTzjqEtaDUP",
+    "checked": "2026-12-13"
+   },
+   {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/charliedark/school-of-dark-25323-live-from-tola-with-lebz-and-charlie-dark/",
     "checked": "2026-12-11"
@@ -1084,6 +1197,11 @@
    }
   ],
   "dj flight": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/00qyk69Hanrbmj8VNgjVsk",
+    "checked": "2026-12-13"
+   },
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/dj-flight-09-12-2026-1900",
@@ -1430,6 +1548,11 @@
   ],
   "izco": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/20zzkqXEXfePucK4CDtRcQ",
+    "checked": "2026-12-13"
+   },
+   {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/izco-22-05-2026-1730",
     "checked": "2026-12-11"
@@ -1458,6 +1581,16 @@
   ],
   "jimpster": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/3uZPXTtZEmVpDweU6FzxiC",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/jimpster/3883353",
+    "checked": "2026-12-13"
+   },
+   {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/jimpster/pathfinder-mix-002-jimpster",
     "checked": "2026-12-11"
@@ -1469,6 +1602,16 @@
    }
   ],
   "atjazz": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/3719ChCZuPzvw9DbC6GUV6",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/atjazz/2826662",
+    "checked": "2026-12-13"
+   },
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/atjazz/atjazz-dj-mix-arco-facebook-50",
@@ -1818,8 +1961,8 @@
   "ruby savage": [
    {
     "label": "▶ Mix",
-    "url": "https://www.nts.live/shows/ruby-savage/episodes/ruby-savage-8th-november-2026",
-    "checked": "2026-12-11"
+    "url": "https://www.nts.live/shows/ruby-savage/episodes/ruby-savage-6th-december-2026",
+    "checked": "2026-12-13"
    }
   ],
   "silva snipa": [
@@ -1838,6 +1981,16 @@
   ],
   "bryan gee": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/1piwyTFNAw3YbhDeirXCWi",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/bryan-gee/640358588",
+    "checked": "2026-12-13"
+   },
+   {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/bryan-gee-25-11-2026-1900",
     "checked": "2026-12-11"
@@ -1846,6 +1999,234 @@
     "label": "Mixcloud",
     "url": "https://www.mixcloud.com/BRYANGEE/stream/",
     "checked": "2026-12-11"
+   }
+  ],
+  "manfredo lament": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/44nzwl5jX2T2eqdANNZdND",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/manfredo-lament/1689519280",
+    "checked": "2026-12-13"
+   }
+  ],
+  "genevieve namazzi": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0fXn9iHc3rpUo9lput7f7j",
+    "checked": "2026-12-13"
+   }
+  ],
+  "rroxymore": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/5qC61iRz1ARfv0wqbPCxu4",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/rroxymore/542669514",
+    "checked": "2026-12-13"
+   }
+  ],
+  "speakers corner quartet": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6ieeIRvzRwhsxJL2aThKv4",
+    "checked": "2026-12-13"
+   }
+  ],
+  "herbert": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/6wXFUcaG7779tb1Ok72GBn",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/matthew-herbert/2236564",
+    "checked": "2026-12-13"
+   }
+  ],
+  "powder": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/21Cm5yRbAuiqplpwrP8SXF",
+    "checked": "2026-12-13"
+   }
+  ],
+  "scientist": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1edl5fzpdS471TaQ8Bgs3w",
+    "checked": "2026-12-13"
+   }
+  ],
+  "ge ology": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/5sgVe9lPHFi84rVUhNPsEc",
+    "checked": "2026-12-13"
+   }
+  ],
+  "emma jean thackray": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/3UgcksTtuB1Jnn8BrisEiC",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/emma-jean-thackray/1336050461",
+    "checked": "2026-12-13"
+   }
+  ],
+  "mad professor": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/2wXzWdyXBpnQfsq0ybnC7k",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/mad-professor/2936838",
+    "checked": "2026-12-13"
+   }
+  ],
+  "femi koleoso": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/2C8JLkxN7evbT2t08IIV9V",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/femi-koleoso/1300283689",
+    "checked": "2026-12-13"
+   }
+  ],
+  "tama sumo": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/5dI2xTew5aYIzuLrbS0Rd6",
+    "checked": "2026-12-13"
+   }
+  ],
+  "lakuti": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/6YTwJROJXCe4fv75OUghJZ",
+    "checked": "2026-12-13"
+   }
+  ],
+  "dj spinna": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/0o0meyZF2XJYy0n33zBvfQ",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/DjSpinna718/dj-spinna-live-at-house-in-the-park-atlanta-2025/",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Mixcloud",
+    "url": "https://www.mixcloud.com/DjSpinna718/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vanessa freeman": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6GuySnfRFsMWK0ohREO8Y9",
+    "checked": "2026-12-13"
+   }
+  ],
+  "jkriv": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/7E9SHjGLVC8acc87egHWMc",
+    "checked": "2026-12-13"
+   }
+  ],
+  "yu su": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/yu-su/episodes/yu-su-8th-december-2026",
+    "checked": "2026-12-13"
+   }
+  ],
+  "dom servini": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/WeAreOneJazz/dom-servini-presents-our-time-is-now-29-november-2026/",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Mixcloud",
+    "url": "https://www.mixcloud.com/dom-servini/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "marcia carr": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/Marcia_CarrtheDJ/2-decks-and-a-mixer-revival-set-by-marcia-davinylmc-jan-2026/",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Mixcloud",
+    "url": "https://www.mixcloud.com/Marcia_CarrtheDJ/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "henry greenleaf": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/Reprezent/midrib-w-henry-greenleaf-wednesday-20th-august-2025/",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Mixcloud",
+    "url": "https://www.mixcloud.com/Henrygreenleaf/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "al wooton": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.rinse.fm/episodes/al-wootton-13-04-2024-2000",
+    "checked": "2026-12-13"
+   }
+  ],
+  "patrick forge": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/patrickforge5/jazz-and-the-art-of-the-arranger-pt2-colours-in-brass/",
+    "checked": "2026-12-13"
+   },
+   {
+    "label": "Mixcloud",
+    "url": "https://www.mixcloud.com/patrickforge5/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "sophie callis": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/worldwidefm/sophie-callis-26-05-21/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "chris p cuts": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/chrispcuts/episodes/chris-p-cuts-18th-december-2019",
+    "checked": "2026-12-13"
    }
   ]
  },
@@ -2269,6 +2650,78 @@
    "note": "",
    "week": "2026-11-30",
    "rank": 10
+  },
+  {
+   "id": "2026-12-13-ruf-dug-nts",
+   "kind": "set",
+   "title": "Ruf Dug on NTS (11 Dec)",
+   "who": "Ruf Dug",
+   "source": "NTS",
+   "date": "11 Dec 2026",
+   "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-11th-december-2026",
+   "note": "Ruf Dug's newest NTS show, broadcast from London on 11 December.",
+   "week": "2026-12-14",
+   "rank": 16
+  },
+  {
+   "id": "2026-12-13-macca-nts-2026-special",
+   "kind": "set",
+   "title": "The One Glove Breakfast Show w/ Macca: 2026 Special",
+   "who": "Macca",
+   "source": "NTS",
+   "date": "12 Dec 2026",
+   "url": "https://www.nts.live/shows/macca/episodes/macca-12th-december-2026",
+   "note": "Macca rounds off the year with a special edition of his NTS breakfast show.",
+   "week": "2026-12-14",
+   "rank": 17
+  },
+  {
+   "id": "2026-12-13-bradley-zero-rhythm-section",
+   "kind": "set",
+   "title": "Bradley Zero Presents: Rhythm Section",
+   "who": "Bradley Zero",
+   "source": "NTS",
+   "date": "9 Dec 2026",
+   "url": "https://www.nts.live/shows/rhythmsection/episodes/rhythmsection-9th-december-2026",
+   "note": "The Rhythm Section label boss, who played The Bowl in 2026, with his latest NTS show.",
+   "week": "2026-12-14",
+   "rank": 18
+  },
+  {
+   "id": "2026-12-13-yu-su-nts",
+   "kind": "set",
+   "title": "Yu Su (Kaifeng) on NTS",
+   "who": "YU SU",
+   "source": "NTS",
+   "date": "8 Dec 2026",
+   "url": "https://www.nts.live/shows/yu-su/episodes/yu-su-8th-december-2026",
+   "note": "The producer and DJ, who played the Beat Hotel late on Thursday night in 2026, with her newest NTS show.",
+   "week": "2026-12-14",
+   "rank": 19
+  },
+  {
+   "id": "2026-12-13-ruby-savage-radiant-life",
+   "kind": "set",
+   "title": "Radiant Life w/ Ruby Savage",
+   "who": "Ruby Savage",
+   "source": "NTS",
+   "date": "6 Dec 2026",
+   "url": "https://www.nts.live/shows/ruby-savage/episodes/ruby-savage-6th-december-2026",
+   "note": "A new episode of Ruby Savage's Radiant Life show on NTS.",
+   "week": "2026-12-14",
+   "rank": 20
+  },
+  {
+   "id": "2026-12-13-dom-servini-our-time-is-now",
+   "kind": "set",
+   "title": "Dom Servini presents: Our Time Is Now!",
+   "who": "Dom Servini",
+   "source": "One Jazz Radio (Mixcloud)",
+   "date": "29 Nov 2026",
+   "url": "https://www.mixcloud.com/WeAreOneJazz/dom-servini-presents-our-time-is-now-29-november-2026/",
+   "note": "Dom Servini, who played the Near Mint Record Store in 2026, with his latest show for One Jazz Radio.",
+   "week": "2026-12-14",
+   "rank": 21
   }
  ],
  "lineup2027": [],
@@ -2409,6 +2862,24 @@
    "name": "Bradley Zero",
    "type": "dj",
    "items": [
+    {
+     "title": "Bradley Zero Presents: Rhythm Section (9 Dec)",
+     "url": "https://www.nts.live/shows/rhythmsection/episodes/rhythmsection-9th-december-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-12",
+     "seen": "2026-12-13",
+     "newUntil": "2026-12-20"
+    },
+    {
+     "title": "Bradley Zero Presents: Rhythm Section (25 Nov)",
+     "url": "https://www.nts.live/shows/rhythmsection/episodes/rhythmsection-25th-november-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-11",
+     "seen": "2026-12-13",
+     "newUntil": "2026-12-20"
+    },
     {
      "title": "Rhythm Section on NTS (March 2026)",
      "url": "https://www.mixcloud.com/NTSRadio/bradley-zero-presents-rhythm-section-4th-march-2026/",
@@ -2873,6 +3344,15 @@
    "type": "dj",
    "items": [
     {
+     "title": "Ruf Dug (London)",
+     "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-11th-december-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-12",
+     "seen": "2026-12-13",
+     "newUntil": "2026-12-20"
+    },
+    {
      "title": "Ruf Dug (NTS, 27 Nov 2026)",
      "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-27th-november-2026",
      "platform": "NTS",
@@ -2906,6 +3386,15 @@
    "name": "Macca",
    "type": "dj",
    "items": [
+    {
+     "title": "The One Glove Breakfast Show w/ Macca: 2026 Special",
+     "url": "https://www.nts.live/shows/macca/episodes/macca-12th-december-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-12",
+     "seen": "2026-12-13",
+     "newUntil": "2026-12-20"
+    },
     {
      "title": "The One Glove Breakfast Show w/ Macca & Spraoi Mór (NTS, 5 Dec 2026)",
      "url": "https://www.nts.live/shows/macca/episodes/macca-5th-december-2026",
@@ -3731,6 +4220,15 @@
    "items": [
     {
      "title": "Radiant Life w/ Ruby Savage",
+     "url": "https://www.nts.live/shows/ruby-savage/episodes/ruby-savage-6th-december-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-12",
+     "seen": "2026-12-13",
+     "newUntil": "2026-12-20"
+    },
+    {
+     "title": "Radiant Life w/ Ruby Savage",
      "url": "https://www.nts.live/shows/ruby-savage/episodes/ruby-savage-8th-november-2026",
      "platform": "NTS",
      "by": "NTS Radio",
@@ -3838,6 +4336,202 @@
      "url": "https://www.mixcloud.com/BRYANGEE/stream/"
     }
    ]
+  },
+  "yu su": {
+   "name": "YU SU",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Yu Su (Kaifeng), 8 Dec",
+     "url": "https://www.nts.live/shows/yu-su/episodes/yu-su-8th-december-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-12",
+     "seen": "2026-12-13",
+     "newUntil": "2026-12-20"
+    },
+    {
+     "title": "Yu Su (Kaifeng), 10 Nov",
+     "url": "https://www.nts.live/shows/yu-su/episodes/yu-su-10th-november-2026",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2026-11",
+     "seen": "2026-12-13",
+     "newUntil": "2026-12-20"
+    }
+   ],
+   "profiles": []
+  },
+  "dom servini": {
+   "name": "Dom Servini",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Dom Servini presents: Our Time Is Now! (29 Nov 2026)",
+     "url": "https://www.mixcloud.com/WeAreOneJazz/dom-servini-presents-our-time-is-now-29-november-2026/",
+     "platform": "Mixcloud",
+     "by": "One Jazz Radio",
+     "posted": "2026-11",
+     "seen": "2026-12-13",
+     "newUntil": "2026-12-20"
+    },
+    {
+     "title": "Jazztronics 115 with Dom Servini on Jazz FM",
+     "url": "https://www.mixcloud.com/dom-servini/jazztronics-115-with-dom-servini-on-jazz-fm/",
+     "platform": "Mixcloud",
+     "by": "Dom Servini",
+     "posted": "",
+     "seen": "2026-12-13",
+     "newUntil": ""
+    }
+   ],
+   "profiles": [
+    {
+     "label": "Mixcloud",
+     "url": "https://www.mixcloud.com/dom-servini/"
+    }
+   ]
+  },
+  "marcia carr": {
+   "name": "Marcia Carr",
+   "type": "dj",
+   "items": [
+    {
+     "title": "2 Decks And A Mixer: Revival set by Marcia DaVinylMC (Jan 2026)",
+     "url": "https://www.mixcloud.com/Marcia_CarrtheDJ/2-decks-and-a-mixer-revival-set-by-marcia-davinylmc-jan-2026/",
+     "platform": "Mixcloud",
+     "by": "Marcia Carr",
+     "posted": "2026-01",
+     "seen": "2026-12-13",
+     "newUntil": ""
+    }
+   ],
+   "profiles": [
+    {
+     "label": "Mixcloud",
+     "url": "https://www.mixcloud.com/Marcia_CarrtheDJ/"
+    }
+   ]
+  },
+  "dj spinna": {
+   "name": "DJ Spinna",
+   "type": "dj",
+   "items": [
+    {
+     "title": "DJ Spinna Live at House In The Park, Atlanta 2025",
+     "url": "https://www.mixcloud.com/DjSpinna718/dj-spinna-live-at-house-in-the-park-atlanta-2025/",
+     "platform": "Mixcloud",
+     "by": "DJ Spinna",
+     "posted": "2025",
+     "seen": "2026-12-13",
+     "newUntil": ""
+    },
+    {
+     "title": "DJ Spinna at Afternoon Delight, Winter Music Conference, Miami 2009",
+     "url": "https://www.mixcloud.com/DjSpinna718/dj-spinna-at-afternoon-delight-winter-music-conference-miami-2009/",
+     "platform": "Mixcloud",
+     "by": "DJ Spinna",
+     "posted": "",
+     "seen": "2026-12-13",
+     "newUntil": ""
+    }
+   ],
+   "profiles": [
+    {
+     "label": "Mixcloud",
+     "url": "https://www.mixcloud.com/DjSpinna718/"
+    }
+   ]
+  },
+  "henry greenleaf": {
+   "name": "Henry Greenleaf",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Midrib w/ Henry Greenleaf, 20 Aug 2025",
+     "url": "https://www.mixcloud.com/Reprezent/midrib-w-henry-greenleaf-wednesday-20th-august-2025/",
+     "platform": "Mixcloud",
+     "by": "Reprezent Radio",
+     "posted": "2025-08",
+     "seen": "2026-12-13",
+     "newUntil": ""
+    }
+   ],
+   "profiles": [
+    {
+     "label": "Mixcloud",
+     "url": "https://www.mixcloud.com/Henrygreenleaf/"
+    }
+   ]
+  },
+  "al wooton": {
+   "name": "Al Wooton",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Al Wootton",
+     "url": "https://www.rinse.fm/episodes/al-wootton-13-04-2024-2000",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2024-04",
+     "seen": "2026-12-13",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "patrick forge": {
+   "name": "Patrick Forge",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Jazz And The Art Of The Arranger pt.2: Colours in Brass",
+     "url": "https://www.mixcloud.com/patrickforge5/jazz-and-the-art-of-the-arranger-pt2-colours-in-brass/",
+     "platform": "Mixcloud",
+     "by": "Patrick Forge",
+     "posted": "2023",
+     "seen": "2026-12-13",
+     "newUntil": ""
+    }
+   ],
+   "profiles": [
+    {
+     "label": "Mixcloud",
+     "url": "https://www.mixcloud.com/patrickforge5/"
+    }
+   ]
+  },
+  "sophie callis": {
+   "name": "Sophie Callis",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Sophie Callis // 26-05-21",
+     "url": "https://www.mixcloud.com/worldwidefm/sophie-callis-26-05-21/",
+     "platform": "Worldwide FM",
+     "by": "Worldwide FM",
+     "posted": "2021-05",
+     "seen": "2026-12-13",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "chris p cuts": {
+   "name": "Chris P Cuts",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Chris P Cuts w/ Tawiah",
+     "url": "https://www.nts.live/shows/chrispcuts/episodes/chris-p-cuts-18th-december-2019",
+     "platform": "NTS",
+     "by": "NTS Radio",
+     "posted": "2019-12",
+     "seen": "2026-12-13",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
   }
  },
  "explore": {
@@ -6989,6 +7683,207 @@
    "from": "Sheffield",
    "page": "https://noboundsfestival.co.uk/artists/winston-hazel",
    "checked": "2026-12-11"
+  },
+  "tone b nimble": {
+   "name": "Tone B. Nimble",
+   "bio": "Veteran Chicago-rooted DJ Anthony Fields co-founded the Al-Tone Edits disco label and now runs Soul Is My Salvation, a gospel reissue, cassette and party project.",
+   "tags": [
+    "House",
+    "Disco",
+    "Gospel"
+   ],
+   "from": "",
+   "page": "https://ra.co/dj/tonebnimble/biography",
+   "checked": "2026-12-13"
+  },
+  "eves drop collective": {
+   "name": "Eves'drop Collective",
+   "bio": "A UK crew of women DJs, MCs and vocalists formed during the 2020 lockdown to get more women seen and heard behind the decks and on the mic.",
+   "tags": [
+    "Soul",
+    "Jazz",
+    "House"
+   ],
+   "from": "UK",
+   "page": "https://www.mixcloud.com/EvesDropDJs/",
+   "checked": "2026-12-13"
+  },
+  "winston hazel josey rebelle": {
+   "name": "Winston Hazel & Josey Rebelle",
+   "bio": "Sheffield pioneer Winston Hazel, who helped shape bleep techno with Forgemasters and championed early house at Jive Turkey, shares the decks with Josey Rebelle.",
+   "tags": [
+    "House",
+    "Techno"
+   ],
+   "from": "",
+   "page": "https://noboundsfestival.co.uk/artists/winston-hazel",
+   "checked": "2026-12-13"
+  },
+  "juls": {
+   "name": "Juls",
+   "bio": "British-Ghanaian producer and DJ behind key Afrobeats records for Mr Eazi and Burna Boy, whose own albums later branched into amapiano.",
+   "tags": [
+    "Afrobeats",
+    "Amapiano"
+   ],
+   "from": "Hackney, East London",
+   "page": "https://en.wikipedia.org/wiki/Juls",
+   "checked": "2026-12-13"
+  },
+  "sweetpea": {
+   "name": "Sweetpea",
+   "bio": "Drum and bass and jungle DJ-producer with more than fifteen years in the scene, a former BBC Radio 1 D&B show host and Rinse FM resident.",
+   "tags": [
+    "Drum and bass",
+    "Jungle"
+   ],
+   "from": "",
+   "page": "https://ra.co/dj/sweetpea/biography",
+   "checked": "2026-12-13"
+  },
+  "selectacee": {
+   "name": "Selectacee",
+   "bio": "Jungle-focused DJ and producer from the Sexy Lady Massive crew who ranges across UKG, UK funky and 140, and has toured alongside Sherelle.",
+   "tags": [
+    "Jungle",
+    "UK garage",
+    "UK funky"
+   ],
+   "from": "Manchester",
+   "page": "https://www.leedsfestival.com/artists/selectacee/",
+   "checked": "2026-12-13"
+  },
+  "lady passion": {
+   "name": "Lady Passion",
+   "bio": "Record collector since age eleven and long-running Rinse FM resident, playing soulful old-skool, UK and US garage and house.",
+   "tags": [
+    "UK garage",
+    "House"
+   ],
+   "from": "South London",
+   "page": "https://www.rinse.fm/shows/lady-passion",
+   "checked": "2026-12-13"
+  },
+  "blissy e drey": {
+   "name": "Blissy E & Drey",
+   "bio": "Blissy E hosts Run The Riddim on Melodic Distraction and Noods Radio, digging through soul, jazz, funk and reggae heritage; here she's joined by Drey.",
+   "tags": [
+    "Soul",
+    "Jazz",
+    "Reggae"
+   ],
+   "from": "",
+   "page": "https://www.melodicdistraction.com/api-sub/article/host-spotlight-blissy-e",
+   "checked": "2026-12-13"
+  },
+  "big squeeze soul": {
+   "name": "Big Squeeze Soul",
+   "bio": "Vinyl-only London party from DJs Tyler and Archie that grew from flat parties into sold-out nights of rare soul, Latin, jazz-funk and boogie.",
+   "tags": [
+    "Soul",
+    "Jazz funk",
+    "Boogie"
+   ],
+   "from": "London",
+   "page": "https://pilotmagazine.uk/article/big-squeeze-soul-is-a-party-you-can-actually-dance-at",
+   "checked": "2026-12-13"
+  },
+  "bristol northern soul club": {
+   "name": "Bristol Northern Soul Club",
+   "bio": "Collective started in 2021 by Levanna McLean and Eve Burgsoul to keep Northern Soul's rare-vinyl dance culture alive for a new, younger crowd.",
+   "tags": [
+    "Northern soul"
+   ],
+   "from": "Bristol",
+   "page": "https://www.bristol247.com/culture/music/the-northern-soul-club-taking-bristol-by-storm/",
+   "checked": "2026-12-13"
+  },
+  "rhys baker": {
+   "name": "Rhys Baker",
+   "bio": "DJ and label manager at Brighton's Tru Thoughts, a returning We Out Here selector who has hosted shows on Worldwide FM, Noods and Threads.",
+   "tags": [
+    "Electronic"
+   ],
+   "from": "",
+   "page": "https://greatescapefestival.com/artists/rhys-baker/",
+   "checked": "2026-12-13"
+  },
+  "avi del mono": {
+   "name": "Avi Del Mono",
+   "bio": "Former Boiler Room general manager and host of NTS show Hear No Evil, with off-mainstream sets that run from hip-hop and dub to warm electronica.",
+   "tags": [
+    "Hip hop",
+    "Dub",
+    "Electronica"
+   ],
+   "from": "Lisbon",
+   "page": "https://www.mixcloud.com/avidelmono/reposts/",
+   "checked": "2026-12-13"
+  },
+  "jmg collective": {
+   "name": "JMG Collective",
+   "bio": "Female-led music company covering artist management and events, whose DJ collective books and showcases women DJs.",
+   "tags": [],
+   "from": "London",
+   "page": "https://www.wildernessfestival.com/music/jmg-collective/",
+   "checked": "2026-12-13"
+  },
+  "jonjo jury": {
+   "name": "Jonjo Jury",
+   "bio": "Genre-hopping DJ and promoter with twenty-plus years in London's queer nightlife, playing anything from Hi-NRG and vocal disco to late-night house.",
+   "tags": [
+    "Disco",
+    "Hi-NRG",
+    "House"
+   ],
+   "from": "London",
+   "page": "https://www.standardhotels.com/culture/pride-with-jonjo-jury",
+   "checked": "2026-12-13"
+  },
+  "magdalena moursy alexanderos": {
+   "name": "Magdalena Moursy & Alexanderos",
+   "bio": "Magdalena Moursy presents Sounds from Egypt on Worldwide FM, sharing Cairo record-shop finds and rare Alexandrian cassettes of experimental Egyptian music.",
+   "tags": [
+    "Experimental",
+    "Folk"
+   ],
+   "from": "",
+   "page": "https://www.worldwidefm.net/episode/sounds-from-egypt-magdalena-moursy-w-sarah-el-miniawy-simsara-music-maurice-louca",
+   "checked": "2026-12-13"
+  },
+  "zaereo": {
+   "name": "ZAEREO",
+   "bio": "Worldwide FM host, DJ and curator bridging international rock, jazz and experimental music, with a focus on Global South sounds.",
+   "tags": [
+    "Jazz",
+    "Experimental",
+    "Latin"
+   ],
+   "from": "London",
+   "page": "https://www.worldwidefm.net/hosts/zaereo",
+   "checked": "2026-12-13"
+  },
+  "anti social jazz club": {
+   "name": "Anti Social Jazz Club",
+   "bio": "Jazz collective that champions both the greats and new talent through improvisation-minded DJ residencies, a Melodic Distraction show and an experimental jazz live series.",
+   "tags": [
+    "Jazz"
+   ],
+   "from": "",
+   "page": "https://www.melodicdistraction.com/api-sub/episode/anti-social-jazz-club",
+   "checked": "2026-12-13"
+  },
+  "chris wheatley": {
+   "name": "Chris Wheatley",
+   "bio": "UK DJ and record collector with around thirty years of digging, playing boogie, electrofunk, reggae and jazz, and a three-time We Out Here regular.",
+   "tags": [
+    "Boogie",
+    "Disco",
+    "Funk"
+   ],
+   "from": "UK",
+   "page": "https://www.amsterdam-dance-event.nl/en/artists-speakers/chris-wheatley/2529305",
+   "checked": "2026-12-13"
   }
  }
 }
