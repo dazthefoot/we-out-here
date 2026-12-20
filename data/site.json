@@ -1,362 +1,360 @@
 {
- "generated": "2026-12-13T21:43:00Z",
+ "generated": "2026-12-20T22:30:00Z",
  "stories": [
   {
-   "id": "2026-12-14-thundercat",
-   "name": "Thundercat",
+   "id": "2026-12-21-kahil-el-zabar",
+   "name": "Kahil El'Zabar",
    "type": "live",
-   "week": "2026-12-14",
+   "headline": "Kahil El'Zabar: fifty years of spirit, rhythm and thumb piano",
+   "standfirst": "A Chicago percussionist who learned his craft in church, in the AACM and in Ghana, Kahil El'Zabar has spent half a century keeping spiritual jazz burning. In 2026 he played We Out Here twice in one weekend.",
+   "paras": [
+    "Picture a boy on the South Side of Chicago, shovelling snow off a neighbour's path every winter. The neighbour happens to be Mahalia Jackson. On Sundays he sits in Mount Carmel Baptist Church, where the music director is Ramsey Lewis. That boy was born Clifton Blackburn in November 1953, and the world now knows him as Kahil El'Zabar, one of the great keepers of the spiritual jazz flame.",
+    "Rhythm came early. His father, a police officer who drummed for fun, bought him a drum kit when he was four. His dad's favourite tune was Compared to What, and the two of them would riff on it together, trading vocal lines and rhythms around the house. By sixteen, the story goes, Kahil was already playing professionally with the saxophonist Gene Ammons.",
+    "Then came the Association for the Advancement of Creative Musicians, Chicago's legendary collective of free-thinking players. Kahil joined in the early seventies as a teenager, and in 1975, aged just twenty-two, he became its chairman. Around the same time, in 1973, he travelled to Ghana to study African music at first hand. That journey shaped everything that followed, from the hand drums and ankle bells he plays to the haunting kalimba, the thumb piano that has become his signature sound.",
+    "In the seventies he founded the Ethnic Heritage Ensemble, a band that has now been running for around half a century. Over the years it has featured Chicago heavyweights such as Joseph Bowie, Edward Wilkerson and Ernest Dawkins, and lately it has settled into a tight trio with trumpeter Corey Wilkes and baritone saxophonist Alex Harding. Alongside it he has led the Ritual Trio, which recorded with Archie Shepp and with Pharoah Sanders.",
+    "His address book is remarkable. Kahil has played with Dizzy Gillespie, Cannonball Adderley, Stevie Wonder, Paul Simon and Nina Simone, and he even designed West African clothing for Simone. He has recorded more than thirty albums, and in 2014 France made him a Chevalier of Arts and Letters. His philosophy is simple: the spirit of how you approach the music matters more than technique.",
+    "The last few years have brought a joyful late flowering on the London label Spiritmuse. There was A Time for Healing in 2022, a young Chicago saxophonist named Isaiah Collier in the band. Then Spirit Gatherer, a tribute to Don Cherry, in 2023, and Open Me, A Higher Consciousness of Sound and Spirit, in 2024, which mixes originals with McCoy Tyner and that old family favourite, Compared to What.",
+    "We Out Here took him to heart early. His 2024 set with the Ethnic Heritage Ensemble became a festival fan favourite, so in 2026 the festival gave him two moments. If he comes back to Dorset, go and find the man with the thumb piano, and let him open the door for you."
+   ],
+   "facts": [
+    {
+     "k": "Born",
+     "v": "Chicago, 1953"
+    },
+    {
+     "k": "Signature sound",
+     "v": "Kalimba and hand percussion"
+    },
+    {
+     "k": "Band",
+     "v": "Ethnic Heritage Ensemble"
+    },
+    {
+     "k": "Recent label",
+     "v": "Spiritmuse"
+    },
+    {
+     "k": "Honour",
+     "v": "French Chevalier, 2014"
+    }
+   ],
+   "atWoh": "At We Out Here in 2026, Kahil El'Zabar played twice: the Ethnic Heritage Ensemble opened Lush Life on Saturday lunchtime, and on Sunday evening he led A Love Supreme on the Main Stage.",
+   "listen": [],
+   "sources": [
+    {
+     "label": "Wikipedia: Kahil El'Zabar",
+     "url": "https://en.wikipedia.org/wiki/Kahil_El%27Zabar"
+    },
+    {
+     "label": "Wikipedia: Ethnic Heritage Ensemble",
+     "url": "https://en.wikipedia.org/wiki/Ethnic_Heritage_Ensemble"
+    },
+    {
+     "label": "Brooklyn Rail: Opening the Door",
+     "url": "https://brooklynrail.org/2024/04/music/Opening-the-Door/"
+    },
+    {
+     "label": "The Amazing Musical Journey of Kahil El'Zabar",
+     "url": "https://www.aol.com/amazing-musical-journey-kahil-el-150000093.html"
+    },
+    {
+     "label": "All About Jazz: Kahil El'Zabar",
+     "url": "https://www.allaboutjazz.com/musicians/kahil-elzabar"
+    },
+    {
+     "label": "We Out Here: An introduction to spiritual jazz at WOH'26",
+     "url": "https://weoutherefestival.com/2026/08/an-introduction-spiritual-jazz-at-woh26/"
+    }
+   ],
+   "week": "2026-12-21",
    "order": 1,
-   "readMins": 4,
-   "headline": "Thundercat: from thrash metal to Kendrick's secret weapon",
-   "standfirst": "Stephen Bruner has played in a boyband, a thrash band and Erykah Badu's band before becoming one of the most distinctive voices in modern soul. In 2026 he brought his six-string magic to the We Out Here Main Stage.",
-   "paras": [
-    "Here's a bassist who once had a minor pop hit in Germany with a boyband, then spent years thrashing away in a hardcore metal outfit, and later ended up holding together one of the most celebrated hip-hop albums of the century. That is not three different people. That is Stephen Bruner, the man the world knows as Thundercat, and he brought that whole wonderfully unlikely life story to the We Out Here Main Stage on a Friday night in 2026.",
-    "Music was in the house from the very start. Stephen was born and raised in Los Angeles, the son of drummer Ronald Bruner Senior, who played behind the Temptations, Gladys Knight and Diana Ross. His big brother Ronald Junior became a formidable drummer too. Stephen picked up the bass at the age of four. The family moved around South Central, Compton and Watts, and he has recalled standing on the roof of their apartment with his dad during the riots, watching a nearby petrol station burn.",
-    "As a teenager he did that brief boyband stint with a group called No Curfew, then followed his brother into Suicidal Tendencies, the thrash band where he spent around nine years touring the world. By the mid-2000s he had drifted into the orbit of Sa-Ra and the Los Angeles underground, and Erykah Badu recruited him for her live band and her New Amerykah sessions. It was Badu who nudged him towards a project of his own. Not every gig went smoothly, mind. He has said Snoop Dogg once let him go for playing a little too unconventionally.",
-    "Then came Flying Lotus. The producer and Brainfeeder boss heard something special, encouraged him to sing, and helped shape his debut, The Golden Age of Apocalypse, in 2011. Apocalypse followed in 2013. Lotus also introduced him to Kendrick Lamar, and Thundercat's elastic, jazz-soaked bass lines became the spine of To Pimp a Butterfly in 2015. He has said his personal mission during those sessions was simply to make Kendrick laugh, and that when mastering wrapped at eight in the morning, he cried. A Grammy for These Walls followed.",
-    "His own records grew bolder and funnier. Drunk arrived in 2017, all falsetto and late-night absurdity, and It Is What It Is in 2020, a record shadowed by grief for his friend Mac Miller, which won him a second Grammy. Throughout, the stage name nods to the eighties cartoon, and his love of anime, from Dragon Ball Z to Evangelion, runs right through his songs and his style.",
-    "In April 2026 he released Distracted, his first album in six years, again on Brainfeeder. It brought in Tame Impala, Willow, Lil Yachty, A$AP Rocky and Channel Tres, plus a posthumous appearance from Mac Miller, and it went to number one on the UK R&B albums chart. Critics praised that soft, almost angelic falsetto, even if a few grumbled about the silly jokes. That record was the reason he landed at the top of We Out Here's third lineup wave.",
-    "So if a six-string bass solo that turns on a sixpence into a cartoon punchline sounds like your idea of a good night, keep an eye on the festival. We Out Here returns from the nineteenth to the twenty-second of August 2027 at Wimborne St Giles in Dorset, and there is every chance the next unlikely genius is already on Gilles Peterson's list."
-   ],
-   "facts": [
-    {
-     "k": "From",
-     "v": "Los Angeles"
-    },
-    {
-     "k": "Real name",
-     "v": "Stephen Lee Bruner"
-    },
-    {
-     "k": "Label",
-     "v": "Brainfeeder"
-    },
-    {
-     "k": "Latest album",
-     "v": "Distracted (2026)"
-    },
-    {
-     "k": "Grammys",
-     "v": "Two, in 2016 and 2021"
-    }
-   ],
-   "atWoh": "At We Out Here in 2026, Thundercat headlined the festival's third lineup announcement and played the Main Stage on Friday night from 21:40 to 22:50, fresh from releasing Distracted.",
-   "listen": [
-    {
-     "label": "NPR Tiny Desk Concert, 2017",
-     "url": "https://www.npr.org/event/music/558127580/thundercat-tiny-desk-concert"
-    }
-   ],
-   "sources": [
-    {
-     "label": "Factory International: An introduction to Thundercat",
-     "url": "https://factoryinternational.org/factoryplus/an-introduction-to-thundercat/"
-    },
-    {
-     "label": "Rolling Stone: Meet Thundercat",
-     "url": "https://www.rollingstone.com/music/music-news/meet-thundercat-the-jazz-fusion-genius-behind-kendrick-lamars-butterfly-70653/"
-    },
-    {
-     "label": "Wikipedia: Distracted (Thundercat album)",
-     "url": "https://en.wikipedia.org/wiki/Distracted_(Thundercat_album)"
-    },
-    {
-     "label": "PopMatters: Distracted review",
-     "url": "https://www.popmatters.com/thundercat-distracted-review"
-    },
-    {
-     "label": "Wordplay: We Out Here 2026 third wave",
-     "url": "https://www.wordplaymagazine.com/blog-1/2026/3/26/lged9v6cw42m1wqtwonbs5ix4cx55c"
-    }
-   ],
-   "audio": "audio/2026-12-14-thundercat.mp3",
-   "audioSecs": 222
-  },
-  {
-   "id": "2026-12-14-aja-monet",
-   "name": "aja monet",
-   "type": "live",
-   "week": "2026-12-14",
-   "order": 2,
-   "readMins": 4,
-   "headline": "aja monet: the Brooklyn poet who makes jazz bands sing her words",
-   "standfirst": "A slam champion at nineteen and a Grammy nominee for her debut album, aja monet blurs the line between poem and song. She has now brought her surrealist blues to We Out Here twice.",
-   "paras": [
-    "Imagine a Sunday afternoon in a Dorset field, a jazz band breathing behind her, and a poet who leaves a festival crowd in tears and itching to do something about the world. That was aja monet at We Out Here in 2024, and it tells you nearly everything about her. She doesn't recite poems over music. She lets the band and the words lean on each other until the line between a poem and a song goes blurry.",
-    "Her story starts in New York, where she grew up moving between Queens and Brooklyn with her mum and two siblings, sometimes living at her grandmother's. Her mother, a secretary at a doctor's office, fought to get her into better schools, and those school trips took a young aja to museums, operas and Carnegie Hall. She has said that church sermons and kitchen-table conversations first taught her how much words can do. Poetry became her outlet as a teenager, and in 2007, aged just nineteen, she became the youngest ever Grand Slam champion at the legendary Nuyorican Poets Cafe.",
-    "From there the page took over for a while. She studied at Sarah Lawrence College and the School of the Art Institute of Chicago, worked alongside Saul Williams, who asked her to co-edit an anthology gathering a hundred poets, and published collections including The Black Unicorn Sings in 2010 and My Mother Was a Freedom Fighter in 2017. She calls herself a surrealist blues poet, and she has always been an organiser too, rooting her art in the oral tradition and the Black radical tradition, where art is a kind of community work.",
-    "The big turning point came with a record. During lockdown she went into Westlake Recording Studios in Los Angeles, the same rooms where Thriller was made, with a remarkable band led by Chief Xian aTunde Adjuah, the trumpeter once known as Christian Scott. Around him were Marcus Gilmore on drums, Luques Curtis on bass, Weedie Braimah on percussion and the siblings Elena and Samora Pinderhughes on flute and piano. The result, when the poems do what they do, came out in June 2023 on the label drink sum wtr. Its title comes from a line in her elegy for the poet Sonia Sanchez, and it earned a Grammy nomination for Best Spoken Word Poetry Album the following year.",
-    "She has talked about the sacred feeling of making music together again after a year or two apart, and about seeing words first and foremost as sounds. She also jokes that she's a bit of a hoarder of old footage, and that archival instinct runs through the films she directed for her songs. On stage she has never wanted a band that simply replays the album. She wants a collective that improvises and finds its own way each night.",
-    "Twenty twenty-six has been a huge year. In May she released her second album, the color of rain, co-produced with Justin Brown and Meshell Ndegeocello, with guests including Georgia Anne Muldrow, Ambrose Akinmusire, Brandee Younger, Mick Jenkins and Vic Mensa. Two days before release she made her Carnegie Hall debut, closing a circle that began on those childhood school trips. Then came a late-summer run through Europe, with Dorset as one of its first stops.",
-    "That stop was a Saturday afternoon set on the Lush Life stage at We Out Here 2026, a homecoming of sorts after that unforgettable Sunday two years earlier. If her words have stirred something in you, keep an eye on the lineup for We Out Here 2027, which runs from the nineteenth to the twenty-second of August at Wimborne St Giles in Dorset. It's exactly the kind of field where a poem can stop a whole crowd in its tracks."
-   ],
-   "facts": [
-    {
-     "k": "From",
-     "v": "Brooklyn and Queens, New York"
-    },
-    {
-     "k": "Breakthrough",
-     "v": "Youngest Nuyorican Grand Slam champion, 2007"
-    },
-    {
-     "k": "Debut album",
-     "v": "when the poems do what they do, 2023"
-    },
-    {
-     "k": "Latest album",
-     "v": "the color of rain, May 2026"
-    },
-    {
-     "k": "Label",
-     "v": "drink sum wtr"
-    }
-   ],
-   "atWoh": "aja monet first played We Out Here on a Sunday afternoon in 2024, leaving the crowd in tears. She returned in 2026 for a Saturday set on the Lush Life stage, 15:40 to 16:30.",
-   "listen": [],
-   "sources": [
-    {
-     "label": "AnOther Magazine interview",
-     "url": "https://www.anothermag.com/design-living/14971/aja-monet-poet-when-the-poems-do-what-they-do-album-interview"
-    },
-    {
-     "label": "Andscape feature",
-     "url": "https://andscape.com/features/for-aja-monet-theres-power-in-the-poetry/"
-    },
-    {
-     "label": "NPR album review",
-     "url": "https://www.npr.org/2023/06/08/1180152530/aja-monet-when-the-poems-do-what-they-do-review"
-    },
-    {
-     "label": "WNYC All Of It, Feb 2024",
-     "url": "https://www.wnycstudios.org/podcasts/all-of-it/segments/poet-aja-monets-grammy-nominated-spoken-word-album"
-    },
-    {
-     "label": "BrooklynVegan: the color of rain tour",
-     "url": "https://www.brooklynvegan.com/aja-monet-announces-tour-for-new-lp-the-color-of-rain-carnegie-hall-included/"
-    },
-    {
-     "label": "Crack Magazine: We Out Here 2024",
-     "url": "https://crackmagazine.net/article/long-reads/we-out-here-2024-five-key-performances/"
-    }
-   ],
-   "audio": "audio/2026-12-14-aja-monet.mp3",
-   "audioSecs": 232
-  },
-  {
-   "id": "2026-12-14-calibre",
-   "name": "Calibre",
-   "type": "dj",
-   "week": "2026-12-14",
-   "order": 3,
    "readMins": 3,
-   "headline": "Calibre: the Belfast fiddler who gave liquid funk its soul",
-   "standfirst": "From a Troubles-era childhood in Belfast to his own Signature label, Dominick Martin has spent nearly three decades making drum and bass that is as melancholy as it is moving.",
-   "paras": [
-    "It's half past midnight at Rhythm Corner on the Friday of last August's festival, the field still humming and the crowd settling in for the long haul. A bassline rolls in, deep and warm, with a melody on top that feels faintly sad even as everyone starts to move. That is the signature sound of Calibre, the Belfast producer Dominick Martin, who has spent close to three decades making drum and bass that seems to dance and ache at the same time.",
-    "His story starts in South Belfast during the Troubles, a childhood he has described as grim and frightening. Music offered a way out. At about five he was picked from a school of hundreds for violin lessons, which he admits he did not enjoy, finding them far too strict. Even so, he went on to play fiddle and tin whistle in traditional Irish bands, picked up a reputation for remarkable pitch, painted, and later studied fine art.",
-    "Drum and bass arrived via his brother, who brought home early jungle records. Funnily enough, Dominick did not like them at first, until a Goldie record changed his mind. He began producing in 1995 on a borrowed eight-track and cheap keyboards, sent a tape to David Holmes that led to an early release, and put out his first single in 1998. The DJ Fabio heard something special, coined the phrase liquid funk to describe it, and signed him to Creative Source, where his debut album Musique Concrète landed in 2001, whittled down from a couple of hundred tracks.",
-    "Wanting full control, he launched his own label, Signature, in 2003, inspired by his collaborators Marcus Intalex and ST Files running their own imprint. The following year brought Mr Majestic, a cult anthem made with High Contrast, then the acclaimed album Second Sun in 2005 and the long running Shelflife series of unreleased gems. He is famously prolific, often writing tunes for one particular set so they are heard only once, and he has never allowed official remixes of his work. In 2013 he even mixed an instalment of the Fabriclive series.",
-    "He has always been restless about where he works. He spent years on Valentia, a remote island off Ireland's west coast, recording gentler music under his own name, then moved to Berlin at the end of 2020. A set at Houghton, where he was told to play whatever he liked, nudged him towards the slower tempo of his 2021 album Feeling Normal. This year he told Resident Advisor about his habit of writing three tunes a day, and in May released Tricklemore Sea, a deeply personal thirteen track record built around his own voice and drifting through ambient, folk and shoegaze. Goldie and Mala both lined up to sing his praises.",
-    "So when Calibre took to Rhythm Corner in the small hours with SP:MC on the mic, it was a rare chance to hear one of drum and bass's quiet giants at full tilt. We Out Here returns from 19 to 22 August 2027 at Wimborne St Giles in Dorset, and if bass lines that tug at the heart are your thing, that late night corner of the site is where you will want to be."
-   ],
-   "facts": [
-    {
-     "k": "From",
-     "v": "Belfast, Northern Ireland"
-    },
-    {
-     "k": "Real name",
-     "v": "Dominick Martin"
-    },
-    {
-     "k": "Label",
-     "v": "Signature (founded 2003)"
-    },
-    {
-     "k": "Breakthrough",
-     "v": "Musique Concrète, 2001"
-    },
-    {
-     "k": "Latest album",
-     "v": "Tricklemore Sea, May 2026"
-    }
-   ],
-   "atWoh": "At We Out Here in 2026, Calibre played Rhythm Corner in the small hours of Saturday, 00:30 to 02:30, joined by SP:MC on the mic.",
-   "listen": [
-    {
-     "label": "Calibre DJ mixes on SoundCloud",
-     "url": "https://soundcloud.com/calibresignature/sets/calibre-dj-mixes"
-    },
-    {
-     "label": "RA Exchange interview, Apr 2026",
-     "url": "https://ra.co/exchange/834"
-    }
-   ],
-   "sources": [
-    {
-     "label": "Wikipedia: Calibre (musician)",
-     "url": "https://en.wikipedia.org/wiki/Calibre_(musician)"
-    },
-    {
-     "label": "fabric: In conversation with Calibre",
-     "url": "https://fabriclondon.com/posts/in-conversation-with-calibre"
-    },
-    {
-     "label": "DJ Mag: Calibre, raising the standard",
-     "url": "https://djmag.com/content/calibre-rasing-standard"
-    },
-    {
-     "label": "Mixmag interview, Feb 2021",
-     "url": "https://mixmag.net/feature/calibre-younger-generation-genre-berlin-nightclubs-drum-bass-interview"
-    },
-    {
-     "label": "RA Exchange EX.794: Calibre",
-     "url": "https://ra.co/exchange/834"
-    },
-    {
-     "label": "We Rave You: Tricklemore Sea",
-     "url": "https://weraveyou.com/2026/05/calibre-tricklemore-sea-album-signature-recordings/"
-    }
-   ],
-   "audio": "audio/2026-12-14-calibre.mp3",
-   "audioSecs": 205
+   "audio": "audio/2026-12-21-kahil-el-zabar.mp3",
+   "audioSecs": 194
   },
   {
-   "id": "2026-12-14-corto-alto",
-   "name": "corto.alto",
-   "type": "live",
-   "week": "2026-12-14",
-   "order": 4,
-   "readMins": 4,
-   "headline": "corto.alto: the Glasgow trombonist who learned to let go",
-   "standfirst": "Liam Shortall's corto.alto went from Glasgow jazz nights to a Mercury Prize shortlist by mixing brass, hip-hop beats and dub. Their 2026 Ninja Tune album, Some Small Fortune, saw the self-confessed control freak share the wheel.",
-   "paras": [
-    "Here's a band name that's also a joke. Liam Shortall has Spanish roots, and if you translate his surname into Spanish, short tall, you get corto.alto. It's a fitting name for a Glasgow trombonist who keeps setting jazz on a collision course with hip-hop, dub and club music, and somehow makes the whole thing swing.",
-    "corto.alto started in Glasgow as Shortall's project. He plays trombone, bass and effects. Around him, a live band grew up out of the city's jazz scene, with Graham Costello on drums, Fergus McCreadie on keys and a rotating horn section. The live records they called Live From 435 won Best Band and Best Album at the Scottish Jazz Awards in 2020. The year after, Shortall picked up an award for innovation in jazz at the Scottish Awards for New Music, and the band won Best Band again in 2023.",
-    "Then came the debut album, Bad With Names, which made the Mercury Prize shortlist in 2024. Shortall studied jazz, but he doesn't like being boxed in by the word. As a teenager he was hooked on hip-hop production, and he still talks about sampling, the nineties jazz rap of A Tribe Called Quest, De La Soul and J Dilla, and his love of dub and classical music. He's also a notoriously hard worker. For a Bandcamp release called 30/108, he went through 108 sketches sitting on his hard drive and finished thirty full pieces in thirty days.",
-    "In September 2026 Ninja Tune released his second album, Some Small Fortune. It runs to fifteen tracks about memory and nostalgia, and seven of them feature guests. There's alt-soul singer anaiis, the Nigerian rapper Vector, the Chicago rapper Mick Jenkins, Edinburgh folk artist Jacob Alon and BINA. Shortall happily calls himself a control freak. He's said the biggest lesson of this record was learning to let go and trust the people around him. Each collaborator got a folder of thirty-second demos and a short written brief, closer to a creative prompt than a score. He even flew out to Lagos to shoot the video for Vector's track.",
-    "The closing song, Noblehill, has a great backstory. Shortall first pictured it after watching Jacob Alon play at South by Southwest, and it took around three years to finish. Near the end there were writing sessions running from half past midnight until four in the morning, and he still had to head to Edinburgh Airport for a US tour before it was done. The vocals were first recorded in his flat in Govanhill. The street noise kept getting in, so they were redone properly in a studio.",
-    "These days the band is touring the album hard. After an Edinburgh International Festival show and UK dates through the winter, they've got a Hogmanay gig in Edinburgh and a Barrowland Ballroom show in Glasgow for Celtic Connections at the end of January. We Out Here crowds already know them. In 2024 they closed the Main Stage on the final day with a full-throttle set, and in 2026 they were back on the Main Stage on Friday afternoon.",
-    "If you want that kind of moment for yourself, where brass, beats and bass all hit at once in a Dorset field, We Out Here returns to Wimborne St Giles from the nineteenth to the twenty-second of August 2027. Tickets have sold out, so keep an eye out for the official resale in the new year, then go and find the band you haven't heard of yet."
-   ],
-   "facts": [
-    {
-     "k": "From",
-     "v": "Glasgow"
-    },
-    {
-     "k": "Leader",
-     "v": "Liam Shortall, trombone and bass"
-    },
-    {
-     "k": "Breakthrough",
-     "v": "Bad With Names, Mercury shortlist 2024"
-    },
-    {
-     "k": "Latest album",
-     "v": "Some Small Fortune, Ninja Tune, 2026"
-    }
-   ],
-   "atWoh": "At We Out Here in 2024, corto.alto closed the Main Stage on the final day with a high-energy set. They returned in 2026 to play the Main Stage on Friday from 16:40 to 17:30.",
-   "listen": [],
-   "sources": [
-    {
-     "label": "Wikipedia: corto.alto",
-     "url": "https://en.wikipedia.org/wiki/Corto.alto"
-    },
-    {
-     "label": "Clash: Learning To Let Go, Sept 2026",
-     "url": "https://www.clashmusic.com/features/learning-to-let-go-corto-alto-interviewed/"
-    },
-    {
-     "label": "The Skinny: corto.alto on friendship and collaboration",
-     "url": "https://www.theskinny.co.uk/music/interviews/corto-alto-on-friendship-and-collaboration"
-    },
-    {
-     "label": "The Skinny: Music Now podcast, Nov 2026",
-     "url": "https://www.theskinny.co.uk/music/interviews/music-now-podcast-corto-alto-on-their-new-lp-some-small-fortune"
-    },
-    {
-     "label": "15 Questions: corto.alto on 30/108",
-     "url": "https://15questions.net/interview/cortoalto-about-30108-overcoming-doubts-and-finishing-things/"
-    },
-    {
-     "label": "Viper Mag: We Out Here 2024 recap",
-     "url": "https://www.vipermag.com/2024/08/20/recap-we-out-here-festival-2024/"
-    }
-   ],
-   "audio": "audio/2026-12-14-corto-alto.mp3",
-   "audioSecs": 227
-  },
-  {
-   "id": "2026-12-14-lefto-early-bird",
-   "name": "Lefto Early Bird",
+   "id": "2026-12-21-patrick-forge",
+   "name": "Patrick Forge",
    "type": "dj",
-   "week": "2026-12-14",
-   "order": 5,
-   "readMins": 3,
-   "headline": "Lefto Early Bird: thirty years of being first to the party",
-   "standfirst": "From Brussels graffiti kid to Studio Brussel institution and Brownswood artist, the selector FACT called your favourite DJ's favourite DJ brought his life story to Dorset in sound and pictures.",
+   "headline": "Patrick Forge: the man who opened the doors at Dingwalls",
+   "standfirst": "A phone call from Gilles Peterson turned a late-night jazz broadcaster into one of London's best-loved selectors. Nearly forty years on, Patrick Forge still hosts the longest Sunday at We Out Here.",
    "paras": [
-    "Picture a teenage graffiti writer in Brussels who was always the first one up after a big night out. His mates gave him a nickname for it, a playful twist on the French for early riser, and it stuck. Three decades later that kid, born Stéphane Lallemand in Anderlecht, is Lefto Early Bird, a selector so respected that FACT once crowned him your favourite DJ's favourite DJ.",
-    "He fell for hip-hop in his early teens and was DJing by the mid-nineties, still at school, practising at a friend's house after lessons and learning the ropes from Starflam, the biggest rap crew Belgium ever produced. Scratching came first. Then came school parties, little bars around Brussels, and a job running the hip-hop racks at the Music Mania record shop, back when hip-hop was swallowing half the shop floor.",
-    "The real turning point arrived in 1999, when Studio Brussel handed him a hip-hop show. It began as The Hop alongside the MC Krewcial and grew into the Lefto Show, which ran for more than twenty years and became the station's longest-running programme. Guests ranged from Slum Village and Flying Lotus to A-Trak and J Rocc. Before that he had cut his teeth on a pirate station, broadcasting at six in the morning, which suits the nickname rather nicely.",
-    "Somewhere in the early two-thousands his ears drifted towards jazz, partly, he says, because his dad used to play Stan Getz around the house. In 2005 Blue Note let him and Krewcial loose on its vaults for the remix album Out of the Blue. His father died shortly before it came out, something he still wishes had gone differently. Then in 2007, at a student night in Ghent, Gilles Peterson turned up after hearing him on the radio, and a long friendship began, with regular invitations to Peterson's Worldwide festival in Sète.",
-    "Since then he has shared bills with J Dilla, Floating Points, Robert Glasper and BadBadNotGood, played a Boiler Room in 2016 just a week after the Brussels attacks, and in March 2024 released his debut album, Motherless Father, on Peterson's Brownswood label. It is a jazz-heavy, electronic record with singer Iman Houssein, the German duo aint about me and saxophonist Simbad, which he describes as a deep pre-club record to fire you up before a night out.",
-    "These days he broadcasts weekly from Kiosk Radio, a little wooden hut in a Brussels park, where listeners from Canada to the States chat along as he plays. He left Studio Brussel in 2020 and celebrated thirty years behind the decks in 2025 with a thirty-hour marathon at the kiosk and a big show at Ancienne Belgique. He also spoke of building an audiovisual show around footage from his early years, and his 2026 We Out Here slot was billed as a live AV set.",
-    "So picture Rhythm Corner on a Thursday afternoon, the festival only just waking up, and the original early bird soundtracking it with sound and pictures. We Out Here returns from the nineteenth to the twenty-second of August 2027 at Wimborne St Giles in Dorset. Get there early, keep your ears open, and you might just find your own new favourite DJ."
+    "It started with a phone call. In the mid-eighties a young record-shop worker was playing jazz on a Sunday night radio show on Kiss FM, back when it was still a pirate station. Somebody was listening: Gilles Peterson. Patrick Forge still doesn't know how Gilles got hold of his number, but the question on the other end of the line was simple. Did he want to do the Sunday afternoon thing at Dingwalls?",
+    "Patrick was born in Ipswich and, by the eighties, was working at Reckless Records in London and writing for the magazine Soul Underground. He had wanted to be a musician, and when that didn't quite happen, he says, everything else just fell into place. He has never had a separate DJ persona. What you hear is simply him.",
+    "Dingwalls was a club inside Camden Market, and from 1986 its Sunday afternoon session, Talkin' Loud and Saying Something, became the heartbeat of a scene. Patrick usually opened, playing moody, spiritual jazz to crews of jazz dancers who arrived as the doors opened and took over the floor. Later, Gilles would go wider and live bands like Roy Ayers would play. The crowd was a glorious mix of dancers, soul fans, tourists, mods and ravers. Patrick called his first sessions a baptism of fire.",
+    "When the club was sold in 1991, the last session featured Incognito and Jocelyn Brown, and Patrick remembers spinning a seven inch into a sea of hands. By then Gilles had borrowed the club's name for his new label, Talkin' Loud. The press called it all acid jazz. Patrick has always said that was a marketing term, though it caught the spirit of the times.",
+    "Radio stayed at the centre of his life. His show The Cosmic Jam ran on Kiss for twenty-one years and later moved to Mi-Soul, and today he hosts a monthly show on N T S. He compiled the Rebirth of Cool series, which tracked jazz into hip-hop, breakbeat and drum and bass, and in the late nineties he ran Inspiration Information with Phil Asher at the Notting Hill Arts Club, an early home for broken beat.",
+    "Then there's Brazil. Since the early nineties Patrick has made music with Chris Franck as Da Lata, a band that mixes Brazilian flavour with a London sensibility, and his DJ sets lean further into Latin jazz than many of his peers. His records have taken him a long way from Camden. At a club in Tokyo, a DJ once asked to slip one of her father's tracks into his set, and he happily stepped aside.",
+    "At We Out Here he brings Dingwalls back to life on Sunday in the Love Dancin' tent, all day long. Go early, dance late, and let Patrick show you how a Sunday should be spent."
    ],
    "facts": [
     {
-     "k": "From",
-     "v": "Brussels, Belgium"
+     "k": "Born",
+     "v": "Ipswich"
     },
     {
-     "k": "Real name",
-     "v": "Stéphane Lallemand"
+     "k": "Famous for",
+     "v": "Dingwalls Sunday sessions with Gilles Peterson"
     },
     {
      "k": "Radio",
-     "v": "Studio Brussel 1999-2020, now Kiosk Radio"
+     "v": "The Cosmic Jam on Kiss FM; monthly NTS show"
     },
     {
-     "k": "Debut album",
-     "v": "Motherless Father, Brownswood, 2024"
+     "k": "Band",
+     "v": "Da Lata, with Chris Franck"
     }
    ],
-   "atWoh": "At We Out Here in 2026, Lefto Early Bird opened Thursday at Rhythm Corner with a two-hour live AV set from 16:30 to 18:30. It is the only We Out Here appearance we could confirm.",
+   "atWoh": "At We Out Here in 2026, Patrick Forge hosted Another Sunday Afternoon at Dingwalls with friends in the Love Dancin' tent, running from eleven in the morning until midnight.",
    "listen": [
     {
-     "label": "Kiosk Radio show, May 2026",
-     "url": "https://www.mixcloud.com/KioskRadio/think-outside-the-kiosk-w-lefto-early-bird-kiosk-radio-24052026/"
+     "label": "Patrick Forge on NTS, May 2024",
+     "url": "https://www.nts.live/shows/patrickforge/episodes/patrickforge-20th-may-2024"
     },
     {
-     "label": "Think Outside The Kiosk w/ Lefto Early Bird (Kiosk Radio, 22 Nov 2026)",
-     "url": "https://soundcloud.com/kioskradio/think-outside-the-871641831"
+     "label": "Jazz and the Art of the Arranger pt.2 (Mixcloud)",
+     "url": "https://www.mixcloud.com/patrickforge5/jazz-and-the-art-of-the-arranger-pt2-colours-in-brass/"
     }
    ],
    "sources": [
     {
-     "label": "The Brussels Times: How Lefto changed the beat over three decades",
-     "url": "https://www.brusselstimes.com/art-culture/1762917/how-lefto-changed-the-beat-over-three-decades/"
+     "label": "Wikipedia: Patrick Forge",
+     "url": "https://en.wikipedia.org/wiki/Patrick_Forge"
     },
     {
-     "label": "Red Bull Music Academy Daily: Lefto interview",
-     "url": "https://daily.redbullmusicacademy.com/2014/10/lefto-interview"
+     "label": "Red Bull Music Academy: Nightclubbing: Dingwalls",
+     "url": "https://daily.redbullmusicacademy.com/2013/05/nightclubbing-dingwalls"
     },
     {
-     "label": "METAL Magazine: Lefto Early Bird interview",
-     "url": "https://metalmagazine.eu/en/post/lefto-early-bird"
+     "label": "Aloha Got Soul: Patrick Forge interview",
+     "url": "https://alohagotsoul.com/2014/09/02/interview-patrick-forge-on-playing-records-for-a-living"
     },
     {
-     "label": "Mixmag: Motherless Father release",
-     "url": "https://mixmag.net/read/lefto-early-bird-latest-album-release-news"
+     "label": "WARM Agency: Patrick Forge",
+     "url": "https://www.warmagency.com/pages/patrick-forge"
+    },
+    {
+     "label": "NTS: Patrick Forge",
+     "url": "https://www.nts.live/artists/4470-patrick-forge"
     }
    ],
-   "audio": "audio/2026-12-14-lefto-early-bird.mp3",
-   "audioSecs": 214
+   "week": "2026-12-21",
+   "order": 2,
+   "readMins": 3,
+   "audio": "audio/2026-12-21-patrick-forge.mp3",
+   "audioSecs": 177
+  },
+  {
+   "id": "2026-12-21-shabaka",
+   "name": "Shabaka",
+   "type": "live",
+   "headline": "Shabaka: the saxophone hero who chose to breathe differently",
+   "standfirst": "He led two of London's most thrilling bands, then put down the instrument that made his name. Shabaka Hutchings' turn to the flute has become one of the bravest stories in modern jazz.",
+   "paras": [
+    "On New Year's Day 2023, one of the most celebrated saxophonists in the world made an announcement that stopped people in their tracks. Shabaka Hutchings was putting the saxophone down, indefinitely. He would focus on the flute instead, starting with the Japanese bamboo flute called the shakuhachi. For a musician whose fierce, rhythmic tenor had powered London's jazz explosion, it was like a sprinter deciding to take up walking meditation.",
+    "To understand the shock, you have to know what came before. Shabaka is one of the many alumni of Tomorrow's Warriors, the London development programme that also nurtured Ezra Collective, Nubya Garcia and Moses Boyd. He led Sons of Kemet and Shabaka and the Ancestors, and he was part of the electronic jazz trio The Comet Is Coming. One critic described his saxophone style as confrontational and staccato. It filled festival fields and made the new London sound famous around the world.",
+    "But by his own account, years of intense touring had worn down his enthusiasm for the horn. He had already bought his first shakuhachi back in 2019, and the flute was pulling him somewhere quieter. Fittingly, his final live saxophone performance, on the seventh of December 2023 at the Institute of Contemporary Arts in London, was John Coltrane's A Love Supreme.",
+    "The new direction arrived in April 2024 on the legendary Impulse! label. Perceive Its Beauty, Acknowledge Its Grace was his first solo album, recorded over six days in 2022 at Van Gelder Studio in New Jersey. The guest list was extraordinary: André 3000, Laraaji, Moses Sumney, Esperanza Spalding, Floating Points, Brandee Younger and Lianne La Havas among them. He played shakuhachi, other flutes including the Slavic svirel and the South American quena, and clarinet, with a whisper of tenor sax right at the end.",
+    "The way he made it was unusual too. He gave the musicians no music in advance, asked them to play in the same room without headphones, and told them to play as if every piece were an intro or an outro. He also asked his father to read a poem from his own book without warning. His dad did it in a single take, finishing exactly on the last note. The album went to number one on the U K jazz chart.",
+    "Shabaka's flute had already turned up on André 3000's New Blue Sun, part of a wider wave of interest in jazz flute. And the story keeps moving. In 2026 he appeared on Miguel Atwood-Ferguson's Ananta, Spirit of Coltrane, which Stereogum has just named one of the three best jazz albums of the year.",
+    "Shabaka once said you have to keep music moving, and that's what all his heroes did. Come and hear what moving forward sounds like when he next plays We Out Here."
+   ],
+   "facts": [
+    {
+     "k": "Bands",
+     "v": "Sons of Kemet, Shabaka and the Ancestors, The Comet Is Coming"
+    },
+    {
+     "k": "Solo debut",
+     "v": "Perceive Its Beauty, Acknowledge Its Grace (2024)"
+    },
+    {
+     "k": "Label",
+     "v": "Impulse!"
+    },
+    {
+     "k": "Main instrument now",
+     "v": "Shakuhachi and flutes"
+    }
+   ],
+   "atWoh": "At We Out Here in 2026, Shabaka played the Lush Life stage on Sunday afternoon, from ten to four until twenty to five.",
+   "listen": [
+    {
+     "label": "KEXP A Deeper Listen: Shabaka Hutchings Relaxes Into Change",
+     "url": "https://kexp.org/podcasts/a-deeper-listen/2024/6/18/shabaka-hutchings-relaxes-into-change/"
+    }
+   ],
+   "sources": [
+    {
+     "label": "NPR World Cafe: Shabaka trades in his sax for the flute",
+     "url": "https://www.npr.org/sections/world-cafe/2024/06/13/nx-s1-5005097/shabaka-trades-in-his-sax-for-the-flute-on-his-solo-debut-album"
+    },
+    {
+     "label": "Wikipedia: Perceive Its Beauty, Acknowledge Its Grace",
+     "url": "https://en.wikipedia.org/wiki/Perceive_Its_Beauty,_Acknowledge_Its_Grace"
+    },
+    {
+     "label": "KEXP: Shabaka Hutchings Relaxes Into Change",
+     "url": "https://kexp.org/podcasts/a-deeper-listen/2024/6/18/shabaka-hutchings-relaxes-into-change/"
+    },
+    {
+     "label": "Stereogum: The 10 best jazz albums of 2026",
+     "url": "https://stereogum.com/2533137/the-10-best-jazz-albums-of-2026/lists/year-in-review/2026-in-review"
+    },
+    {
+     "label": "We Out Here: Tomorrow's Warriors at 35",
+     "url": "https://weoutherefestival.com/2026/05/tomorrows-warriors-at-35-building-the-future-honouring-the-lineage/"
+    }
+   ],
+   "week": "2026-12-21",
+   "order": 3,
+   "readMins": 3,
+   "audio": "audio/2026-12-21-shabaka.mp3",
+   "audioSecs": 185
+  },
+  {
+   "id": "2026-12-21-mr-scruff",
+   "name": "Mr Scruff",
+   "type": "dj",
+   "headline": "Mr Scruff: potato men, pots of tea and six-hour sets",
+   "standfirst": "A Manchester art student who drew cartoons and dug for anything with drums became one of Britain's most beloved DJs. At We Out Here, Friday in the Love Dancin' tent belongs to him.",
+   "paras": [
+    "If a record has got drums in it, Mr Scruff will buy it. Country, folk, soundtracks, children's records, it doesn't matter. That simple rule has built one of the most wonderfully weird record collections in Britain, and turned a scruffy-bearded art student into a DJ who can keep a dancefloor grinning for six hours straight.",
+    "He was born Andrew Carthy in Macclesfield in February 1972. As a kid he made pretend radio shows on tape, and by thirteen he was in silly bands with silly names. Before music paid the bills, he stacked shelves at a Kwik Save near Stockport. He studied fine art in Sheffield, and his stage name comes from two things: his facial hair and his loose, wobbly drawing style. His cartoons ran in the magazine Jockey Slut, and the famous potato men first appeared as doodles in his school books. You'll still see them on his record sleeves and projected on screens at his gigs.",
+    "Then came Ninja Tune. In 1999 he released the album Keep It Unreal, and its launch party grew into a club night of the same name. At first he booked guests like Roots Manuva and Andrew Weatherall, but he soon decided to play the whole night himself, from start to finish. Keep It Unreal became an institution, with a long residency at the Music Box in Manchester and later at Band on the Wall.",
+    "The same year gave him his best-known tune, Get a Move On, built around a sample of the composer Moondog. It ended up in car adverts and phone campaigns, and the comedian Victoria Wood chose it as one of her Desert Island Discs. Trouser Jazz followed in 2002, reaching the top thirty, and in 2004 he mixed the first Keep It Solid Steel compilation. There's a lovely story that when Ninja Tune called about a new album, he admitted he'd forgotten he was still signed to them.",
+    "And then there's the tea. Scruff started selling cups of tea from a little room at the Music Box, with the money going to charity. He took the tea stall on tour to festivals, became known as the DJ with the teashop, and later co-ran the Teacup Kitchen café in Manchester until the first lockdown in 2020. These days he's also a vocal supporter of grassroots music venues, and a big fan of bhangra and South Asian records.",
+    "We Out Here is home turf. He's a festival regular, and every year he takes over Friday in the Love Dancin' tent. In 2026 he went back to back for six hours with DJ Spinna, an old friend he first toured North America with in 2003, with Vanessa Freeman and M C Kwasi on the microphone. The festival has just put the recording online.",
+    "So pack a flask, find the festival's audiophile tent, and settle in for the long haul. Mr Scruff will take care of the rest."
+   ],
+   "facts": [
+    {
+     "k": "Real name",
+     "v": "Andrew Carthy"
+    },
+    {
+     "k": "Born",
+     "v": "Macclesfield, 1972"
+    },
+    {
+     "k": "Label",
+     "v": "Ninja Tune"
+    },
+    {
+     "k": "Club night",
+     "v": "Keep It Unreal"
+    },
+    {
+     "k": "Best-known tune",
+     "v": "Get a Move On (1999)"
+    }
+   ],
+   "atWoh": "At We Out Here in 2026, Mr Scruff played a six-hour Friday set in the Love Dancin' tent with DJ Spinna and Vanessa Freeman, as he does every year.",
+   "listen": [
+    {
+     "label": "Mr Scruff and DJ Spinna, Live From WOH '26",
+     "url": "https://www.mixcloud.com/weoutherefestival/mr-scruff-dj-spinna-live-from-woh-26/"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Mr. Scruff",
+     "url": "https://en.wikipedia.org/wiki/Mr._Scruff"
+    },
+    {
+     "label": "The Skinny: Tea with Mr. Scruff",
+     "url": "https://www.theskinny.co.uk/clubs/interviews/inside-the-imaginarium-tea-with-mr-scruff"
+    },
+    {
+     "label": "Now Then: Mr Scruff, 20 years of Keeping It Unreal",
+     "url": "https://manchester.nowthenmagazine.com/issue-67/mr-scruff/"
+    },
+    {
+     "label": "Resident Advisor: Mr Scruff biography",
+     "url": "https://ja.ra.co/dj/mrscruff/biography"
+    },
+    {
+     "label": "Clash: Mr Scruff on keeping music venues alive",
+     "url": "https://www.clashmusic.com/features/creative-people-are-always-resourceful-mr-scruff-on-gentrification-and-keeping-music-venues-alive/"
+    },
+    {
+     "label": "We Out Here: Mr Scruff and DJ Spinna, Live From WOH '26",
+     "url": "https://weoutherefestival.com/2026/12/mr-scruff-dj-spinna-live-from-woh26/"
+    }
+   ],
+   "week": "2026-12-21",
+   "order": 4,
+   "readMins": 3,
+   "audio": "audio/2026-12-21-mr-scruff.mp3",
+   "audioSecs": 187
+  },
+  {
+   "id": "2026-12-21-isaiah-collier",
+   "name": "Isaiah Collier",
+   "type": "live",
+   "headline": "Isaiah Collier: Chicago's young torchbearer chooses joy",
+   "standfirst": "Raised on the South Side in a house full of music, Isaiah Collier learned from Chicago's elders and now carries Coltrane's fire into a new century. In 2026 he brought it to the Brawnswood stage.",
+   "paras": [
+    "It began with a flyer that blew into his mother's hands. It was for a music camp, and it gave an eleven-year-old boy from Park Manor on Chicago's South Side his first go on a saxophone. Today Isaiah Collier is one of Chicago's most decorated young saxophonists, and his music sounds like Chicago's whole jazz history breathing through one horn.",
+    "He grew up in a brick bungalow in a very musical family, one of three brothers. His father, a keyboard player and singer, started taking him to gigs at about twelve, and Isaiah soon realised music could pay. His mother remembers the family forming a band in the house late at night while he practised. His dad also made him a bet: that he could learn circular breathing, the trick of playing without ever stopping for air, during his first year of high school.",
+    "Chicago's elders took him under their wing. He studied with Vincent Davis, who trained a generation of local players, and through him met the great Roscoe Mitchell. Mitchell's first lesson was one note, held for thirteen minutes. James Carter taught him more about breathing, he played in Ernest Dawkins' big band, and he joined Kahil El'Zabar's quartet for the 2022 album A Time for Healing. He also studied at the Jazz Institute of Chicago, the Brubeck Institute in California and Chicago State University.",
+    "With his band The Chosen Few he self-released a debut, Return of the Black Emperor, then followed it with Cosmic Transitions in 2021 and Parallel Universe in 2023. In 2024 he recorded two albums in the same week for Division 81: The World Is On Fire, and The Almighty, which The New York Times named one of the top ten jazz recordings of the year. The awards piled up too, including DownBeat Rising Star honours and the Chicago Tribune's jazz artist of the year.",
+    "Isaiah thinks big. He once compared music to chemistry, an idea sparked when a mentor quizzed him about his algebra and told him the two were no different. He has written a long suite about four hundred years of African diaspora history, and he believes the cultural differences between people can be bridged through the twelve notes of the scale.",
+    "In 2026 he released an E P called JOY, singing and playing piano on record for only the second time. He describes choosing joy as an act of resistance, a refusal to fall into despair. He has also spent the year honouring John Coltrane in his centenary, with tribute concerts in Chicago and at the D C Jazz Festival.",
+    "Watch him once and you'll understand why Chicago's elders trusted him with the flame. Catch Isaiah Collier the next time he plays We Out Here."
+   ],
+   "facts": [
+    {
+     "k": "From",
+     "v": "Park Manor, South Side of Chicago"
+    },
+    {
+     "k": "Band",
+     "v": "Isaiah Collier and The Chosen Few"
+    },
+    {
+     "k": "Label",
+     "v": "Division 81"
+    },
+    {
+     "k": "Latest release",
+     "v": "JOY EP (2026)"
+    }
+   ],
+   "atWoh": "At We Out Here in 2026, Isaiah Collier played the Brawnswood stage on Saturday evening, from quarter past six.",
+   "listen": [
+    {
+     "label": "WBGO Art of the Story: Isaiah Collier chooses joy",
+     "url": "https://www.wbgo.org/podcast/art-of-the-story/2026-08-31/isaiah-collier-chooses-joy"
+    }
+   ],
+   "sources": [
+    {
+     "label": "DownBeat: The Zeitgeist of Isaiah Collier",
+     "url": "https://downbeat.com/news/detail/the-zeitgeist-of-isaiah-collier"
+    },
+    {
+     "label": "WBGO: Isaiah Collier chooses joy",
+     "url": "https://www.wbgo.org/podcast/art-of-the-story/2026-08-31/isaiah-collier-chooses-joy"
+    },
+    {
+     "label": "South Side Weekly: Sonic chemistry",
+     "url": "https://southsideweekly.com/sonic-chemistry-saxophonist-isaiah-collier/"
+    },
+    {
+     "label": "WTTW: An emerging Chicago talent",
+     "url": "https://news.wttw.com/2019/09/26/isaiah-collier-emerging-chicago-talent-jazz-and-blues"
+    },
+    {
+     "label": "Chicago Presents: Isaiah Collier",
+     "url": "https://chicagopresents.uchicago.edu/people/isaiah-collier"
+    }
+   ],
+   "week": "2026-12-21",
+   "order": 5,
+   "readMins": 3,
+   "audio": "audio/2026-12-21-isaiah-collier.mp3",
+   "audioSecs": 178
   }
  ],
  "storyMeta": {
@@ -365,7 +363,8 @@
   "themes": {
    "2026-11-30": "Roots of the village",
    "2026-12-07": "Brazil and beyond",
-   "2026-12-14": "Bass lines and big voices"
+   "2026-12-14": "Bass lines and big voices",
+   "2026-12-21": "Keepers of the flame"
   },
   "featured": [
    "Gilles Peterson",
@@ -382,13 +381,18 @@
    "aja monet",
    "Calibre",
    "corto.alto",
-   "Lefto Early Bird"
+   "Lefto Early Bird",
+   "Kahil El'Zabar",
+   "Patrick Forge",
+   "Shabaka",
+   "Mr Scruff",
+   "Isaiah Collier"
   ]
  },
  "scout": {
-  "lastRun": "2026-12-13T21:43:00Z",
-  "week": "2026-12-14",
-  "summary": "Sunday top-up: this week's stories (Bass lines and big voices) stay as published on 11 Dec; no 2027 lineup or resale news yet; 17 new mixes across 9 new artists, 32 new Spotify links (119 of 487 acts) and 18 new act profiles (274 of 487).",
+  "lastRun": "2026-12-20T22:30:00Z",
+  "week": "2026-12-21",
+  "summary": "Keepers of the flame: stories on Kahil El'Zabar, Patrick Forge, Shabaka, Mr Scruff and Isaiah Collier with British-voice audio; no new 2027 lineup or ticket news; 8 new mixes and 10 new artists in Mixes, 12 new Spotify links and 9 new act profiles; buzz refreshed with Shabaka and Anz.",
   "acts_skipped": {
    "Rroxymore": "2026-12-06",
    "Greentea Selecta": "2026-12-06",
@@ -424,12 +428,21 @@
    "Claudia TCZ": "2026-12-13",
    "Klash and Brown": "2026-12-13",
    "Andrew Devine": "2026-12-13",
-   "Nisha Duggal": "2026-12-13"
+   "Nisha Duggal": "2026-12-13",
+   "Eva May & Alex Attias": "2026-12-20",
+   "Sam Haughton": "2026-12-20",
+   "Siofra McComb": "2026-12-20",
+   "Missy A": "2026-12-20",
+   "Kev Mac": "2026-12-20",
+   "Credable & MC Stiffler": "2026-12-20",
+   "Mark Broadbent": "2026-12-20",
+   "Steve Taylor": "2026-12-20",
+   "Groove Junction": "2026-12-20"
   }
  },
  "buzz": {
-  "week": "2026-12-14",
-  "updated": "2026-12-11T19:00:00Z",
+  "week": "2026-12-21",
+  "updated": "2026-12-20T21:43:00Z",
   "items": [
    {
     "name": "Amaro Freitas",
@@ -463,15 +476,24 @@
     "type": "dj",
     "level": "hot",
     "rank": 4,
-    "why": "Her Touching Bass album Mali, which stitches house, grime, jazz and broken beat into a personal history of Black British dance music, made DJ Mag's top albums of 2026 on 8 December.",
-    "url": "https://djmag.com/features/dj-mags-top-albums-of-2026",
-    "linkLabel": "DJ Mag albums of 2026"
+    "why": "Her Touching Bass album Mali made DJ Mag's top albums of 2026 and was then shortlisted for Best Album at DJ Mag's Best of British awards on 17 December.",
+    "url": "https://djmag.com/features/dj-mag-best-of-british-awards-2026-winners",
+    "linkLabel": "DJ Mag Best of British"
+   },
+   {
+    "name": "Shabaka",
+    "type": "live",
+    "level": "rising",
+    "why": "He plays on Miguel Atwood-Ferguson's Ananta: Spirit Of Coltrane, which Stereogum ranked No. 3 in its best jazz albums of 2026 on 10 December.",
+    "url": "https://stereogum.com/2533137/the-10-best-jazz-albums-of-2026/lists/year-in-review/2026-in-review",
+    "linkLabel": "Stereogum jazz of 2026",
+    "rank": 5
    },
    {
     "name": "Knats",
     "type": "live",
     "level": "rising",
-    "rank": 5,
+    "rank": 6,
     "why": "The Newcastle 'Geordie jazz' band's A Great Day in Newcastle was up for the Mercury Prize at the October 22 ceremony, and it reached No. 39 on The Line of Best Fit's albums of 2026.",
     "url": "https://www.newcastleunited.com/en/news/stan-woodward-cooper-robson-knats-mercury-prize-interview",
     "linkLabel": "Mercury Prize interview"
@@ -480,46 +502,37 @@
     "name": "Femi Koleoso",
     "type": "dj",
     "level": "rising",
-    "rank": 6,
-    "why": "The Ezra Collective drummer and Thursday Rhythm Corner DJ talked through the band's new album, Here Because of Hope, in a big Stereogum interview in September.",
-    "url": "https://stereogum.com/2512331/ezra-collective-stay-hopeful/columns/ugly-beauty",
-    "linkLabel": "Stereogum interview"
+    "rank": 7,
+    "why": "Ezra Collective's Here Because of Hope, with Femi on drums, was nominated for Best Album at DJ Mag's Best of British awards on 17 December.",
+    "url": "https://djmag.com/features/dj-mag-best-of-british-awards-2026-winners",
+    "linkLabel": "DJ Mag Best of British"
    },
    {
     "name": "IZCO",
     "type": "dj",
     "level": "rising",
-    "rank": 7,
+    "rank": 8,
     "why": "His Brownswood debut POWERSCROFT, a love letter to the Hackney street he grew up on and to jungle, garage and broken beat, was named one of DJ Mag's top albums of 2026 in December.",
     "url": "https://djmag.com/features/dj-mags-top-albums-of-2026",
     "linkLabel": "DJ Mag albums of 2026"
    },
    {
-    "name": "Corto.Alto",
-    "type": "live",
-    "level": "steady",
-    "rank": 8,
-    "why": "Liam Shortall's new album SOME SMALL FORTUNE came out on Ninja Tune on 4 September with guests including anaiis and Mick Jenkins, and The Line of Best Fit gave it 8/10.",
-    "url": "https://www.thelineofbestfit.com/albums/on-some-small-fortune-corto-alto-finds-his-riches-in-other-people",
-    "linkLabel": "Line of Best Fit review"
+    "name": "Anz",
+    "type": "dj",
+    "level": "rising",
+    "why": "The Manchester producer marked more than a decade of releases with a 17 December NTS special titled A Decade+ of Dubs, the first of a series.",
+    "url": "https://www.nts.live/shows/anz/episodes/anz-17th-december-2026",
+    "linkLabel": "NTS: A Decade+ of Dubs",
+    "rank": 9
    },
    {
     "name": "Lone",
     "type": "live",
     "level": "rising",
-    "rank": 9,
+    "rank": 10,
     "why": "Hyperphantasia, his first album in five years, came in at No. 23 on The Fader's 50 best albums of 2026, published on 8 December.",
     "url": "https://thefader.com/2026/12/08/the-50-best-albums-of-2026",
     "linkLabel": "Fader albums of 2026"
-   },
-   {
-    "name": "Thundercat",
-    "type": "live",
-    "level": "steady",
-    "rank": 10,
-    "why": "He spent the autumn headlining his 31-date Distracted AF tour of North America, from Miami on 2 October to Los Angeles on 5 December, to support Distracted, his first album in six years.",
-    "url": "https://www.jambase.com/article/thundercat-tour-dates-2026-north-america",
-    "linkLabel": "Tour dates"
    },
    {
     "name": "Josh Johnson",
@@ -550,8 +563,8 @@
    },
    {
     "label": "▶ Mix",
-    "url": "https://www.mixcloud.com/worldwidefm/gilles-peterson-brownswood-20-special-10-12-26/",
-    "checked": "2026-12-11"
+    "url": "https://www.mixcloud.com/worldwidefm/gilles-peterson-live-from-india-w-bamboy-stain-live-studio-monkey-shoulder-03-12-26/",
+    "checked": "2026-12-20"
    },
    {
     "label": "WOH '26 set",
@@ -568,7 +581,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/jamz-supernova-live-from-woh-26/",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    {
     "label": "WOH '26 set",
@@ -580,7 +593,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/colleen-cosmo-murphy-live-at-woh26/",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    {
     "label": "WOH '26 set",
@@ -597,7 +610,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/the-mighty-zaf-live-from-woh26/",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    {
     "label": "WOH '26 set",
@@ -609,7 +622,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/let-the-sunshine-in-poly-ritmo-02-12-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "WOH '26 set",
@@ -631,7 +644,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-gary-bartz-04-06-26/",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    {
     "label": "Spotify (NTU Troop)",
@@ -653,7 +666,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-sampa-the-great-26-06-26/",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    {
     "label": "Worldwide FM show",
@@ -670,7 +683,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-plumm-09-07-26/",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    {
     "label": "Worldwide FM show",
@@ -682,7 +695,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-red-city-solidarity-disco-refugee-week-2026-18-06-26/",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    {
     "label": "Worldwide FM show",
@@ -704,7 +717,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/we-out-here-2026-it-takes-a-village-w-amaro-freitas-21-05-26/",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    {
     "label": "Worldwide FM show",
@@ -726,7 +739,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/soup-to-nuts-shy-one/episodes/soup-to-nuts-shy-one-9th-december-2026",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "Mali on Bleep",
@@ -809,7 +822,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/luke-una-09-12-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "pariah": [
@@ -821,7 +834,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/pariah-03-12-2026-2200",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "SoundCloud",
@@ -831,9 +844,14 @@
   ],
   "alexander nut": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/6u8wSmgvmVwsynaUkIYZMZ",
+    "checked": "2026-12-20"
+   },
+   {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/alexander-nut/episodes/alexander-nut-21st-november-2026",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "Mixcloud",
@@ -850,7 +868,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/sohoradio/kate-hutchinson-feat-daniel-avery-06032026/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "bradley zero": [
@@ -867,7 +885,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/rhythmsection/episodes/rhythmsection-9th-december-2026",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    {
     "label": "Mixcloud",
@@ -889,14 +907,14 @@
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/critical-music/ivy-lab-x-kasra-drum-bass-mini-mix-april-2025",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "tama sumo lakuti": [
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/dkmntl/dekmantel-mix-497-lakuti-tama-sumo",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "josey rebelle": [
@@ -913,7 +931,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/josey-rebelle-24-04-2023-1500",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "palms trax": [
@@ -930,7 +948,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/palmstrax/bbc-radio-1-essential-mix-13o118/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "SoundCloud",
@@ -952,7 +970,7 @@
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/calibresignature/sets/calibre-dj-mixes",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "SoundCloud",
@@ -974,7 +992,7 @@
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/coloringlessons/coloring-lessons-mix-series-063-king-britt",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "Mixcloud",
@@ -996,7 +1014,7 @@
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/nightmares-on-wax/mixmag-cover-mix",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "Mixcloud",
@@ -1018,14 +1036,14 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/weoutherefestival/mr-scruff-dj-spinna-live-from-woh-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "sadar bahar": [
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/platform/sadar-bahar",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "kenny dope": [
@@ -1042,7 +1060,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/Kenny_Dope/benji-b-mix-kenny-dope/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "Mixcloud",
@@ -1054,21 +1072,21 @@
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/touching-bass/episodes/touching-bass-21st-november-2026",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "ruf dug": [
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/ruf-dug/episodes/ruf-dug-11th-december-2026",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    }
   ],
   "macca": [
    {
     "label": "▶ Mix",
-    "url": "https://www.nts.live/shows/macca/episodes/macca-12th-december-2026",
-    "checked": "2026-12-13"
+    "url": "https://www.nts.live/shows/macca/episodes/macca-19th-december-2026",
+    "checked": "2026-12-20"
    }
   ],
   "james k": [
@@ -1085,21 +1103,21 @@
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/james-k/episodes/james-k-9th-december-2026",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "in flames": [
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/in-flames/episodes/in-flames-7th-august-2026",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "miss mash": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/tako-ti-je-to-miss-mash-27-11-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "coco maria": [
@@ -1111,42 +1129,42 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/breakfast-club-coco-coco-maria-24-11-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "magdalena moursy alexanderos": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/magdalena-moursy-25-11-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "alfie panaiotis tall nico": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/alfie-panaiotis-09-12-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "cosmo sofi": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/cosmosofi/we-out-here-monday-morning-mixtape-sofi-bastos/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "rohan rakhit": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/first-light-rohan-rakhit-w-basket-of-light-08-12-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "greg wilson": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/gregwilson/chicago-house-roots-jesse-saunders-vince-lawrence-selection-1986/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "charlie dark": [
@@ -1158,42 +1176,42 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/charliedark/school-of-dark-25323-live-from-tola-with-lebz-and-charlie-dark/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "kay suzuki": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/kaysuzuki/live-at-giant-steps-houghton-festival-aug-2026/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "papaoul": [
    {
     "label": "▶ Mix",
-    "url": "https://www.mixcloud.com/papaoul/the-basil-king-mix-003-baileafrotrapdancehall/",
-    "checked": "2026-12-11"
+    "url": "https://www.rinse.fm/episodes/papaoul-15-12-2026-1000",
+    "checked": "2026-12-20"
    }
   ],
   "tasha": [
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/tasha-16-11-2026-2200",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "mantra": [
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/sweetpea-08-03-2026-1500",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "sweetpea": [
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/sweetpea-08-03-2026-1500",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "dj flight": [
@@ -1205,21 +1223,26 @@
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/dj-flight-09-12-2026-1900",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "ella knight": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4D2qBR0fYCMgDI5ajIwF5B",
+    "checked": "2026-12-20"
+   },
+   {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/ella-knight-16-10-2026-1600",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "salute": [
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/salute-04-06-2023-1500",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "thundercat": [
@@ -1281,7 +1304,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/patrickforge5/da-bossa/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "Mixcloud",
@@ -1531,7 +1554,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/selassie-tbc/episodes/selassie-tbc-13th-november-2026",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "lefto early bird": [
@@ -1543,7 +1566,7 @@
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/kioskradio/think-outside-the-871641831",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "izco": [
@@ -1555,28 +1578,28 @@
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/izco-22-05-2026-1730",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "160 unity khadija al hanafi": [
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/slime-fm/episodes/slime-fm-3rd-june-2026",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "nadia ksaiba": [
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/soup-to-nuts/episodes/soup-to-nuts-nadia-ksaiba-21st-may-2026",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "tornado wallace": [
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/thelotradio/tornado-wallace-the-lot-radio",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "jimpster": [
@@ -1593,7 +1616,7 @@
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/jimpster/pathfinder-mix-002-jimpster",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "SoundCloud",
@@ -1615,7 +1638,7 @@
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/atjazz/atjazz-dj-mix-arco-facebook-50",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "SoundCloud",
@@ -1632,7 +1655,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/ehua-27-06-2026-2100",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "kotoa": [
@@ -1829,6 +1852,11 @@
     "label": "Apple Music",
     "url": "https://music.apple.com/us/artist/blawan/367813681",
     "checked": "2026-12-11"
+   },
+   {
+    "label": "▶ Mix",
+    "url": "https://soundcloud.com/platform/blawan-presents-kilner-boiler-room-berlin-live-set",
+    "checked": "2026-12-20"
    }
   ],
   "shackleton": [
@@ -1864,7 +1892,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/dbridge-10-12-2025-2200",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "glenn underground": [
@@ -1877,6 +1905,11 @@
     "label": "Apple Music",
     "url": "https://music.apple.com/us/artist/glenn-underground/2866151",
     "checked": "2026-12-11"
+   },
+   {
+    "label": "▶ Mix",
+    "url": "https://soundcloud.com/worldwide-fm/glenn-underground-worldwide-fm-x-rush-hour",
+    "checked": "2026-12-20"
    }
   ],
   "k lone": [
@@ -1902,7 +1935,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/GShockRadio/g-shock-radio-presents-channel-one-sound-system-show-2411/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "Mixcloud",
@@ -1936,21 +1969,21 @@
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/thelotradio/bda-radio-with-toribio-the-8",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "santa leticia": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/santa-leticia-09-12-26/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "k lone facta": [
    {
     "label": "▶ Mix",
     "url": "https://soundcloud.com/rinsefm/wisdomteeth120726",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "SoundCloud",
@@ -1962,21 +1995,21 @@
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/ruby-savage/episodes/ruby-savage-6th-december-2026",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    }
   ],
   "silva snipa": [
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/silva-snipa-16-10-2026-2100",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "giles smith": [
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/giles-smith/episodes/giles-smith-15th-october-2026",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    }
   ],
   "bryan gee": [
@@ -1993,7 +2026,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/bryan-gee-25-11-2026-1900",
-    "checked": "2026-12-11"
+    "checked": "2026-12-20"
    },
    {
     "label": "Mixcloud",
@@ -2036,7 +2069,7 @@
    {
     "label": "Spotify",
     "url": "https://open.spotify.com/album/6ieeIRvzRwhsxJL2aThKv4",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    }
   ],
   "herbert": [
@@ -2070,6 +2103,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/5sgVe9lPHFi84rVUhNPsEc",
     "checked": "2026-12-13"
+   },
+   {
+    "label": "▶ Mix",
+    "url": "https://soundcloud.com/geology365/ge-ology-mix-on-benji-b-show-bbc-radio-1",
+    "checked": "2026-12-20"
    }
   ],
   "emma jean thackray": [
@@ -2131,7 +2169,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/DjSpinna718/dj-spinna-live-at-house-in-the-park-atlanta-2025/",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    {
     "label": "Mixcloud",
@@ -2151,20 +2189,25 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/album/7E9SHjGLVC8acc87egHWMc",
     "checked": "2026-12-13"
+   },
+   {
+    "label": "▶ Mix",
+    "url": "https://soundcloud.com/theredisco/jkriv-disco-together-006",
+    "checked": "2026-12-20"
    }
   ],
   "yu su": [
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/yu-su/episodes/yu-su-8th-december-2026",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    }
   ],
   "dom servini": [
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/WeAreOneJazz/dom-servini-presents-our-time-is-now-29-november-2026/",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    {
     "label": "Mixcloud",
@@ -2176,7 +2219,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/Marcia_CarrtheDJ/2-decks-and-a-mixer-revival-set-by-marcia-davinylmc-jan-2026/",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    {
     "label": "Mixcloud",
@@ -2188,7 +2231,7 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/Reprezent/midrib-w-henry-greenleaf-wednesday-20th-august-2025/",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    {
     "label": "Mixcloud",
@@ -2200,14 +2243,14 @@
    {
     "label": "▶ Mix",
     "url": "https://www.rinse.fm/episodes/al-wootton-13-04-2024-2000",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    }
   ],
   "patrick forge": [
    {
     "label": "▶ Mix",
-    "url": "https://www.mixcloud.com/patrickforge5/jazz-and-the-art-of-the-arranger-pt2-colours-in-brass/",
-    "checked": "2026-12-13"
+    "url": "https://www.nts.live/shows/patrickforge/episodes/patrickforge-20th-may-2024",
+    "checked": "2026-12-20"
    },
    {
     "label": "Mixcloud",
@@ -2219,18 +2262,200 @@
    {
     "label": "▶ Mix",
     "url": "https://www.mixcloud.com/worldwidefm/sophie-callis-26-05-21/",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    }
   ],
   "chris p cuts": [
    {
     "label": "▶ Mix",
     "url": "https://www.nts.live/shows/chrispcuts/episodes/chris-p-cuts-18th-december-2019",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
+   }
+  ],
+  "isaiah collier": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/3dEmEoutUFwiwc427SFkMK",
+    "checked": "2026-12-20"
+   }
+  ],
+  "speakers corner quartet celebrates arthur russell": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6ieeIRvzRwhsxJL2aThKv4",
+    "checked": "2026-12-20"
+   }
+  ],
+  "trojan sound system": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/5YZtzNCAtK8InKydjWgED9",
+    "checked": "2026-12-20"
+   }
+  ],
+  "james alexander bright": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/5AuoxuzFyKAEiNaZfllATi",
+    "checked": "2026-12-20"
+   }
+  ],
+  "oscar jerome": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/39cDMNnxwjrKJE1dyt47jh",
+    "checked": "2026-12-20"
+   }
+  ],
+  "juls": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/7BIkk865pwBrSZetA8Izic",
+    "checked": "2026-12-20"
+   }
+  ],
+  "sp mc": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1YLeUsNujSB7Fp1tnCWZi2",
+    "checked": "2026-12-20"
+   }
+  ],
+  "dr banana": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/5tSY0bHhT8iqNItzfLMCvj",
+    "checked": "2026-12-20"
+   }
+  ],
+  "anz": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/anz/episodes/anz-17th-december-2026",
+    "checked": "2026-12-20"
+   }
+  ],
+  "prosumer": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/prosumer/episodes/prosumer-24th-november-2026",
+    "checked": "2026-12-20"
+   }
+  ],
+  "dj lag": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.rinse.fm/episodes/dj-lag-04-11-2025-2000",
+    "checked": "2026-12-20"
+   }
+  ],
+  "lou hayter": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.nts.live/shows/kit-grill/episodes/kit-grill-6th-october-2024",
+    "checked": "2026-12-20"
+   }
+  ],
+  "danniella dee": [
+   {
+    "label": "▶ Mix",
+    "url": "https://soundcloud.com/balamii/the-baddis-sound-w-danniella-dee-october-2024",
+    "checked": "2026-12-20"
+   }
+  ],
+  "rosie from the block": [
+   {
+    "label": "▶ Mix",
+    "url": "https://www.mixcloud.com/TheBoAtPod/rosie-from-the-block-renegades-the-boat-pod-august-2024/",
+    "checked": "2026-12-20"
    }
   ]
  },
  "finds": [
+  {
+   "id": "2026-12-20-anz-decade-of-dubs",
+   "kind": "set",
+   "title": "ANZ 10+: A Decade+ of Dubs (Vol. 1)",
+   "who": "Anz",
+   "source": "NTS",
+   "date": "17 Dec 2026",
+   "url": "https://www.nts.live/shows/anz/episodes/anz-17th-december-2026",
+   "note": "A special NTS show from the Manchester producer, titled A Decade+ of Dubs and billed as volume one.",
+   "week": "2026-12-21",
+   "rank": 0
+  },
+  {
+   "id": "2026-12-20-prosumer-maze",
+   "kind": "set",
+   "title": "Prosumer w/ Maze",
+   "who": "Prosumer",
+   "source": "NTS",
+   "date": "24 Nov 2026",
+   "url": "https://www.nts.live/shows/prosumer/episodes/prosumer-24th-november-2026",
+   "note": "Prosumer's latest NTS show, with Maze as his guest.",
+   "week": "2026-12-21",
+   "rank": 1
+  },
+  {
+   "id": "2026-12-20-papaoul-2026-part-1",
+   "kind": "set",
+   "title": "Papaoul 2026 (Part 1)",
+   "who": "Papaoul",
+   "source": "Rinse FM",
+   "date": "15 Dec 2026",
+   "url": "https://www.rinse.fm/episodes/papaoul-15-12-2026-1000",
+   "note": "Part one of Papaoul's 2026 special on his Rinse FM show.",
+   "week": "2026-12-21",
+   "rank": 2
+  },
+  {
+   "id": "2026-12-20-gilles-live-from-india",
+   "kind": "set",
+   "title": "Gilles Peterson Live from India w/ BamBoy & Stain",
+   "who": "Gilles Peterson",
+   "source": "Worldwide FM",
+   "date": "3 Dec 2026",
+   "url": "https://www.mixcloud.com/worldwidefm/gilles-peterson-live-from-india-w-bamboy-stain-live-studio-monkey-shoulder-03-12-26/",
+   "note": "A four-hour Worldwide FM broadcast from India, with Gilles joined by BamBoy and Stain playing live.",
+   "week": "2026-12-21",
+   "rank": 3
+  },
+  {
+   "id": "2026-12-20-macca-sopranos-4",
+   "kind": "set",
+   "title": "The One Glove Breakfast Show w/ Macca: The Sopranos Special Part 4",
+   "who": "Macca",
+   "source": "NTS",
+   "date": "19 Dec 2026",
+   "url": "https://www.nts.live/shows/macca/episodes/macca-19th-december-2026",
+   "note": "Macca's Saturday breakfast show carries on its run of Sopranos-themed specials.",
+   "week": "2026-12-21",
+   "rank": 4
+  },
+  {
+   "id": "2026-12-20-dj-mag-best-of-british",
+   "kind": "news",
+   "title": "Shy One and Ezra Collective up for DJ Mag's Best Album",
+   "who": "Shy One, Ezra Collective",
+   "source": "DJ Mag",
+   "date": "17 Dec 2026",
+   "url": "https://djmag.com/features/dj-mag-best-of-british-awards-2026-winners",
+   "note": "Both 2026 We Out Here acts were nominated for Best Album at DJ Mag's Best of British awards; the prize went to Gorgon City's Aether.",
+   "week": "2026-12-21",
+   "rank": 5
+  },
+  {
+   "id": "2026-12-20-stereogum-jazz-2026",
+   "kind": "news",
+   "title": "Shabaka plays on Stereogum's No. 3 jazz album of 2026",
+   "who": "Shabaka",
+   "source": "Stereogum",
+   "date": "10 Dec 2026",
+   "url": "https://stereogum.com/2533137/the-10-best-jazz-albums-of-2026/lists/year-in-review/2026-in-review",
+   "note": "Miguel Atwood-Ferguson's Ananta: Spirit Of Coltrane, featuring Shabaka Hutchings, placed third in Stereogum's best jazz albums of the year.",
+   "week": "2026-12-21",
+   "rank": 6
+  },
   {
    "id": "2026-12-06-final-ticket-release",
    "kind": "tickets",
@@ -3132,6 +3357,15 @@
    "type": "dj",
    "items": [
     {
+     "title": "Gilles Peterson Live from India w/ BamBoy & Stain (Studio Monkey Shoulder)",
+     "url": "https://www.mixcloud.com/worldwidefm/gilles-peterson-live-from-india-w-bamboy-stain-live-studio-monkey-shoulder-03-12-26/",
+     "platform": "Mixcloud",
+     "by": "Worldwide FM",
+     "posted": "2026-12",
+     "seen": "2026-12-20",
+     "newUntil": "2026-12-27"
+    },
+    {
      "title": "Gilles Peterson (Brownswood 20 Special) // 10-12-26",
      "url": "https://www.mixcloud.com/worldwidefm/gilles-peterson-brownswood-20-special-10-12-26/",
      "platform": "Worldwide FM",
@@ -3386,6 +3620,15 @@
    "name": "Macca",
    "type": "dj",
    "items": [
+    {
+     "title": "The One Glove Breakfast Show w/ Macca: The Sopranos Special Part 4",
+     "url": "https://www.nts.live/shows/macca/episodes/macca-19th-december-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-12",
+     "seen": "2026-12-20",
+     "newUntil": "2026-12-27"
+    },
     {
      "title": "The One Glove Breakfast Show w/ Macca: 2026 Special",
      "url": "https://www.nts.live/shows/macca/episodes/macca-12th-december-2026",
@@ -3668,6 +3911,24 @@
    "name": "Papaoul",
    "type": "dj",
    "items": [
+    {
+     "title": "Papaoul 2026 (Part 1)",
+     "url": "https://www.rinse.fm/episodes/papaoul-15-12-2026-1000",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-12",
+     "seen": "2026-12-20",
+     "newUntil": "2026-12-27"
+    },
+    {
+     "title": "Papaoul with Planta Industrial",
+     "url": "https://www.rinse.fm/episodes/papaoul-08-12-2026-1000",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2026-12",
+     "seen": "2026-12-20",
+     "newUntil": "2026-12-27"
+    },
     {
      "title": "Papaoul: The Basil King Mix 003",
      "url": "https://www.mixcloud.com/papaoul/the-basil-king-mix-003-baileafrotrapdancehall/",
@@ -4485,6 +4746,15 @@
    "type": "dj",
    "items": [
     {
+     "title": "Patrick Forge on NTS, 20 May 2024",
+     "url": "https://www.nts.live/shows/patrickforge/episodes/patrickforge-20th-may-2024",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2024-05",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    },
+    {
      "title": "Jazz And The Art Of The Arranger pt.2: Colours in Brass",
      "url": "https://www.mixcloud.com/patrickforge5/jazz-and-the-art-of-the-arranger-pt2-colours-in-brass/",
      "platform": "Mixcloud",
@@ -4528,6 +4798,252 @@
      "by": "NTS Radio",
      "posted": "2019-12",
      "seen": "2026-12-13",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "anz": {
+   "name": "Anz",
+   "type": "dj",
+   "items": [
+    {
+     "title": "ANZ 10+: A Decade+ of Dubs (Vol. 1)",
+     "url": "https://www.nts.live/shows/anz/episodes/anz-17th-december-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-12",
+     "seen": "2026-12-20",
+     "newUntil": "2026-12-27"
+    },
+    {
+     "title": "Anz, 19 November 2026",
+     "url": "https://www.nts.live/shows/anz/episodes/anz-19th-november-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-11",
+     "seen": "2026-12-20",
+     "newUntil": "2026-12-27"
+    },
+    {
+     "title": "Anz, 24 September 2026",
+     "url": "https://www.nts.live/shows/anz/episodes/anz-24th-september-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-09",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "prosumer": {
+   "name": "Prosumer",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Prosumer w/ Maze",
+     "url": "https://www.nts.live/shows/prosumer/episodes/prosumer-24th-november-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-11",
+     "seen": "2026-12-20",
+     "newUntil": "2026-12-27"
+    },
+    {
+     "title": "Prosumer - Spooky Special",
+     "url": "https://www.nts.live/shows/prosumer/episodes/prosumer-27th-october-2026",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2026-10",
+     "seen": "2026-12-20",
+     "newUntil": "2026-12-27"
+    }
+   ],
+   "profiles": []
+  },
+  "dj lag": {
+   "name": "DJ Lag",
+   "type": "dj",
+   "items": [
+    {
+     "title": "DJ Lag on Rinse FM, 4 November 2025",
+     "url": "https://www.rinse.fm/episodes/dj-lag-04-11-2025-2000",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2025-11",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    },
+    {
+     "title": "DJ Lag on Rinse FM, 7 October 2025",
+     "url": "https://www.rinse.fm/episodes/dj-lag-07-10-2025-2000",
+     "platform": "Rinse FM",
+     "by": "Rinse FM",
+     "posted": "2025-10",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "lou hayter": {
+   "name": "Lou Hayter",
+   "type": "dj",
+   "items": [
+    {
+     "title": "KIT GRILL w/ Lou Hayter",
+     "url": "https://www.nts.live/shows/kit-grill/episodes/kit-grill-6th-october-2024",
+     "platform": "NTS",
+     "by": "NTS",
+     "posted": "2024-10",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "ge ology": {
+   "name": "GE-OLOGY",
+   "type": "dj",
+   "items": [
+    {
+     "title": "GE-OLOGY mix on the Benji B show, BBC Radio 1",
+     "url": "https://soundcloud.com/geology365/ge-ology-mix-on-benji-b-show-bbc-radio-1",
+     "platform": "SoundCloud",
+     "by": "GE-OLOGY",
+     "posted": "",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    },
+    {
+     "title": "Ge-ology mix on Gilles Peterson Worldwide",
+     "url": "https://soundcloud.com/worldwide-fm/ge-ology-mix",
+     "platform": "SoundCloud",
+     "by": "Worldwide FM",
+     "posted": "",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    }
+   ],
+   "profiles": [
+    {
+     "label": "SoundCloud",
+     "url": "https://soundcloud.com/geology365"
+    }
+   ]
+  },
+  "blawan": {
+   "name": "Blawan",
+   "type": "live",
+   "items": [
+    {
+     "title": "Blawan Presents Kilner, Boiler Room Berlin Live Set",
+     "url": "https://soundcloud.com/platform/blawan-presents-kilner-boiler-room-berlin-live-set",
+     "platform": "SoundCloud",
+     "by": "Boiler Room",
+     "posted": "",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    },
+    {
+     "title": "Blawan Boiler Room x Dekmantel Festival DJ Set",
+     "url": "https://soundcloud.com/platform/blawan-dkmntl",
+     "platform": "SoundCloud",
+     "by": "Boiler Room",
+     "posted": "",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "danniella dee": {
+   "name": "Danniella Dee",
+   "type": "dj",
+   "items": [
+    {
+     "title": "The Baddis Sound w/ Danniella Dee, October 2024",
+     "url": "https://soundcloud.com/balamii/the-baddis-sound-w-danniella-dee-october-2024",
+     "platform": "SoundCloud",
+     "by": "Balamii",
+     "posted": "2024-10",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    },
+    {
+     "title": "Reggae Harmonies for the Heart with Danniella Dee",
+     "url": "https://www.mixcloud.com/myanalogjournal/reggae-harmonies-for-the-heart-with-danniella-dee/",
+     "platform": "Mixcloud",
+     "by": "My Analog Journal",
+     "posted": "",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    },
+    {
+     "title": "Danniella Dee - 45 Day Uplifting Vinyl Reggae Mix",
+     "url": "https://www.mixcloud.com/dannielladee/danniella-dee-45-day-uplifting-vinyl-reggae-mix/",
+     "platform": "Mixcloud",
+     "by": "Danniella Dee",
+     "posted": "",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "glenn underground": {
+   "name": "Glenn Underground",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Glenn Underground: Worldwide FM x Rush Hour",
+     "url": "https://soundcloud.com/worldwide-fm/glenn-underground-worldwide-fm-x-rush-hour",
+     "platform": "SoundCloud",
+     "by": "Worldwide FM",
+     "posted": "",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    },
+    {
+     "title": "Classic Mix: Strictly Jaz Unit Vol 3 - Glenn Underground Side",
+     "url": "https://soundcloud.com/5magazine/classic-mix-strictly-jaz-unit-vol-3-glenn-underground-side",
+     "platform": "SoundCloud",
+     "by": "5 Magazine",
+     "posted": "",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "jkriv": {
+   "name": "JKriv",
+   "type": "dj",
+   "items": [
+    {
+     "title": "JKriv // Disco Together 006",
+     "url": "https://soundcloud.com/theredisco/jkriv-disco-together-006",
+     "platform": "SoundCloud",
+     "by": "Redisco",
+     "posted": "",
+     "seen": "2026-12-20",
+     "newUntil": ""
+    }
+   ],
+   "profiles": []
+  },
+  "rosie from the block": {
+   "name": "Rosie From The Block",
+   "type": "dj",
+   "items": [
+    {
+     "title": "Rosie From The Block | Renegades | The BoAt Pod | August 2024",
+     "url": "https://www.mixcloud.com/TheBoAtPod/rosie-from-the-block-renegades-the-boat-pod-august-2024/",
+     "platform": "Mixcloud",
+     "by": "The BoAt Pod",
+     "posted": "2024-08",
+     "seen": "2026-12-20",
      "newUntil": ""
     }
    ],
@@ -5774,16 +6290,16 @@
    "checked": "2026-12-01"
   },
   "mr scruff dj spinna vanessa freeman": {
-   "name": "Mr Scruff, DJ Spinna & Vanessa Freeman",
-   "bio": "Mr Scruff has DJed since 1984, mixing soul and jazz with ska, bhangra and more, and long ran the Keep It Unreal residency in Manchester.",
+   "name": "Mr Scruff",
+   "bio": "Manchester DJ, producer and cartoonist Andy Carthy, known for Ninja Tune records like Get a Move On and marathon solo sets at his Keep It Unreal club night.",
    "tags": [
-    "Soul",
+    "Eclectic",
     "Funk",
-    "House"
+    "Hip hop"
    ],
-   "from": "Manchester",
-   "page": "https://weoutherefestival.com/artist/mr-scruff/",
-   "checked": "2026-12-01"
+   "from": "Macclesfield",
+   "page": "https://en.wikipedia.org/wiki/Mr._Scruff",
+   "checked": "2026-12-20"
   },
   "alexander nut": {
    "name": "Alexander Nut",
@@ -7884,6 +8400,116 @@
    "from": "UK",
    "page": "https://www.amsterdam-dance-event.nl/en/artists-speakers/chris-wheatley/2529305",
    "checked": "2026-12-13"
+  },
+  "patrick forge": {
+   "name": "Patrick Forge",
+   "bio": "Ipswich-born London DJ and broadcaster who co-ran the Dingwalls Sunday sessions with Gilles Peterson, hosted The Cosmic Jam on Kiss FM and plays in Brazilian-flavoured duo Da Lata.",
+   "tags": [
+    "Jazz",
+    "Soul",
+    "Brazilian"
+   ],
+   "from": "Ipswich",
+   "page": "https://en.wikipedia.org/wiki/Patrick_Forge",
+   "checked": "2026-12-20"
+  },
+  "patrick forge friends": {
+   "name": "Patrick Forge",
+   "bio": "Ipswich-born London DJ and broadcaster who co-ran the Dingwalls Sunday sessions with Gilles Peterson, hosted The Cosmic Jam on Kiss FM and plays in Brazilian-flavoured duo Da Lata.",
+   "tags": [
+    "Jazz",
+    "Soul",
+    "Brazilian"
+   ],
+   "from": "Ipswich",
+   "page": "https://en.wikipedia.org/wiki/Patrick_Forge",
+   "checked": "2026-12-20"
+  },
+  "mr scruff": {
+   "name": "Mr Scruff",
+   "bio": "Manchester DJ, producer and cartoonist Andy Carthy, known for Ninja Tune records like Get a Move On and marathon solo sets at his Keep It Unreal club night.",
+   "tags": [
+    "Eclectic",
+    "Funk",
+    "Hip hop"
+   ],
+   "from": "Macclesfield",
+   "page": "https://en.wikipedia.org/wiki/Mr._Scruff",
+   "checked": "2026-12-20"
+  },
+  "henry greenleaf": {
+   "name": "Henry Greenleaf",
+   "bio": "UK DJ based in London who presents a regular show on Noods Radio and plays club nights across the country.",
+   "tags": [],
+   "from": "London",
+   "page": "https://www.mixcloud.com/Henrygreenleaf/",
+   "checked": "2026-12-20"
+  },
+  "v i v e k": {
+   "name": "V.I.V.E.K",
+   "bio": "UK bass music producer, selector and soundman rooted in soundsystem culture, behind the SYSTEM label and soundsystem.",
+   "tags": [
+    "Dubstep",
+    "Dub",
+    "Bass"
+   ],
+   "from": "",
+   "page": "https://weoutherefestival.com/artist/v-i-v-e-k/",
+   "checked": "2026-12-20"
+  },
+  "mystic state": {
+   "name": "Mystic State",
+   "bio": "Bristol production duo of William Marquiss and Mike Holliday, drawing on late-90s jungle, dub and ambient electronica, with a show on Rinse FM.",
+   "tags": [
+    "Drum & bass",
+    "Dubstep",
+    "Ambient"
+   ],
+   "from": "Bristol",
+   "page": "https://www.rinse.fm/shows/mystic-state",
+   "checked": "2026-12-20"
+  },
+  "jd reid": {
+   "name": "JD. Reid",
+   "bio": "North West London producer and DJ whose catalogue runs from hip-hop and trap to jazz and pop, with credits for Mabel and slowthai.",
+   "tags": [
+    "Hip hop",
+    "Jazz",
+    "Electronic"
+   ],
+   "from": "North West London",
+   "page": "https://www.rinse.fm/shows/jd-reid",
+   "checked": "2026-12-20"
+  },
+  "baile ijo": {
+   "name": "Baile Ijó",
+   "bio": "London collective formed in 2021 whose club sound draws on Colombian and Nigerian influences.",
+   "tags": [],
+   "from": "London",
+   "page": "https://sohoradio.com/show/emily-dust-feat-baile-ijo-01-05-2025",
+   "checked": "2026-12-20"
+  },
+  "joe muggs ambient zone": {
+   "name": "Joe Muggs",
+   "bio": "Journalist, writer and DJ whose selections wander through ambient, neo-classical and experimental music.",
+   "tags": [
+    "Ambient",
+    "Experimental"
+   ],
+   "from": "",
+   "page": "https://archive.worldwidefm.net/show/joe-muggs-10/",
+   "checked": "2026-12-20"
+  },
+  "joe muggs": {
+   "name": "Joe Muggs",
+   "bio": "Journalist, writer and DJ whose selections wander through ambient, neo-classical and experimental music.",
+   "tags": [
+    "Ambient",
+    "Experimental"
+   ],
+   "from": "",
+   "page": "https://archive.worldwidefm.net/show/joe-muggs-10/",
+   "checked": "2026-12-20"
   }
  }
 }
